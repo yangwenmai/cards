@@ -2031,6 +2031,49 @@
         ]
       },
       "translation": "translations/mom-test-people-want.md"
+    },
+    {
+      "slug": "evals-more-notes",
+      "title_zh": "Evals 再读三页笔记",
+      "title_en": "If you build with AI, evals are the part that matters most. A few more notes",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "三页 Evals 续篇笔记：开放编码与轴向编码、通过或不通过胜过 1 到 5 分、通用指标陷阱。上半页示意图，下半页讲概念与怎么用。",
+      "summary_en": "Three follow-up pages on evals: Open and Axial Coding, Pass or Fail Beats 1 to 5, and The Generic Metrics Trap. Diagram on top; idea and how to use it below.",
+      "topics": [
+        "Open and Axial Coding（开放编码与轴向编码）",
+        "Pass or Fail Beats 1 to 5（通过或不通过，胜过 1 到 5 分）",
+        "The Generic Metrics Trap（通用指标陷阱）"
+      ],
+      "topics_en": [
+        "Open and Axial Coding",
+        "Pass or Fail Beats 1 to 5",
+        "The Generic Metrics Trap"
+      ],
+      "pages": 3,
+      "original_url": "https://x.com/vineerpasam/status/2131864841812083185",
+      "original_date": "2026-12-13T05:32:41+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2131874340056817898",
+      "mai_reply_urls": [],
+      "images": {
+        "cover": "images/evals-more-notes/cover.webp",
+        "pages": [
+          "images/evals-more-notes/p01.webp",
+          "images/evals-more-notes/p02.webp",
+          "images/evals-more-notes/p03.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/evals-more-notes/cover.webp",
+        "pages": [
+          "images-en/evals-more-notes/p01.webp",
+          "images-en/evals-more-notes/p02.webp",
+          "images-en/evals-more-notes/p03.webp"
+        ]
+      },
+      "translation": "translations/evals-more-notes.md"
     }
   ]
 }
