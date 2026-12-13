@@ -2127,6 +2127,45 @@
         ]
       },
       "translation": "translations/vram-explained.md"
+    },
+    {
+      "slug": "psychology-of-money-two-ideas",
+      "title_zh": "《金钱心理学》里值得留下的 2 个想法",
+      "title_en": "Been reading The Psychology of Money",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "两页：第一张是《The Psychology of Money》出版封面（英文原图保留），第二张是 Vineer 读书笔记——值得留下的两个想法：财富是你看不见的东西，以及坏消息听起来比好消息更聪明。",
+      "summary_en": "Two images: the published cover of The Psychology of Money (kept in English), then Vineer's notes—2 ideas worth keeping: wealth is what you don't see, and bad news sounds smarter than good news.",
+      "topics": [
+        "书籍封面：The Psychology of Money",
+        "值得留下的 2 个想法（2 ideas worth keeping）"
+      ],
+      "topics_en": [
+        "Book cover: The Psychology of Money",
+        "2 ideas worth keeping"
+      ],
+      "pages": 2,
+      "original_url": "https://x.com/vineerpasam/status/2132098217412288890",
+      "original_date": "2026-12-13T21:00:02+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2132114972595335300",
+      "mai_reply_urls": [],
+      "images": {
+        "cover": "images/psychology-of-money-two-ideas/cover.webp",
+        "pages": [
+          "images/psychology-of-money-two-ideas/p01.webp",
+          "images/psychology-of-money-two-ideas/p02.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/psychology-of-money-two-ideas/cover.webp",
+        "pages": [
+          "images-en/psychology-of-money-two-ideas/p01.webp",
+          "images-en/psychology-of-money-two-ideas/p02.webp"
+        ]
+      },
+      "translation": "translations/psychology-of-money-two-ideas.md"
     }
   ]
 }
