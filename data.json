@@ -2074,6 +2074,59 @@
         ]
       },
       "translation": "translations/evals-more-notes.md"
+    },
+    {
+      "slug": "vram-explained",
+      "title_zh": "关于 VRAM，你需要知道的一切",
+      "title_en": "Everything you need to know about VRAM",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "五页讲 VRAM：RAM 与 VRAM 的区别、带宽为什么是宽度乘速度、数据中心的 HBM、什么占满了 VRAM、内存速度怎样决定模型出词的速度。每页有示意图，末尾是核心想法和怎么用。",
+      "summary_en": "Five pages on VRAM: RAM vs VRAM, why bandwidth is width times speed, HBM in the data center, what fills VRAM, and how memory sets the speed at which a model writes each word. Each page has diagrams, the core idea, and how to use it.",
+      "topics": [
+        "RAM vs VRAM（内存与显存）",
+        "Width × Speed（宽度 × 速度）",
+        "HBM（高带宽内存）",
+        "What Fills VRAM（什么占满了 VRAM）",
+        "Memory Sets the Speed（内存决定速度）"
+      ],
+      "topics_en": [
+        "RAM vs VRAM",
+        "Width × Speed",
+        "HBM",
+        "What Fills VRAM",
+        "Memory Sets the Speed"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/vineerpasam/status/2131959990860828962",
+      "original_date": "2026-12-13T11:50:46+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2131964186528002466",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2131964349887688881"
+      ],
+      "images": {
+        "cover": "images/vram-explained/cover.webp",
+        "pages": [
+          "images/vram-explained/p01.webp",
+          "images/vram-explained/p02.webp",
+          "images/vram-explained/p03.webp",
+          "images/vram-explained/p04.webp",
+          "images/vram-explained/p05.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/vram-explained/cover.webp",
+        "pages": [
+          "images-en/vram-explained/p01.webp",
+          "images-en/vram-explained/p02.webp",
+          "images-en/vram-explained/p03.webp",
+          "images-en/vram-explained/p04.webp",
+          "images-en/vram-explained/p05.webp"
+        ]
+      },
+      "translation": "translations/vram-explained.md"
     }
   ]
 }
