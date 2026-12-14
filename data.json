@@ -2166,6 +2166,55 @@
         ]
       },
       "translation": "translations/psychology-of-money-two-ideas.md"
+    },
+    {
+      "slug": "harness-engineering-three-pages",
+      "title_zh": "关于 Harness Engineering，你需要知道的一切",
+      "title_en": "Everything you need to know about harness engineering",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "三页重做版：harness 是什么、给 agent 地图而不是手册、让检查开口说话、长任务交接、以及修 harness 而不是只修输出。",
+      "summary_en": "Redesigned three-page set: what a harness is, give the agent a map not a manual, make checks talk, long-job handovers, and fix the harness not the output.",
+      "topics": [
+        "Harness Engineering 是什么",
+        "01 引导与检测",
+        "02 给它地图，别给手册",
+        "03 让检查开口说话",
+        "04 长任务需要交接",
+        "05 修 harness，别只修输出"
+      ],
+      "topics_en": [
+        "What harness engineering is",
+        "01 Guides and sensors",
+        "02 Give it a map, not a manual",
+        "03 Make the checks talk",
+        "04 Long jobs need a handover",
+        "05 Fix the harness, not the output"
+      ],
+      "pages": 3,
+      "original_url": "https://x.com/vineerpasam/status/2132379074266009978",
+      "original_date": "2026-12-14T15:36:03+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2132408627885731915",
+      "mai_reply_urls": [],
+      "images": {
+        "cover": "images/harness-engineering-three-pages/cover.webp",
+        "pages": [
+          "images/harness-engineering-three-pages/p01.webp",
+          "images/harness-engineering-three-pages/p02.webp",
+          "images/harness-engineering-three-pages/p03.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/harness-engineering-three-pages/cover.webp",
+        "pages": [
+          "images-en/harness-engineering-three-pages/p01.webp",
+          "images-en/harness-engineering-three-pages/p02.webp",
+          "images-en/harness-engineering-three-pages/p03.webp"
+        ]
+      },
+      "translation": "translations/harness-engineering-three-pages.md"
     }
   ]
 }
