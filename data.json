@@ -2215,6 +2215,63 @@
         ]
       },
       "translation": "translations/harness-engineering-three-pages.md"
+    },
+    {
+      "slug": "langchain-autonomous-agents-five-pages",
+      "title_zh": "构建持久 Agent",
+      "title_en": "Building Persistent Agents",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "LangChain 关于持久 Agent 的 42 分钟长文，压缩成五页：目标而非任务、始终在线、随时间变好、和整个团队一起工作、医生和医院。",
+      "summary_en": "LangChain's 42-minute paper on persistent agents in five pages: goals over tasks, always on, better over time, working with the whole team, the doctor and the hospital.",
+      "topics": [
+        "构建持久 Agent",
+        "01 任务会结束，目标会继续",
+        "02 它始终在线",
+        "03 它会随着时间变得更好",
+        "04 它和整个团队一起工作",
+        "05 医生和医院"
+      ],
+      "topics_en": [
+        "Building Persistent Agents",
+        "01 A task ends. A goal keeps going.",
+        "02 It's always on.",
+        "03 It gets better over time.",
+        "04 It works with the whole team.",
+        "05 The doctor and the hospital."
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2132465683997077916",
+      "original_date": "2026-12-14T21:20:13+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2132487910318592037",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2132488205136241039"
+      ],
+      "images": {
+        "cover": "images/langchain-autonomous-agents-five-pages/cover.webp",
+        "pages": [
+          "images/langchain-autonomous-agents-five-pages/p01.webp",
+          "images/langchain-autonomous-agents-five-pages/p02.webp",
+          "images/langchain-autonomous-agents-five-pages/p03.webp",
+          "images/langchain-autonomous-agents-five-pages/p04.webp",
+          "images/langchain-autonomous-agents-five-pages/p05.webp",
+          "images/langchain-autonomous-agents-five-pages/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/langchain-autonomous-agents-five-pages/cover.webp",
+        "pages": [
+          "images-en/langchain-autonomous-agents-five-pages/p01.webp",
+          "images-en/langchain-autonomous-agents-five-pages/p02.webp",
+          "images-en/langchain-autonomous-agents-five-pages/p03.webp",
+          "images-en/langchain-autonomous-agents-five-pages/p04.webp",
+          "images-en/langchain-autonomous-agents-five-pages/p05.webp",
+          "images-en/langchain-autonomous-agents-five-pages/p06.webp"
+        ]
+      },
+      "translation": "translations/langchain-autonomous-agents-five-pages.md"
     }
   ]
 }
