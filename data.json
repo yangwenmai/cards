@@ -2272,6 +2272,63 @@
         ]
       },
       "translation": "translations/langchain-autonomous-agents-five-pages.md"
+    },
+    {
+      "slug": "how-ai-sees-images",
+      "title_zh": "关于 AI 如何看图片，你需要知道的一切",
+      "title_en": "Everything you need to know about how AI sees images",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "六页讲 AI 怎么看图片：图片变成 token、每个方格的含义、没有标签的学习、把眼睛接到大脑、它是怎么训练的、丢失了什么。",
+      "summary_en": "Six pages on how AI sees images: a picture becomes tokens, what each square means, learning without labels, connecting eyes to brain, how it's trained, and what gets lost.",
+      "topics": [
+        "A Picture Becomes Tokens 图片变成 token",
+        "What Each Square Means 每个方格的含义",
+        "Learning Without Labels 没有标签的学习",
+        "Connecting Eyes to Brain 把眼睛接到大脑",
+        "How It's Trained 它是怎么训练的",
+        "What Gets Lost 丢失了什么"
+      ],
+      "topics_en": [
+        "A Picture Becomes Tokens",
+        "What Each Square Means",
+        "Learning Without Labels",
+        "Connecting Eyes to Brain",
+        "How It's Trained",
+        "What Gets Lost"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2132631319251415233",
+      "original_date": "2026-12-15T08:18:23+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2132643490148536399",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2132643631219491110"
+      ],
+      "images": {
+        "cover": "images/how-ai-sees-images/cover.webp",
+        "pages": [
+          "images/how-ai-sees-images/p01.webp",
+          "images/how-ai-sees-images/p02.webp",
+          "images/how-ai-sees-images/p03.webp",
+          "images/how-ai-sees-images/p04.webp",
+          "images/how-ai-sees-images/p05.webp",
+          "images/how-ai-sees-images/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/how-ai-sees-images/cover.webp",
+        "pages": [
+          "images-en/how-ai-sees-images/p01.webp",
+          "images-en/how-ai-sees-images/p02.webp",
+          "images-en/how-ai-sees-images/p03.webp",
+          "images-en/how-ai-sees-images/p04.webp",
+          "images-en/how-ai-sees-images/p05.webp",
+          "images-en/how-ai-sees-images/p06.webp"
+        ]
+      },
+      "translation": "translations/how-ai-sees-images.md"
     }
   ]
 }
