@@ -2329,6 +2329,63 @@
         ]
       },
       "translation": "translations/how-ai-sees-images.md"
+    },
+    {
+      "slug": "words-apps-feel-instant",
+      "title_zh": "让 AI 做出用起来像秒开的应用的那些词",
+      "title_en": "Words that make AI build apps that feel instant",
+      "part": null,
+      "series": null,
+      "category": "软件工程",
+      "category_en": "Software Engineering",
+      "summary_zh": "六页讲让应用用起来像秒开的词：请求瀑布、N+1 查询、过期暂用、防抖、预取、p95 延迟。",
+      "summary_en": "Six pages on words that make AI build apps that feel instant: request waterfall, N+1 query, stale-while-revalidate, debounce, prefetching, and p95 latency.",
+      "topics": [
+        "Request Waterfall（请求瀑布）",
+        "N+1 Query（N+1 查询）",
+        "Stale-While-Revalidate（过期暂用）",
+        "Debounce（防抖）",
+        "Prefetching（预取）",
+        "p95 Latency（p95 延迟）"
+      ],
+      "topics_en": [
+        "Request Waterfall",
+        "N+1 Query",
+        "Stale-While-Revalidate",
+        "Debounce",
+        "Prefetching",
+        "p95 Latency"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2132738956622254471",
+      "original_date": "2026-12-15T15:26:06+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2132750021120729210",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2132750309122535751"
+      ],
+      "images": {
+        "cover": "images/words-apps-feel-instant/cover.webp",
+        "pages": [
+          "images/words-apps-feel-instant/p01.webp",
+          "images/words-apps-feel-instant/p02.webp",
+          "images/words-apps-feel-instant/p03.webp",
+          "images/words-apps-feel-instant/p04.webp",
+          "images/words-apps-feel-instant/p05.webp",
+          "images/words-apps-feel-instant/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/words-apps-feel-instant/cover.webp",
+        "pages": [
+          "images-en/words-apps-feel-instant/p01.webp",
+          "images-en/words-apps-feel-instant/p02.webp",
+          "images-en/words-apps-feel-instant/p03.webp",
+          "images-en/words-apps-feel-instant/p04.webp",
+          "images-en/words-apps-feel-instant/p05.webp",
+          "images-en/words-apps-feel-instant/p06.webp"
+        ]
+      },
+      "translation": "translations/words-apps-feel-instant.md"
     }
   ]
 }
