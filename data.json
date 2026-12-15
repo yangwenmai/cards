@@ -2439,6 +2439,65 @@
         ]
       },
       "translation": "translations/phone-35b-moe.md"
+    },
+    {
+      "slug": "mental-traps-best-decisions",
+      "title_zh": "毁掉你最好决策的心理陷阱，诺贝尔奖得主研究了 50 年",
+      "title_en": "Mental traps that destroy your best decisions, from a Nobel Prize winner who studied them for 50 years",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "七页《思考，快与慢》笔记，讲毁掉决策的心理陷阱：窄框架、分母忽视、问题替换、所见即全部、有效性错觉、聚焦错觉。",
+      "summary_en": "Seven pages from Thinking, Fast and Slow on mental traps that hurt decisions: narrow framing, denominator neglect, the question swap, what you see is all there is, the illusion of validity, and the focusing illusion.",
+      "topics": [
+        "Narrow Framing（窄框架）",
+        "Denominator Neglect（分母忽视）",
+        "The Question Swap（问题替换）",
+        "What You See Is All There Is（所见即全部）",
+        "The Illusion of Validity（有效性错觉）",
+        "The Focusing Illusion（聚焦错觉）"
+      ],
+      "topics_en": [
+        "Narrow Framing",
+        "Denominator Neglect",
+        "The Question Swap",
+        "What You See Is All There Is",
+        "The Illusion of Validity",
+        "The Focusing Illusion"
+      ],
+      "pages": 7,
+      "original_url": "https://x.com/vineerpasam/status/2132828502718402800",
+      "original_date": "2026-12-15T21:21:55+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2132839507129241987",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2132839681058574493"
+      ],
+      "images": {
+        "cover": "images/mental-traps-best-decisions/cover.webp",
+        "pages": [
+          "images/mental-traps-best-decisions/p01.webp",
+          "images/mental-traps-best-decisions/p02.webp",
+          "images/mental-traps-best-decisions/p03.webp",
+          "images/mental-traps-best-decisions/p04.webp",
+          "images/mental-traps-best-decisions/p05.webp",
+          "images/mental-traps-best-decisions/p06.webp",
+          "images/mental-traps-best-decisions/p07.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/mental-traps-best-decisions/cover.webp",
+        "pages": [
+          "images-en/mental-traps-best-decisions/p01.webp",
+          "images-en/mental-traps-best-decisions/p02.webp",
+          "images-en/mental-traps-best-decisions/p03.webp",
+          "images-en/mental-traps-best-decisions/p04.webp",
+          "images-en/mental-traps-best-decisions/p05.webp",
+          "images-en/mental-traps-best-decisions/p06.webp",
+          "images-en/mental-traps-best-decisions/p07.webp"
+        ]
+      },
+      "translation": "translations/mental-traps-best-decisions.md"
     }
   ]
 }
