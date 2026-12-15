@@ -2386,6 +2386,59 @@
         ]
       },
       "translation": "translations/words-apps-feel-instant.md"
+    },
+    {
+      "slug": "phone-35b-moe",
+      "title_zh": "350 亿参数的模型怎么在手机上跑起来",
+      "title_en": "A 35 billion parameter AI model can run on a phone",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "五页讲 350 亿参数的模型怎么在 12 GB 内存的手机上跑起来：混合专家每个 token 只用一小部分、名字里 A 的意思、路由器怎么挑专家、专家实际学到了什么、训练时怎么让每个专家都有活干。",
+      "summary_en": "Five pages on how a 35B model runs on a 12 GB phone: mixture of experts uses only a small part per token, what the A in 35B-A3B means, how the router picks experts, what experts actually learn, and how load balancing keeps every expert busy.",
+      "topics": [
+        "How a 35B Model Runs on a Phone（35B 模型怎么在手机上跑）",
+        "Big Model, Small Effort（模型很大，出力很小）",
+        "Who Picks the Experts（谁来挑专家）",
+        "What Experts Actually Know（专家们到底懂什么）",
+        "Keeping Every Expert Busy（让每个专家都有活干）"
+      ],
+      "topics_en": [
+        "How a 35B Model Runs on a Phone",
+        "Big Model, Small Effort",
+        "Who Picks the Experts",
+        "What Experts Actually Know",
+        "Keeping Every Expert Busy"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/vineerpasam/status/2132791476774146553",
+      "original_date": "2026-12-15T18:54:48+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2132795184723501353",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2132795371852292211"
+      ],
+      "images": {
+        "cover": "images/phone-35b-moe/cover.webp",
+        "pages": [
+          "images/phone-35b-moe/p01.webp",
+          "images/phone-35b-moe/p02.webp",
+          "images/phone-35b-moe/p03.webp",
+          "images/phone-35b-moe/p04.webp",
+          "images/phone-35b-moe/p05.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/phone-35b-moe/cover.webp",
+        "pages": [
+          "images-en/phone-35b-moe/p01.webp",
+          "images-en/phone-35b-moe/p02.webp",
+          "images-en/phone-35b-moe/p03.webp",
+          "images-en/phone-35b-moe/p04.webp",
+          "images-en/phone-35b-moe/p05.webp"
+        ]
+      },
+      "translation": "translations/phone-35b-moe.md"
     }
   ]
 }
