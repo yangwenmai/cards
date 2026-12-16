@@ -2553,6 +2553,59 @@
         ]
       },
       "translation": "translations/ai-harness-simple-story.md"
+    },
+    {
+      "slug": "becoming-who-you-want-49-ready",
+      "title_zh": "只觉得准备好了 49% 时，成为你想成为的人",
+      "title_en": "The art of becoming who you want to be when you only feel 49% ready",
+      "part": null,
+      "series": null,
+      "category": "心理与自我",
+      "category_en": "Psychology & Self",
+      "summary_zh": "五页讲只觉得准备好了 49% 时如何成为理想中的自己：蝙蝠侠效应、暂定自我、反性格行为、象征性自我完成、货物崇拜。每页附「怎么用」建议。",
+      "summary_en": "Five pages on becoming who you want to be when you only feel 49% ready: the Batman Effect, provisional selves, counterdispositional behavior, symbolic self-completion, and cargo cults—each with a short “Use it” tip.",
+      "topics": [
+        "蝙蝠侠效应（The Batman Effect）",
+        "暂定自我（Provisional Selves）",
+        "反性格行为（Counterdispositional Behavior）",
+        "象征性自我完成（Symbolic Self-Completion）",
+        "货物崇拜（Cargo Cult）"
+      ],
+      "topics_en": [
+        "The Batman Effect",
+        "Provisional Selves",
+        "Counterdispositional Behavior",
+        "Symbolic Self-Completion",
+        "Cargo Cult"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/vineerpasam/status/2133180144609321472",
+      "original_date": "2026-12-16T20:39:00+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2133189769546887348",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2133190002381341038"
+      ],
+      "images": {
+        "cover": "images/becoming-who-you-want-49-ready/cover.webp",
+        "pages": [
+          "images/becoming-who-you-want-49-ready/p01.webp",
+          "images/becoming-who-you-want-49-ready/p02.webp",
+          "images/becoming-who-you-want-49-ready/p03.webp",
+          "images/becoming-who-you-want-49-ready/p04.webp",
+          "images/becoming-who-you-want-49-ready/p05.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/becoming-who-you-want-49-ready/cover.webp",
+        "pages": [
+          "images-en/becoming-who-you-want-49-ready/p01.webp",
+          "images-en/becoming-who-you-want-49-ready/p02.webp",
+          "images-en/becoming-who-you-want-49-ready/p03.webp",
+          "images-en/becoming-who-you-want-49-ready/p04.webp",
+          "images-en/becoming-who-you-want-49-ready/p05.webp"
+        ]
+      },
+      "translation": "translations/becoming-who-you-want-49-ready.md"
     }
   ]
 }
