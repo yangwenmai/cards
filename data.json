@@ -2498,6 +2498,61 @@
         ]
       },
       "translation": "translations/mental-traps-best-decisions.md"
+    },
+    {
+      "slug": "ai-harness-simple-story",
+      "title_zh": "用一个简单的故事讲清 AI harness 是什么、为什么重要",
+      "title_en": "What an AI harness is and why it matters, in a simple story",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "七页小故事讲 AI harness：村里最壮的马丢了工作，农夫换了更快的马也没用，直到给老马配上缰绳、围栏和铃铛。马是 AI 模型，围在它周围的一切就是 harness。",
+      "summary_en": "A seven-page story about the AI harness: the strongest horse in the village loses his job, a faster horse does no better, until the old horse comes back with reins, a fence and a bell. The horse is the AI model; everything around him is the harness.",
+      "topics": [
+        "AI harness（AI harness）",
+        "Reins：your instructions（缰绳：你的指令）",
+        "Bell：the checks that catch mistakes（铃铛：能发现错误的检查）",
+        "Fence：what it can't touch（围栏：它不能碰的东西）"
+      ],
+      "topics_en": [
+        "AI harness",
+        "Reins: your instructions",
+        "Bell: the checks that catch mistakes",
+        "Fence: what it can't touch"
+      ],
+      "pages": 7,
+      "original_url": "https://x.com/vineerpasam/status/2133133151010705499",
+      "original_date": "2026-12-16T17:32:29+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2133141872919072799",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2133142146068959273"
+      ],
+      "images": {
+        "cover": "images/ai-harness-simple-story/cover.webp",
+        "pages": [
+          "images/ai-harness-simple-story/p01.webp",
+          "images/ai-harness-simple-story/p02.webp",
+          "images/ai-harness-simple-story/p03.webp",
+          "images/ai-harness-simple-story/p04.webp",
+          "images/ai-harness-simple-story/p05.webp",
+          "images/ai-harness-simple-story/p06.webp",
+          "images/ai-harness-simple-story/p07.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/ai-harness-simple-story/cover.webp",
+        "pages": [
+          "images-en/ai-harness-simple-story/p01.webp",
+          "images-en/ai-harness-simple-story/p02.webp",
+          "images-en/ai-harness-simple-story/p03.webp",
+          "images-en/ai-harness-simple-story/p04.webp",
+          "images-en/ai-harness-simple-story/p05.webp",
+          "images-en/ai-harness-simple-story/p06.webp",
+          "images-en/ai-harness-simple-story/p07.webp"
+        ]
+      },
+      "translation": "translations/ai-harness-simple-story.md"
     }
   ]
 }
