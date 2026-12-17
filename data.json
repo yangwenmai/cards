@@ -2606,6 +2606,67 @@
         ]
       },
       "translation": "translations/becoming-who-you-want-49-ready.md"
+    },
+    {
+      "slug": "thinking-in-systems",
+      "title_zh": "《系统思考》会改变你看工作里几乎每个问题的方式",
+      "title_en": "Thinking in Systems will change how you see almost every problem at work",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "七页：第 1 张是 Donella H. Meadows《Thinking in Systems: A Primer》出版封面（英文原图保留），其后六页笔记讲存量与流量、反馈回路、延迟、反馈、目标、杠杆点，每页附「怎么用」。",
+      "summary_en": "Seven images: the published cover of Thinking in Systems: A Primer (kept in English), then six notes on stocks and flows, feedback loops, delay, feedback, goals, and leverage points—each with a short “Use it” tip.",
+      "topics": [
+        "书籍封面：Thinking in Systems: A Primer",
+        "存量与流量（Stocks and Flows）",
+        "反馈回路（Feedback Loop）",
+        "延迟（Delay）",
+        "反馈（Feedback）",
+        "目标（Goal）",
+        "杠杆点（Leverage Points）"
+      ],
+      "topics_en": [
+        "Book cover: Thinking in Systems: A Primer",
+        "Stocks and Flows",
+        "Feedback Loop",
+        "Delay",
+        "Feedback",
+        "Goal",
+        "Leverage Points"
+      ],
+      "pages": 7,
+      "original_url": "https://x.com/vineerpasam/status/2133474530907898220",
+      "original_date": "2026-12-17T16:09:00+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2133518144442646891",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2133518352694075865"
+      ],
+      "images": {
+        "cover": "images/thinking-in-systems/cover.webp",
+        "pages": [
+          "images/thinking-in-systems/p01.webp",
+          "images/thinking-in-systems/p02.webp",
+          "images/thinking-in-systems/p03.webp",
+          "images/thinking-in-systems/p04.webp",
+          "images/thinking-in-systems/p05.webp",
+          "images/thinking-in-systems/p06.webp",
+          "images/thinking-in-systems/p07.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/thinking-in-systems/cover.webp",
+        "pages": [
+          "images-en/thinking-in-systems/p01.webp",
+          "images-en/thinking-in-systems/p02.webp",
+          "images-en/thinking-in-systems/p03.webp",
+          "images-en/thinking-in-systems/p04.webp",
+          "images-en/thinking-in-systems/p05.webp",
+          "images-en/thinking-in-systems/p06.webp",
+          "images-en/thinking-in-systems/p07.webp"
+        ]
+      },
+      "translation": "translations/thinking-in-systems.md"
     }
   ]
 }
