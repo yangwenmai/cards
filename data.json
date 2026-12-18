@@ -125,7 +125,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 10894,
+        "reposts": 83,
+        "bookmarks": 424,
+        "likes": 383,
+        "replies": 2,
+        "quotes": 2,
+        "source_created_at": "2026-12-17T16:43:41.000Z"
+      }
     },
     {
       "slug": "sneha-impossible-problems",
@@ -200,7 +209,16 @@
       "tags": [
         "思维与决策",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 6503,
+        "reposts": 58,
+        "bookmarks": 305,
+        "likes": 321,
+        "replies": 4,
+        "quotes": 2,
+        "source_created_at": "2026-12-18T07:09:38.000Z"
+      }
     },
     {
       "slug": "ryan-8020-learning",
@@ -275,7 +293,16 @@
       "tags": [
         "成长与表达",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 4484,
+        "reposts": 52,
+        "bookmarks": 115,
+        "likes": 207,
+        "replies": 0,
+        "quotes": 2,
+        "source_created_at": "2026-12-18T09:03:21.000Z"
+      }
     },
     {
       "slug": "skywalker-art-of-war",
@@ -342,7 +369,16 @@
       "tags": [
         "思维与决策",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 18955,
+        "reposts": 167,
+        "bookmarks": 685,
+        "likes": 785,
+        "replies": 2,
+        "quotes": 4,
+        "source_created_at": "2026-12-17T18:17:40.000Z"
+      }
     },
     {
       "title_en": "Understand Caching in 1 Post",
@@ -416,7 +452,16 @@
         "handle": "@_sumitjha_",
         "url": "https://x.com/_sumitjha_"
       },
-      "mai_published_at": "2026-12-18T10:37:16+08:00"
+      "mai_published_at": "2026-12-18T10:37:16+08:00",
+      "source_metrics": {
+        "views": 8470,
+        "reposts": 48,
+        "bookmarks": 285,
+        "likes": 348,
+        "replies": 7,
+        "quotes": 2,
+        "source_created_at": "2026-12-17T03:05:48.000Z"
+      }
     },
     {
       "title_en": "How to Make Better Decisions When You Are Unsure",
@@ -490,7 +535,16 @@
         "handle": "@charureadss",
         "url": "https://x.com/charureadss"
       },
-      "mai_published_at": "2026-12-18T10:32:46+08:00"
+      "mai_published_at": "2026-12-18T10:32:46+08:00",
+      "source_metrics": {
+        "views": 91351,
+        "reposts": 855,
+        "bookmarks": 3044,
+        "likes": 3980,
+        "replies": 10,
+        "quotes": 17,
+        "source_created_at": "2026-12-16T13:46:03.000Z"
+      }
     },
     {
       "title_en": "Prompt Engineering in 5 Pages",
@@ -556,7 +610,16 @@
         "handle": "@alex_prompter",
         "url": "https://x.com/alex_prompter"
       },
-      "mai_published_at": "2026-12-18T10:25:35+08:00"
+      "mai_published_at": "2026-12-18T10:25:35+08:00",
+      "source_metrics": {
+        "views": 43281,
+        "reposts": 185,
+        "bookmarks": 1081,
+        "likes": 984,
+        "replies": 13,
+        "quotes": 4,
+        "source_created_at": "2026-12-16T18:06:00.000Z"
+      }
     },
     {
       "title_en": "How to Increase Your Aura",
@@ -652,7 +715,16 @@
         "handle": "@MentalityOfMenX",
         "url": "https://x.com/MentalityOfMenX"
       },
-      "mai_published_at": "2026-12-18T07:47:10+08:00"
+      "mai_published_at": "2026-12-18T07:47:10+08:00",
+      "source_metrics": {
+        "views": 235624,
+        "reposts": 686,
+        "bookmarks": 4905,
+        "likes": 4036,
+        "replies": 17,
+        "quotes": 6,
+        "source_created_at": "2026-12-17T10:24:08.000Z"
+      }
     },
     {
       "slug": "thinking-in-systems",
@@ -724,7 +796,16 @@
       "tags": [
         "网络与系统",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 28324,
+        "reposts": 97,
+        "bookmarks": 758,
+        "likes": 782,
+        "replies": 12,
+        "quotes": 3,
+        "source_created_at": "2026-12-17T08:09:00.000Z"
+      }
     },
     {
       "slug": "becoming-who-you-want-49-ready",
@@ -788,7 +869,16 @@
       "tags": [
         "成长与表达",
         "心理与自我"
-      ]
+      ],
+      "source_metrics": {
+        "views": 3629,
+        "reposts": 31,
+        "bookmarks": 107,
+        "likes": 172,
+        "replies": 8,
+        "quotes": 1,
+        "source_created_at": "2026-12-16T12:39:13.000Z"
+      }
     },
     {
       "slug": "ai-harness-simple-story",
@@ -854,7 +944,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 1590,
+        "reposts": 3,
+        "bookmarks": 9,
+        "likes": 35,
+        "replies": 12,
+        "quotes": 1,
+        "source_created_at": "2026-12-16T09:32:29.000Z"
+      }
     },
     {
       "slug": "mental-traps-best-decisions",
@@ -924,7 +1023,16 @@
       "tags": [
         "思维与决策",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 9292,
+        "reposts": 55,
+        "bookmarks": 264,
+        "likes": 310,
+        "replies": 10,
+        "quotes": 2,
+        "source_created_at": "2026-12-15T13:21:55.000Z"
+      }
     },
     {
       "title_en": "Understand All Git Commands in 1 Post",
@@ -1037,7 +1145,16 @@
         "handle": "@_sumitjha_",
         "url": "https://x.com/_sumitjha_"
       },
-      "mai_published_at": "2026-12-15T21:04:51+08:00"
+      "mai_published_at": "2026-12-15T21:04:51+08:00",
+      "source_metrics": {
+        "views": 17116,
+        "reposts": 115,
+        "bookmarks": 586,
+        "likes": 530,
+        "replies": 4,
+        "quotes": 1,
+        "source_created_at": "2026-12-15T03:00:00.000Z"
+      }
     },
     {
       "slug": "phone-35b-moe",
@@ -1101,7 +1218,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 2123,
+        "reposts": 5,
+        "bookmarks": 39,
+        "likes": 53,
+        "replies": 1,
+        "quotes": 1,
+        "source_created_at": "2026-12-15T10:54:48.000Z"
+      }
     },
     {
       "slug": "words-apps-feel-instant",
@@ -1168,7 +1294,16 @@
       "topic_en": "Software Engineering",
       "tags": [
         "软件工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 9797,
+        "reposts": 8,
+        "bookmarks": 304,
+        "likes": 291,
+        "replies": 4,
+        "quotes": 1,
+        "source_created_at": "2026-12-15T07:26:06.000Z"
+      }
     },
     {
       "title_en": "Understand MCP (Model Context Protocol) in 1 Post",
@@ -1239,7 +1374,16 @@
         "handle": "@_sumitjha_",
         "url": "https://x.com/_sumitjha_"
       },
-      "mai_published_at": "2026-12-15T11:28:43+08:00"
+      "mai_published_at": "2026-12-15T11:28:43+08:00",
+      "source_metrics": {
+        "views": 74229,
+        "reposts": 234,
+        "bookmarks": 1509,
+        "likes": 1451,
+        "replies": 13,
+        "quotes": 6,
+        "source_created_at": "2026-12-14T03:00:01.000Z"
+      }
     },
     {
       "slug": "how-ai-sees-images",
@@ -1307,7 +1451,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 2877,
+        "reposts": 9,
+        "bookmarks": 56,
+        "likes": 70,
+        "replies": 9,
+        "quotes": 2,
+        "source_created_at": "2026-12-15T00:18:23.000Z"
+      }
     },
     {
       "title_en": "How to Use Systems Thinking to Win at Life",
@@ -1382,7 +1535,16 @@
         "handle": "@BookNoteApp",
         "url": "https://x.com/BookNoteApp"
       },
-      "mai_published_at": "2026-12-15T08:05:49+08:00"
+      "mai_published_at": "2026-12-15T08:05:49+08:00",
+      "source_metrics": {
+        "views": 1062036,
+        "reposts": 2622,
+        "bookmarks": 24588,
+        "likes": 13945,
+        "replies": 113,
+        "quotes": 95,
+        "source_created_at": "2026-12-13T13:33:44.000Z"
+      }
     },
     {
       "slug": "langchain-autonomous-agents-five-pages",
@@ -1450,7 +1612,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 16235,
+        "reposts": 33,
+        "bookmarks": 419,
+        "likes": 311,
+        "replies": 16,
+        "quotes": 3,
+        "source_created_at": "2026-12-14T13:20:13.000Z"
+      }
     },
     {
       "slug": "harness-engineering-three-pages",
@@ -1510,7 +1681,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 6425,
+        "reposts": 26,
+        "bookmarks": 169,
+        "likes": 205,
+        "replies": 9,
+        "quotes": 3,
+        "source_created_at": "2026-12-14T07:36:03.000Z"
+      }
     },
     {
       "slug": "psychology-of-money-two-ideas",
@@ -1560,7 +1740,16 @@
       "tags": [
         "思维与决策",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 4664,
+        "reposts": 3,
+        "bookmarks": 28,
+        "likes": 83,
+        "replies": 8,
+        "quotes": 1,
+        "source_created_at": "2026-12-13T13:00:02.000Z"
+      }
     },
     {
       "slug": "vram-explained",
@@ -1624,7 +1813,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 71611,
+        "reposts": 181,
+        "bookmarks": 1325,
+        "likes": 1686,
+        "replies": 21,
+        "quotes": 7,
+        "source_created_at": "2026-12-13T03:50:46.000Z"
+      }
     },
     {
       "slug": "evals-more-notes",
@@ -1678,7 +1876,16 @@
       "tags": [
         "AI 与 Agent",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 5840,
+        "reposts": 7,
+        "bookmarks": 93,
+        "likes": 117,
+        "replies": 5,
+        "quotes": 2,
+        "source_created_at": "2026-12-12T21:32:41.000Z"
+      }
     },
     {
       "slug": "mom-test-people-want",
@@ -1736,7 +1943,16 @@
       "tags": [
         "成长与表达",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 1694,
+        "reposts": 0,
+        "bookmarks": 14,
+        "likes": 29,
+        "replies": 5,
+        "quotes": 1,
+        "source_created_at": "2026-12-12T14:09:28.000Z"
+      }
     },
     {
       "slug": "words-stop-leaking-user-data",
@@ -1804,7 +2020,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 2524,
+        "reposts": 6,
+        "bookmarks": 55,
+        "likes": 64,
+        "replies": 3,
+        "quotes": 1,
+        "source_created_at": "2026-12-12T08:41:52.000Z"
+      }
     },
     {
       "slug": "ideas-stop-losing-everything",
@@ -1872,7 +2097,16 @@
       "tags": [
         "思维与决策",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 36743,
+        "reposts": 172,
+        "bookmarks": 829,
+        "likes": 890,
+        "replies": 16,
+        "quotes": 4,
+        "source_created_at": "2026-12-11T13:44:28.000Z"
+      }
     },
     {
       "slug": "uber-vibe-30000-apps",
@@ -1936,7 +2170,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 12006,
+        "reposts": 17,
+        "bookmarks": 125,
+        "likes": 131,
+        "replies": 21,
+        "quotes": 6,
+        "source_created_at": "2026-12-11T04:25:08.000Z"
+      }
     },
     {
       "slug": "learn-anything-research",
@@ -1994,7 +2237,16 @@
       "tags": [
         "成长与表达",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 9998,
+        "reposts": 38,
+        "bookmarks": 232,
+        "likes": 294,
+        "replies": 14,
+        "quotes": 3,
+        "source_created_at": "2026-12-10T07:30:53.000Z"
+      }
     },
     {
       "slug": "metacognition-learning",
@@ -2062,7 +2314,16 @@
       "tags": [
         "成长与表达",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 9894,
+        "reposts": 47,
+        "bookmarks": 287,
+        "likes": 368,
+        "replies": 8,
+        "quotes": 1,
+        "source_created_at": "2026-12-09T08:37:10.000Z"
+      }
     },
     {
       "slug": "evals-for-ai-engineers",
@@ -2120,7 +2381,16 @@
       "tags": [
         "AI 与 Agent",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 111729,
+        "reposts": 134,
+        "bookmarks": 2281,
+        "likes": 1773,
+        "replies": 53,
+        "quotes": 13,
+        "source_created_at": "2026-12-09T02:55:41.000Z"
+      }
     },
     {
       "slug": "marketing-tricks",
@@ -2178,7 +2448,16 @@
       "tags": [
         "成长与表达",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 6856,
+        "reposts": 30,
+        "bookmarks": 207,
+        "likes": 251,
+        "replies": 11,
+        "quotes": 1,
+        "source_created_at": "2026-12-08T14:12:38.000Z"
+      }
     },
     {
       "slug": "quantum-engineering",
@@ -2246,7 +2525,16 @@
       "tags": [
         "网络与系统",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 34827,
+        "reposts": 179,
+        "bookmarks": 855,
+        "likes": 1052,
+        "replies": 34,
+        "quotes": 11,
+        "source_created_at": "2026-12-08T05:13:24.000Z"
+      }
     },
     {
       "slug": "pattern-recognition",
@@ -2314,7 +2602,16 @@
       "tags": [
         "思维与决策",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 24274,
+        "reposts": 146,
+        "bookmarks": 786,
+        "likes": 1005,
+        "replies": 18,
+        "quotes": 2,
+        "source_created_at": "2026-12-07T13:53:21.000Z"
+      }
     },
     {
       "slug": "inference-engineering",
@@ -2382,7 +2679,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 92695,
+        "reposts": 159,
+        "bookmarks": 1778,
+        "likes": 1448,
+        "replies": 21,
+        "quotes": 7,
+        "source_created_at": "2026-12-07T02:49:30.000Z"
+      }
     },
     {
       "slug": "ontology-ai-agents",
@@ -2450,7 +2756,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 39586,
+        "reposts": 70,
+        "bookmarks": 1073,
+        "likes": 720,
+        "replies": 30,
+        "quotes": 8,
+        "source_created_at": "2026-12-06T13:21:27.000Z"
+      }
     },
     {
       "slug": "decision-making-ideas-dangerously-clear-headed",
@@ -2518,7 +2833,16 @@
       "tags": [
         "思维与决策",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 7904,
+        "reposts": 21,
+        "bookmarks": 224,
+        "likes": 291,
+        "replies": 10,
+        "quotes": 1,
+        "source_created_at": "2026-12-06T09:15:19.000Z"
+      }
     },
     {
       "slug": "agents-full-workday",
@@ -2586,7 +2910,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 3816,
+        "reposts": 1,
+        "bookmarks": 50,
+        "likes": 63,
+        "replies": 19,
+        "quotes": 2,
+        "source_created_at": "2026-12-06T05:04:29.000Z"
+      }
     },
     {
       "slug": "statistics-ideas-dangerously-smart",
@@ -2654,7 +2987,16 @@
       "tags": [
         "思维与决策",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 341480,
+        "reposts": 296,
+        "bookmarks": 3952,
+        "likes": 3084,
+        "replies": 23,
+        "quotes": 10,
+        "source_created_at": "2026-12-05T15:10:46.000Z"
+      }
     },
     {
       "slug": "why-fixes-make-things-worse",
@@ -2722,7 +3064,16 @@
       "tags": [
         "网络与系统",
         "后端与系统设计"
-      ]
+      ],
+      "source_metrics": {
+        "views": 17433,
+        "reposts": 37,
+        "bookmarks": 543,
+        "likes": 461,
+        "replies": 8,
+        "quotes": 1,
+        "source_created_at": "2026-12-05T07:50:51.000Z"
+      }
     },
     {
       "slug": "product-words-features",
@@ -2815,7 +3166,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 10479,
+        "reposts": 17,
+        "bookmarks": 346,
+        "likes": 291,
+        "replies": 10,
+        "quotes": 1,
+        "source_created_at": "2026-12-04T18:28:38.000Z"
+      }
     },
     {
       "slug": "ugly-ui-words",
@@ -2908,7 +3268,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 132015,
+        "reposts": 137,
+        "bookmarks": 4082,
+        "likes": 2448,
+        "replies": 37,
+        "quotes": 7,
+        "source_created_at": "2026-12-04T14:41:42.000Z"
+      }
     },
     {
       "slug": "psychology-tricks-apps-hooked",
@@ -2976,7 +3345,16 @@
       "tags": [
         "思维与决策",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 4432,
+        "reposts": 18,
+        "bookmarks": 107,
+        "likes": 105,
+        "replies": 5,
+        "quotes": 1,
+        "source_created_at": "2026-12-04T06:24:38.000Z"
+      }
     },
     {
       "slug": "ranked-ai-agents-reliable",
@@ -3032,7 +3410,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 3518,
+        "reposts": 6,
+        "bookmarks": 50,
+        "likes": 65,
+        "replies": 11,
+        "quotes": 1,
+        "source_created_at": "2026-12-04T04:39:08.000Z"
+      }
     },
     {
       "slug": "ai-slop-production-words",
@@ -3125,7 +3512,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 334527,
+        "reposts": 248,
+        "bookmarks": 6399,
+        "likes": 4023,
+        "replies": 63,
+        "quotes": 15,
+        "source_created_at": "2026-12-03T17:08:29.000Z"
+      }
     },
     {
       "slug": "12-words-build-software",
@@ -3218,7 +3614,16 @@
       "tags": [
         "软件工程",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 425236,
+        "reposts": 554,
+        "bookmarks": 13290,
+        "likes": 7514,
+        "replies": 99,
+        "quotes": 36,
+        "source_created_at": "2026-12-03T10:23:48.000Z"
+      }
     },
     {
       "slug": "operating-systems-part-1",
@@ -3285,7 +3690,16 @@
       "tags": [
         "网络与系统",
         "后端与系统设计"
-      ]
+      ],
+      "source_metrics": {
+        "views": 5486,
+        "reposts": 12,
+        "bookmarks": 116,
+        "likes": 162,
+        "replies": 7,
+        "quotes": 1,
+        "source_created_at": "2026-12-02T17:33:43.000Z"
+      }
     },
     {
       "slug": "ai-engineer-hiring",
@@ -3349,7 +3763,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 14493,
+        "reposts": 17,
+        "bookmarks": 371,
+        "likes": 273,
+        "replies": 16,
+        "quotes": 1,
+        "source_created_at": "2026-12-02T06:36:48.000Z"
+      }
     },
     {
       "slug": "backend-engineering-part-2",
@@ -3434,7 +3857,16 @@
       "tags": [
         "网络与系统",
         "后端与系统设计"
-      ]
+      ],
+      "source_metrics": {
+        "views": 28255,
+        "reposts": 117,
+        "bookmarks": 991,
+        "likes": 801,
+        "replies": 12,
+        "quotes": 6,
+        "source_created_at": "2026-12-01T18:26:18.000Z"
+      }
     },
     {
       "slug": "backend-engineering-part-1",
@@ -3519,7 +3951,16 @@
       "tags": [
         "网络与系统",
         "后端与系统设计"
-      ]
+      ],
+      "source_metrics": {
+        "views": 198066,
+        "reposts": 480,
+        "bookmarks": 5268,
+        "likes": 3266,
+        "replies": 38,
+        "quotes": 10,
+        "source_created_at": "2026-12-01T08:45:43.000Z"
+      }
     },
     {
       "slug": "system-design-patterns",
@@ -3583,7 +4024,16 @@
       "tags": [
         "网络与系统",
         "后端与系统设计"
-      ]
+      ],
+      "source_metrics": {
+        "views": 15616,
+        "reposts": 52,
+        "bookmarks": 490,
+        "likes": 500,
+        "replies": 7,
+        "quotes": 4,
+        "source_created_at": "2026-12-01T06:28:16.000Z"
+      }
     },
     {
       "slug": "neuroplasticity",
@@ -3647,7 +4097,16 @@
       "tags": [
         "成长与表达",
         "其他"
-      ]
+      ],
+      "source_metrics": {
+        "views": 23928,
+        "reposts": 150,
+        "bookmarks": 685,
+        "likes": 985,
+        "replies": 2,
+        "quotes": 2,
+        "source_created_at": "2026-11-30T18:34:45.000Z"
+      }
     },
     {
       "slug": "rate-limiter",
@@ -3711,7 +4170,16 @@
       "tags": [
         "网络与系统",
         "网络与基础设施"
-      ]
+      ],
+      "source_metrics": {
+        "views": 8290,
+        "reposts": 24,
+        "bookmarks": 253,
+        "likes": 299,
+        "replies": 9,
+        "quotes": 2,
+        "source_created_at": "2026-11-30T15:01:54.000Z"
+      }
     },
     {
       "slug": "docker",
@@ -3775,7 +4243,16 @@
       "tags": [
         "网络与系统",
         "网络与基础设施"
-      ]
+      ],
+      "source_metrics": {
+        "views": 14829,
+        "reposts": 68,
+        "bookmarks": 438,
+        "likes": 520,
+        "replies": 14,
+        "quotes": 4,
+        "source_created_at": "2026-11-30T07:42:52.000Z"
+      }
     },
     {
       "slug": "networking",
@@ -3837,7 +4314,16 @@
       "tags": [
         "网络与系统",
         "网络与基础设施"
-      ]
+      ],
+      "source_metrics": {
+        "views": 38552,
+        "reposts": 168,
+        "bookmarks": 1286,
+        "likes": 1152,
+        "replies": 16,
+        "quotes": 6,
+        "source_created_at": "2026-11-30T05:10:17.000Z"
+      }
     },
     {
       "slug": "harness-engineering",
@@ -3901,7 +4387,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 88678,
+        "reposts": 152,
+        "bookmarks": 1735,
+        "likes": 1249,
+        "replies": 33,
+        "quotes": 17,
+        "source_created_at": "2026-11-29T18:39:29.000Z"
+      }
     },
     {
       "slug": "ai-engineering",
@@ -3963,7 +4458,16 @@
       "tags": [
         "AI 与 Agent",
         "AI 工程"
-      ]
+      ],
+      "source_metrics": {
+        "views": 100256,
+        "reposts": 234,
+        "bookmarks": 2727,
+        "likes": 1832,
+        "replies": 35,
+        "quotes": 13,
+        "source_created_at": "2026-11-29T12:02:42.000Z"
+      }
     },
     {
       "slug": "system-design-part-2",
@@ -4027,7 +4531,16 @@
       "tags": [
         "网络与系统",
         "后端与系统设计"
-      ]
+      ],
+      "source_metrics": {
+        "views": 70394,
+        "reposts": 169,
+        "bookmarks": 2215,
+        "likes": 1353,
+        "replies": 23,
+        "quotes": 10,
+        "source_created_at": "2026-11-29T02:09:37.000Z"
+      }
     },
     {
       "slug": "system-design-part-1",
@@ -4089,7 +4602,16 @@
       "tags": [
         "网络与系统",
         "后端与系统设计"
-      ]
+      ],
+      "source_metrics": {
+        "views": 781082,
+        "reposts": 948,
+        "bookmarks": 14758,
+        "likes": 6752,
+        "replies": 92,
+        "quotes": 64,
+        "source_created_at": "2026-11-28T12:14:20.000Z"
+      }
     }
   ],
   "topic_labels": {
@@ -4098,5 +4620,6 @@
     "软件工程": "Software Engineering",
     "思维与决策": "Thinking & Decisions",
     "成长与表达": "Growth & Expression"
-  }
+  },
+  "metrics_updated_at": "2026-12-18"
 }
