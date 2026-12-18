@@ -6,7 +6,7 @@
   <title>英文知识图卡中文译文合集</title>
   <meta name="description" content="高质量英文多页知识图卡的中文译文合集。原卡来自 Vineer Pasam、Sumit Jha、Alex Prompter 等作者，中文版由 @MaiYangAI 翻译。Bilingual Chinese translations of English multi-page knowledge cards from multiple authors.">
   <link rel="canonical" href="https://yangwenmai.github.io/cards/">
-  <meta name="theme-color" content="#f4f1ec">
+  <meta name="theme-color" content="#f2efe8">
   <meta property="og:site_name" content="英文知识图卡中文译文合集">
   <meta property="og:title" content="英文知识图卡中文译文合集">
   <meta property="og:description" content="Bilingual Chinese translations of English multi-page knowledge cards from Vineer Pasam, Sumit Jha, Alex Prompter, and others. Translated by @MaiYangAI.">
@@ -24,6 +24,9 @@
   <meta name="twitter:description" content="Bilingual Chinese translations of English multi-page knowledge cards from multiple authors. Translated by @MaiYangAI.">
   <meta name="twitter:image" content="https://yangwenmai.github.io/cards/og.jpg">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
   <script>
     (function () {
@@ -35,7 +38,7 @@
       } catch (e) {}
       document.documentElement.setAttribute("data-theme", t);
       var m = document.querySelector('meta[name="theme-color"]');
-      if (m) m.setAttribute("content", t === "dark" ? "#13110f" : "#f4f1ec");
+      if (m) m.setAttribute("content", t === "dark" ? "#141816" : "#f2efe8");
     })();
   </script>
 </head>
@@ -43,10 +46,21 @@
   <a class="skip" id="skip" href="#app">跳到内容</a>
   <header class="top">
     <div class="wrap bar">
-      <h1 class="brand"><a id="brand-link" href="#/"><span class="mark" aria-hidden="true"></span><span id="brand-name">知识图卡</span></a></h1>
+      <h1 class="brand">
+        <a id="brand-link" href="#/">
+          <span class="mark" aria-hidden="true"></span>
+          <span id="brand-name">知识图卡</span>
+        </a>
+      </h1>
+      <label class="search-shell" for="q">
+        <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+          <path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+        </svg>
+        <input id="q" class="search" type="search" placeholder="搜索标题、作者、主题…" aria-label="搜索标题、作者、主题" autocomplete="off" autocapitalize="off" enterkeyhint="search">
+      </label>
       <div class="tools">
         <div class="lang" role="group" id="lang" aria-label="语言">
-          <button type="button" id="lang-zh" aria-pressed="true">中文</button>
+          <button type="button" id="lang-zh" aria-pressed="true">中</button>
           <button type="button" id="lang-en" aria-pressed="false">EN</button>
         </div>
         <a id="github" class="github" href="https://github.com/yangwenmai/cards" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="源代码">
@@ -54,7 +68,7 @@
             <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
           </svg>
         </a>
-        <button type="button" id="theme">
+        <button type="button" id="theme" class="icon-btn">
           <span class="when-light">深色</span>
           <span class="when-dark">浅色</span>
         </button>
@@ -63,22 +77,39 @@
   </header>
   <main id="app" class="wrap">
     <div id="home">
-      <p class="intro" id="intro"></p>
-      <div id="stats" class="stats"></div>
-      <div class="toolbar">
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow" id="hero-eyebrow">MaiYangAI · Bilingual Cards</p>
+        <h2 class="hero-title" id="hero-title">英文知识图卡中文译文合集</h2>
+        <p class="intro" id="intro"></p>
+        <div id="stats" class="stats"></div>
+      </section>
+
+      <div class="discover" id="discover">
         <div class="filter-panels">
-          <div class="filter-row">
-            <span class="filter-label" id="author-filter-label">作者</span>
-            <div id="author-filters" class="filters" role="group" aria-labelledby="author-filter-label"></div>
-          </div>
           <div class="filter-row">
             <span class="filter-label" id="topic-filter-label">主题</span>
             <div id="topic-filters" class="filters" role="group" aria-labelledby="topic-filter-label"></div>
           </div>
+          <div class="filter-row">
+            <span class="filter-label" id="author-filter-label">作者</span>
+            <div id="author-filters" class="filters" role="group" aria-labelledby="author-filter-label"></div>
+          </div>
         </div>
-        <input id="q" class="search" type="search" placeholder="搜索标题、简介、主题或作者" aria-label="搜索标题、简介、主题或作者" autocomplete="off" autocapitalize="off" enterkeyhint="search">
+        <div class="discover-tools">
+          <label class="sort-shell" for="sort">
+            <span id="sort-label">排序</span>
+            <select id="sort" class="sort">
+              <option value="newest">最新优先</option>
+              <option value="oldest">最早优先</option>
+              <option value="pages">页数最多</option>
+              <option value="title">标题</option>
+            </select>
+          </label>
+          <button type="button" id="reset-filters" class="reset" hidden>清除筛选</button>
+          <p id="result" class="result" aria-live="polite"></p>
+        </div>
       </div>
-      <p id="result" class="result" aria-live="polite"></p>
+
       <div id="catalog"></div>
       <noscript><p class="error">需要 JavaScript 才能从 data.json 列出图卡。JavaScript is required to load the cards from data.json.</p></noscript>
     </div>

@@ -19,6 +19,8 @@ const authorFiltersEl = document.getElementById("author-filters");
 const topicFiltersEl = document.getElementById("topic-filters");
 const resultEl = document.getElementById("result");
 const searchEl = document.getElementById("q");
+const sortEl = document.getElementById("sort");
+const resetEl = document.getElementById("reset-filters");
 const lightbox = document.getElementById("lightbox");
 const lbDialog = document.getElementById("lb-dialog");
 const lbStage = document.getElementById("lb-stage");
@@ -38,6 +40,7 @@ const state = {
   lang: "zh",
   author: ALL,
   topic: ALL,
+  sort: "newest",
   q: "",
   homeScroll: 0,
   booted: false,
@@ -59,7 +62,7 @@ function t(key) {
     pages: en ? "pages" : "页",
     updated: en ? "Updated" : "最近更新",
     all: en ? "All" : "全部",
-    search: en ? "Search titles, summaries, topics, or authors" : "搜索标题、简介、主题或作者",
+    search: en ? "Search title, author, topic…" : "搜索标题、作者、主题…",
     empty: en ? "No matching cards" : "没有匹配的图卡",
     missing: en ? "No such set" : "没有这一套",
     back: en ? "All cards" : "全部图卡",
@@ -67,6 +70,7 @@ function t(key) {
     newTitle: en ? "Last 7 days" : "近 7 天",
     original: en ? "Original" : "原帖",
     mai: en ? "Mai's post" : "Mai 的帖子",
+    quote: en ? "Mai's quote" : "Mai 的引用",
     dateTitle: en ? "Original date" : "原帖日期",
     copy: en ? "Copy link" : "复制链接",
     copied: en ? "Copied" : "已复制",
@@ -88,7 +92,18 @@ function t(key) {
     authorFilter: en ? "Author" : "作者",
     topicFilter: en ? "Topic" : "主题",
     by: en ? "By" : "作者",
-    langGroup: en ? "Language" : "语言"
+    langGroup: en ? "Language" : "语言",
+    sort: en ? "Sort" : "排序",
+    sortNewest: en ? "Newest first" : "最新优先",
+    sortOldest: en ? "Oldest first" : "最早优先",
+    sortPages: en ? "Most pages" : "页数最多",
+    sortTitle: en ? "Title" : "标题",
+    reset: en ? "Clear filters" : "清除筛选",
+    showing: en ? "Showing" : "显示",
+    of: en ? "of" : "/",
+    readerZh: en ? "Chinese" : "中文译文",
+    readerEn: en ? "English original" : "英文原版",
+    heroEyebrow: en ? "MaiYangAI · Bilingual Cards" : "MaiYangAI · 双语图卡"
   };
   return text[key] || "";
 }
@@ -179,7 +194,14 @@ function authorLabel(key) {
   const item = state.items.find((entry) => authorKey(entry) === key);
   if (!item) return key;
   const author = authorOf(item);
-  return state.lang === "en" ? author.name : `${author.name}（${author.handle}）`;
+  return author.name || author.handle || key;
+}
+
+function authorFullLabel(item) {
+  const author = authorOf(item);
+  return state.lang === "en"
+    ? `${author.name} (${author.handle})`
+    : `${author.name}（${author.handle}）`;
 }
 
 function topicOf(item) {
@@ -204,11 +226,11 @@ function authorAttribution(item) {
   label.textContent = `${t("by")} `;
   wrap.append(label);
   if (author.url) {
-    const link = extLink(author.url, state.lang === "en" ? `${author.name} (${author.handle})` : `${author.name}（${author.handle}）`);
+    const link = extLink(author.url, authorFullLabel(item));
     link.className = "author-link";
     wrap.append(link);
   } else {
-    wrap.append(document.createTextNode(state.lang === "en" ? `${author.name} (${author.handle})` : `${author.name}（${author.handle}）`));
+    wrap.append(document.createTextNode(authorFullLabel(item)));
   }
   return wrap;
 }
@@ -278,16 +300,15 @@ function topicsOf(item) {
 }
 
 function haystack(item) {
-  const topics = state.lang === "en" && Array.isArray(item.topics_en) ? item.topics_en : (item.topics || []);
-  const summary = state.lang === "en" ? item.summary_en : item.summary_zh;
-  const titles = [item.title_zh, item.title_en];
+  const topics = [...(Array.isArray(item.topics) ? item.topics : []), ...(Array.isArray(item.topics_en) ? item.topics_en : [])];
   const author = authorOf(item);
   const tags = Array.isArray(item.tags) ? item.tags : [];
-  return [...titles, summary, ...topics, topicOf(item), item.topic_en, author.name, author.handle, ...tags]
-    .map(textOf)
-    .filter(Boolean)
-    .join("\n")
-    .toLowerCase();
+  const bits = [
+    item.title_zh, item.title_en, item.summary_zh, item.summary_en,
+    item.topic, item.topic_en, item.category, item.category_en,
+    author.name, author.handle, ...tags, ...topics
+  ];
+  return bits.map(textOf).filter(Boolean).join("\n").toLowerCase();
 }
 
 function altText(item, index) {
@@ -360,7 +381,7 @@ function linkRow(item) {
   const original = safeUrl(item.original_url);
   const mai = safeUrl(item.mai_url);
   if (original) row.append(extLink(original, t("original")));
-  if (mai) row.append(extLink(mai, t("mai")));
+  if (mai) row.append(extLink(mai, t("quote")));
   const replies = Array.isArray(item.mai_reply_urls) ? item.mai_reply_urls.map(safeUrl).filter(Boolean) : [];
   replies.forEach((href, i) => {
     row.append(extLink(href, replyLabel(i + 1, replies.length)));
@@ -427,6 +448,13 @@ function card(item) {
     img.loading = "lazy";
     img.decoding = "async";
     thumb.append(img);
+    const pages = pageCount(item);
+    if (pages) {
+      const pagesBadge = document.createElement("span");
+      pagesBadge.className = "pages-badge";
+      pagesBadge.textContent = pageCountLabel(pages);
+      thumb.append(pagesBadge);
+    }
     if (isNew(item.original_date)) {
       const badge = document.createElement("span");
       badge.className = "badge";
@@ -441,12 +469,24 @@ function card(item) {
 
   const body = document.createElement("div");
   body.className = "body";
+
+  const metaRow = document.createElement("div");
+  metaRow.className = "card-meta-row";
+  const topic = topicOf(item);
+  if (topic) {
+    const pill = document.createElement("span");
+    pill.className = "topic-pill";
+    pill.textContent = topicLabel(topic);
+    metaRow.append(pill);
+  }
   if (Number.isInteger(item.part) && item.part > 0) {
-    const part = document.createElement("p");
+    const part = document.createElement("span");
     part.className = "part";
     part.textContent = partLabel(item.part);
-    body.append(part);
+    metaRow.append(part);
   }
+  if (metaRow.childNodes.length) body.append(metaRow);
+
   const h3 = document.createElement("h3");
   const titleLink = document.createElement("a");
   titleLink.className = "stretch";
@@ -456,17 +496,27 @@ function card(item) {
   if (isNew(item.original_date)) titleLink.setAttribute("aria-label", `${titleText}, ${t("new")}`);
   h3.append(titleLink);
   body.append(h3);
-  body.append(authorAttribution(item));
-  const en = optionalText("p", "en", secondaryTitle(item));
-  const summary = optionalText("p", "summary", summaryText(item));
-  const meta = metaLine(item);
-  const chips = chipList(item);
-  if (en) body.append(en);
-  if (summary) body.append(summary);
-  if (meta) body.append(meta);
-  if (chips) body.append(chips);
-  const links = linkRow(item);
-  if (links) body.append(links);
+
+  const author = document.createElement("p");
+  author.className = "author";
+  author.textContent = authorOf(item).name;
+  body.append(author);
+
+  const secondary = optionalText("p", "en", secondaryTitle(item));
+  if (secondary) body.append(secondary);
+
+  const date = dateLabel(item.original_date);
+  if (date) {
+    const meta = document.createElement("p");
+    meta.className = "meta";
+    const time = document.createElement("time");
+    time.dateTime = item.original_date;
+    time.title = t("dateTitle");
+    time.textContent = date;
+    meta.append(time);
+    body.append(meta);
+  }
+
   article.append(body);
   return article;
 }
@@ -498,7 +548,14 @@ function unitsFor(list) {
       return timeOf(b) - timeOf(a);
     });
   });
-  units.sort((a, b) => b.date - a.date || a.name.localeCompare(b.name, "zh"));
+  // Keep the caller's sort order (newest / oldest / title / pages).
+  const order = new Map();
+  list.forEach((item, index) => order.set(item, index));
+  units.sort((a, b) => {
+    const ai = Math.min(...a.items.map((item) => order.has(item) ? order.get(item) : 9999));
+    const bi = Math.min(...b.items.map((item) => order.has(item) ? order.get(item) : 9999));
+    return ai - bi;
+  });
   const blocks = [];
   let singles = null;
   const flush = () => {
@@ -528,6 +585,22 @@ function visibleItems() {
     if (q && !haystack(item).includes(q)) return false;
     return true;
   });
+}
+
+function sortedItems(list) {
+  const items = list.slice();
+  const sort = state.sort || "newest";
+  items.sort((a, b) => {
+    if (sort === "oldest") return timeOf(a) - timeOf(b) || primaryTitle(a).localeCompare(primaryTitle(b), "zh");
+    if (sort === "pages") return pageCount(b) - pageCount(a) || timeOf(b) - timeOf(a);
+    if (sort === "title") return primaryTitle(a).localeCompare(primaryTitle(b), state.lang === "en" ? "en" : "zh");
+    return timeOf(b) - timeOf(a) || primaryTitle(a).localeCompare(primaryTitle(b), "zh");
+  });
+  return items;
+}
+
+function filtersActive() {
+  return state.author !== ALL || state.topic !== ALL || !!state.q.trim();
 }
 
 function categorySequence(list) {
@@ -594,7 +667,16 @@ function uniqueTopics() {
   return ordered;
 }
 
-function renderFilterGroup(container, values, selected, datasetKey, labelFn, onPick) {
+function countMatching(predicate) {
+  const q = state.q.trim().toLowerCase();
+  return state.items.filter((item) => {
+    if (!predicate(item)) return false;
+    if (q && !haystack(item).includes(q)) return false;
+    return true;
+  }).length;
+}
+
+function renderFilterGroup(container, values, selected, datasetKey, labelFn, countFn, onPick) {
   if (!container) return;
   container.replaceChildren();
   values.forEach((value) => {
@@ -602,7 +684,17 @@ function renderFilterGroup(container, values, selected, datasetKey, labelFn, onP
     btn.type = "button";
     btn.className = "filter";
     btn.dataset[datasetKey] = value;
-    btn.textContent = labelFn(value);
+    const label = document.createElement("span");
+    label.className = "filter-text";
+    label.textContent = labelFn(value);
+    btn.append(label);
+    const count = countFn(value);
+    if (Number.isFinite(count)) {
+      const badge = document.createElement("span");
+      badge.className = "count";
+      badge.textContent = String(count);
+      btn.append(badge);
+    }
     btn.setAttribute("aria-pressed", value === selected ? "true" : "false");
     btn.addEventListener("click", () => onPick(value));
     container.append(btn);
@@ -611,29 +703,41 @@ function renderFilterGroup(container, values, selected, datasetKey, labelFn, onP
 
 function renderFilters() {
   renderFilterGroup(
-    authorFiltersEl,
-    [ALL, ...uniqueAuthors()],
-    state.author,
-    "author",
-    authorLabel,
-    (value) => {
-      state.author = value;
-      syncFilters();
-      renderCatalog();
-    }
-  );
-  renderFilterGroup(
     topicFiltersEl,
     [ALL, ...uniqueTopics()],
     state.topic,
     "topic",
     topicLabel,
+    (value) => countMatching((item) => {
+      if (state.author !== ALL && authorKey(item) !== state.author) return false;
+      if (value !== ALL && topicOf(item) !== value) return false;
+      return true;
+    }),
     (value) => {
       state.topic = value;
-      syncFilters();
+      renderFilters();
       renderCatalog();
     }
   );
+  renderFilterGroup(
+    authorFiltersEl,
+    [ALL, ...uniqueAuthors()],
+    state.author,
+    "author",
+    authorLabel,
+    (value) => countMatching((item) => {
+      if (state.topic !== ALL && topicOf(item) !== state.topic) return false;
+      if (value !== ALL && authorKey(item) !== value) return false;
+      return true;
+    }),
+    (value) => {
+      state.author = value;
+      renderFilters();
+      renderCatalog();
+    }
+  );
+  syncReset();
+  syncSortChrome();
 }
 
 function syncFilters() {
@@ -647,10 +751,38 @@ function syncFilters() {
       btn.setAttribute("aria-pressed", btn.dataset.topic === state.topic ? "true" : "false");
     });
   }
+  syncReset();
+}
+
+function syncReset() {
+  if (!resetEl) return;
+  resetEl.hidden = !filtersActive();
+  resetEl.textContent = t("reset");
+}
+
+function syncSortChrome() {
+  if (!sortEl) return;
+  const label = document.getElementById("sort-label");
+  if (label) label.textContent = t("sort");
+  const options = [
+    ["newest", t("sortNewest")],
+    ["oldest", t("sortOldest")],
+    ["pages", t("sortPages")],
+    ["title", t("sortTitle")]
+  ];
+  const current = state.sort || "newest";
+  sortEl.replaceChildren();
+  options.forEach(([value, textLabel]) => {
+    const opt = document.createElement("option");
+    opt.value = value;
+    opt.textContent = textLabel;
+    if (value === current) opt.selected = true;
+    sortEl.append(opt);
+  });
 }
 
 function renderCatalog() {
-  const list = visibleItems();
+  const list = sortedItems(visibleItems());
   catalogEl.replaceChildren();
   if (!list.length) {
     const p = document.createElement("p");
@@ -658,54 +790,35 @@ function renderCatalog() {
     p.textContent = t("empty");
     catalogEl.append(p);
   } else {
-    const { ordered, uncategorized } = categorySequence(list);
-    ordered.forEach((cat) => {
-      const items = list.filter((item) => categoryOf(item) === cat);
-      if (items.length) catalogEl.append(categorySection(cat, items));
+    const grid = document.createElement("div");
+    grid.className = "cards";
+    unitsFor(list).forEach((block) => {
+      if (block.kind === "series") {
+        const box = document.createElement("section");
+        box.className = "series";
+        box.setAttribute("aria-label", block.label || block.name);
+        const label = document.createElement("p");
+        label.className = "series-name";
+        label.textContent = block.label || block.name;
+        const inner = document.createElement("div");
+        inner.className = "cards";
+        block.items.forEach((item) => inner.append(card(item)));
+        box.append(label, inner);
+        grid.append(box);
+      } else {
+        block.items.forEach((item) => grid.append(card(item)));
+      }
     });
-    if (uncategorized) {
-      const items = list.filter((item) => !categoryOf(item));
-      if (items.length) catalogEl.append(categorySection("", items));
-    }
+    catalogEl.append(grid);
   }
-  const filtering = state.author !== ALL || state.topic !== ALL || state.q.trim();
-  resultEl.textContent = state.booted && filtering ? countSets(list.length) : "";
-}
-
-function categorySection(name, items) {
-  const section = document.createElement("section");
-  section.className = "category";
-  if (name) {
-    const head = document.createElement("div");
-    head.className = "cat-head";
-    const h2 = document.createElement("h2");
-    h2.textContent = categoryLabel(name);
-    const count = document.createElement("span");
-    count.textContent = countSets(items.length);
-    head.append(h2, count);
-    section.append(head);
+  if (state.booted) {
+    resultEl.textContent = filtersActive()
+      ? `${t("showing")} ${list.length} ${t("of")} ${state.items.length}`
+      : countSets(list.length);
+  } else {
+    resultEl.textContent = "";
   }
-  unitsFor(items).forEach((block) => {
-    if (block.kind === "series") {
-      const box = document.createElement("section");
-      box.className = "series";
-      box.setAttribute("aria-label", block.label || block.name);
-      const label = document.createElement("p");
-      label.className = "series-name";
-      label.textContent = block.label || block.name;
-      const grid = document.createElement("div");
-      grid.className = "cards";
-      block.items.forEach((item) => grid.append(card(item)));
-      box.append(label, grid);
-      section.append(box);
-    } else {
-      const grid = document.createElement("div");
-      grid.className = "cards";
-      block.items.forEach((item) => grid.append(card(item)));
-      section.append(grid);
-    }
-  });
-  return section;
+  syncReset();
 }
 
 function copyButton() {
@@ -728,6 +841,22 @@ function copyButton() {
   return button;
 }
 
+function readerLangToggle() {
+  const wrap = document.createElement("div");
+  wrap.className = "reader-lang";
+  wrap.setAttribute("role", "group");
+  wrap.setAttribute("aria-label", t("langGroup"));
+  [["zh", t("readerZh")], ["en", t("readerEn")]].forEach(([code, label]) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.textContent = label;
+    btn.setAttribute("aria-pressed", state.lang === code ? "true" : "false");
+    btn.addEventListener("click", () => chooseLang(code));
+    wrap.append(btn);
+  });
+  return wrap;
+}
+
 function buildSet(item) {
   const frag = document.createDocumentFragment();
   const back = document.createElement("a");
@@ -736,6 +865,9 @@ function buildSet(item) {
   back.textContent = t("back");
   frag.append(back);
 
+  const head = document.createElement("div");
+  head.className = "set-head";
+
   const kickerBits = [];
   if (seriesLabel(item)) kickerBits.push(seriesLabel(item));
   if (Number.isInteger(item.part) && item.part > 0) kickerBits.push(partLabel(item.part));
@@ -743,7 +875,7 @@ function buildSet(item) {
     const kicker = document.createElement("p");
     kicker.className = "kicker";
     kicker.textContent = kickerBits.join(" · ");
-    frag.append(kicker);
+    head.append(kicker);
   }
 
   const title = document.createElement("h2");
@@ -751,28 +883,33 @@ function buildSet(item) {
   title.id = "set-title";
   title.tabIndex = -1;
   title.textContent = primaryTitle(item);
-  frag.append(title);
+  head.append(title);
 
-  frag.append(authorAttribution(item));
+  head.append(authorAttribution(item));
   const topicBit = topicLabel(topicOf(item));
   if (topicBit && topicOf(item)) {
     const topicEl = document.createElement("p");
     topicEl.className = "set-topic";
     topicEl.textContent = `${t("topicFilter")} · ${topicBit}`;
-    frag.append(topicEl);
+    head.append(topicEl);
   }
 
   const en = optionalText("p", "set-en", secondaryTitle(item));
   const summary = optionalText("p", "set-summary", summaryText(item));
   const meta = metaLine(item);
-  if (en) frag.append(en);
-  if (summary) frag.append(summary);
-  if (meta) frag.append(meta);
+  if (en) head.append(en);
+  if (summary) head.append(summary);
+  if (meta) head.append(meta);
+  frag.append(head);
 
+  const readerBar = document.createElement("div");
+  readerBar.className = "reader-bar";
+  readerBar.append(readerLangToggle());
   const links = linkRow(item) || document.createElement("div");
   if (!links.classList.contains("links")) links.className = "links";
   links.append(copyButton());
-  frag.append(links);
+  readerBar.append(links);
+  frag.append(readerBar);
 
   const pages = pagesOf(item);
   if (pages.length && topicsOf(item).length) {
@@ -1157,7 +1294,7 @@ function syncThemeButton() {
   if (lightLabel) lightLabel.textContent = t("themeDark");
   if (darkLabel) darkLabel.textContent = t("themeLight");
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute("content", dark ? "#13110f" : "#f4f1ec");
+  if (meta) meta.setAttribute("content", dark ? "#141816" : "#f2efe8");
 }
 
 function bindTheme() {
@@ -1183,11 +1320,36 @@ function bindSearch() {
   searchEl.addEventListener("compositionend", () => {
     composing = false;
     state.q = searchEl.value;
+    renderFilters();
     renderCatalog();
   });
   searchEl.addEventListener("input", () => {
     state.q = searchEl.value;
-    if (!composing) renderCatalog();
+    if (!composing) {
+      renderFilters();
+      renderCatalog();
+    }
+  });
+}
+
+function bindSort() {
+  if (!sortEl) return;
+  sortEl.addEventListener("change", () => {
+    state.sort = sortEl.value || "newest";
+    renderCatalog();
+  });
+}
+
+function bindReset() {
+  if (!resetEl) return;
+  resetEl.addEventListener("click", () => {
+    state.author = ALL;
+    state.topic = ALL;
+    state.q = "";
+    searchEl.value = "";
+    renderFilters();
+    renderCatalog();
+    searchEl.focus();
   });
 }
 
@@ -1264,40 +1426,32 @@ function applyChrome() {
   if (brandLink) brandLink.href = canonicalHash(null, state.lang);
   const skip = document.getElementById("skip");
   if (skip) skip.textContent = t("skip");
+  const heroTitle = document.getElementById("hero-title");
+  if (heroTitle) heroTitle.textContent = t("siteTitle");
+  const heroEyebrow = document.getElementById("hero-eyebrow");
+  if (heroEyebrow) heroEyebrow.textContent = t("heroEyebrow");
   const intro = document.getElementById("intro");
   if (intro) {
     if (lang === "en") {
       fillRich(intro, [
-        "A bilingual collection of Chinese translations of high-quality English multi-page knowledge cards. Originals by ",
-        extLink("https://x.com/vineerpasam", "Vineer Pasam"),
+        "A calm bilingual library of multi-page knowledge cards from ",
+        extLink("https://x.com/vineerpasam", "Vineer"),
         ", ",
         extLink("https://x.com/_sumitjha_", "Sumit Jha"),
         ", ",
         extLink("https://x.com/alex_prompter", "Alex Prompter"),
-        ", ",
-        extLink("https://x.com/charureadss", "charu"),
-        ", ",
-        extLink("https://x.com/booknoteapp", "BookNote"),
-        ", ",
-        extLink("https://x.com/MentalityOfMenX", "Mentality of Men"),
-        ", and others. Chinese versions by ",
+        ", and more. Chinese versions by ",
         extLink("https://x.com/MaiYangAI", "@MaiYangAI"),
         " keep the original layout and quote the source posts on X."
       ]);
     } else {
       fillRich(intro, [
-        "高质量英文多页知识图卡的中文译文合集。原卡来自 ",
-        extLink("https://x.com/vineerpasam", "Vineer Pasam"),
+        "多作者英文多页知识图卡的中文译文合集，收录 ",
+        extLink("https://x.com/vineerpasam", "Vineer"),
         "、",
         extLink("https://x.com/_sumitjha_", "Sumit Jha"),
         "、",
         extLink("https://x.com/alex_prompter", "Alex Prompter"),
-        "、",
-        extLink("https://x.com/charureadss", "charu"),
-        "、",
-        extLink("https://x.com/booknoteapp", "BookNote"),
-        "、",
-        extLink("https://x.com/MentalityOfMenX", "Mentality of Men"),
         " 等作者。中文版由 ",
         extLink("https://x.com/MaiYangAI", "@MaiYangAI"),
         " 翻译，版式与原卡一致，并在 X 上引用原帖发布。"
@@ -1308,24 +1462,32 @@ function applyChrome() {
   if (footer) {
     if (lang === "en") {
       fillRich(footer, [
-        "Original cards by their respective authors, linked on each set. Chinese translations by ",
+        "Original cards by their authors. Chinese translations by ",
         extLink("https://x.com/MaiYangAI", "@MaiYangAI"),
-        ". Site: ",
-        extLink("https://yangwenmai.github.io/cards/", "yangwenmai.github.io/cards"),
+        ". Source on ",
+        extLink("https://github.com/yangwenmai/cards", "GitHub"),
         "."
       ]);
     } else {
       fillRich(footer, [
-        "原卡版权归各原作者，每套图卡均标明作者并链回原帖。中文译文 ",
+        "原卡归各作者所有。中文译文由 ",
         extLink("https://x.com/MaiYangAI", "@MaiYangAI"),
-        "。站点 ",
-        extLink("https://yangwenmai.github.io/cards/", "yangwenmai.github.io/cards"),
+        " 翻译。源码见 ",
+        extLink("https://github.com/yangwenmai/cards", "GitHub"),
         "。"
       ]);
     }
   }
   searchEl.placeholder = t("search");
   searchEl.setAttribute("aria-label", t("search"));
+  if (authorFiltersEl) authorFiltersEl.setAttribute("aria-label", t("authorFilter"));
+  if (topicFiltersEl) topicFiltersEl.setAttribute("aria-label", t("topicFilter"));
+  const authorFilterLabel = document.getElementById("author-filter-label");
+  if (authorFilterLabel) authorFilterLabel.textContent = t("authorFilter");
+  const topicFilterLabel = document.getElementById("topic-filter-label");
+  if (topicFilterLabel) topicFilterLabel.textContent = t("topicFilter");
+  syncSortChrome();
+  syncReset();
   const authorLabelEl = document.getElementById("author-filter-label");
   const topicLabelEl = document.getElementById("topic-filter-label");
   if (authorLabelEl) authorLabelEl.textContent = t("authorFilter");
@@ -1367,6 +1529,7 @@ function chooseLang(lang) {
       renderFilters();
       renderCatalog();
       state.currentSlug = "";
+      if (!lightbox.hidden && state.lbItem) paintLightbox();
     }
   }
   if ((location.hash || "#/") !== next) location.hash = next;
@@ -1392,6 +1555,8 @@ async function init() {
   bindTheme();
   bindLightbox();
   bindSearch();
+  bindSort();
+  bindReset();
   bindScrollMemory();
   applyChrome();
   try {
