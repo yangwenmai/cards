@@ -145,9 +145,21 @@ function textOf(value) {
   return typeof value === "string" ? value.trim() : "";
 }
 
-function timeOf(item) {
-  const t = Date.parse(item.original_date || "");
+function parseTime(iso) {
+  const t = Date.parse(iso || "");
   return Number.isNaN(t) ? 0 : t;
+}
+
+function activityDate(item) {
+  // Prefer the latest of original post vs Mai publish time for sorting / "updated".
+  const original = textOf(item && item.original_date);
+  const mai = textOf(item && item.mai_published_at);
+  if (original && mai) return parseTime(mai) >= parseTime(original) ? mai : original;
+  return mai || original || "";
+}
+
+function timeOf(item) {
+  return parseTime(activityDate(item));
 }
 
 function dateLabel(iso) {
@@ -156,9 +168,10 @@ function dateLabel(iso) {
   return m ? m[1] : "";
 }
 
-function isNew(iso) {
-  const t = Date.parse(iso || "");
-  if (Number.isNaN(t)) return false;
+function isNew(itemOrIso) {
+  const iso = typeof itemOrIso === "string" ? itemOrIso : activityDate(itemOrIso);
+  const t = parseTime(iso);
+  if (!t) return false;
   const now = Date.now();
   return t <= now + 36 * 60 * 60 * 1000 && now - t <= WEEK;
 }
@@ -436,6 +449,7 @@ function optionalText(tag, className, text) {
 function card(item) {
   const article = document.createElement("article");
   article.className = "card";
+  const fresh = isNew(item);
   const cover = coverOf(item);
   if (cover) {
     const thumb = document.createElement("div");
@@ -448,20 +462,6 @@ function card(item) {
     img.loading = "lazy";
     img.decoding = "async";
     thumb.append(img);
-    const pages = pageCount(item);
-    if (pages) {
-      const pagesBadge = document.createElement("span");
-      pagesBadge.className = "pages-badge";
-      pagesBadge.textContent = pageCountLabel(pages);
-      thumb.append(pagesBadge);
-    }
-    if (isNew(item.original_date)) {
-      const badge = document.createElement("span");
-      badge.className = "badge";
-      badge.textContent = t("new");
-      badge.title = t("newTitle");
-      thumb.append(badge);
-    }
     article.append(thumb);
   } else {
     article.classList.add("no-cover");
@@ -479,6 +479,20 @@ function card(item) {
     pill.textContent = topicLabel(topic);
     metaRow.append(pill);
   }
+  const pages = pageCount(item);
+  if (pages) {
+    const pagesBadge = document.createElement("span");
+    pagesBadge.className = "pages-badge";
+    pagesBadge.textContent = pageCountLabel(pages);
+    metaRow.append(pagesBadge);
+  }
+  if (fresh) {
+    const badge = document.createElement("span");
+    badge.className = "badge";
+    badge.textContent = t("new");
+    badge.title = t("newTitle");
+    metaRow.append(badge);
+  }
   if (Number.isInteger(item.part) && item.part > 0) {
     const part = document.createElement("span");
     part.className = "part";
@@ -493,7 +507,7 @@ function card(item) {
   titleLink.href = canonicalHash({ slug: item.slug }, state.lang);
   const titleText = primaryTitle(item);
   titleLink.textContent = titleText;
-  if (isNew(item.original_date)) titleLink.setAttribute("aria-label", `${titleText}, ${t("new")}`);
+  if (fresh) titleLink.setAttribute("aria-label", `${titleText}, ${t("new")}`);
   h3.append(titleLink);
   body.append(h3);
 
@@ -623,10 +637,11 @@ function renderStats() {
   let latest = "";
   let latestT = -Infinity;
   state.items.forEach((item) => {
-    const t = timeOf(item);
-    if (t > latestT && dateLabel(item.original_date)) {
+    const iso = activityDate(item);
+    const t = parseTime(iso);
+    if (t > latestT && dateLabel(iso)) {
       latestT = t;
-      latest = item.original_date;
+      latest = iso;
     }
   });
   statsEl.replaceChildren();
