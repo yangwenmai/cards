@@ -3,7 +3,9 @@
     "后端与系统设计": "Backend & System Design",
     "网络与基础设施": "Networking & Infrastructure",
     "AI 工程": "AI Engineering",
-    "其他": "Other"
+    "其他": "Other",
+    "软件工程": "Software Engineering",
+    "心理与自我": "Psychology & Self"
   },
   "series": [
     {
@@ -78,7 +80,18 @@
           "images-en/backend-engineering-part-1/p10.webp"
         ]
       },
-      "translation": "translations/backend-engineering-part-1.md"
+      "translation": "translations/backend-engineering-part-1.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "后端与系统设计"
+      ]
     },
     {
       "slug": "backend-engineering-part-2",
@@ -152,7 +165,18 @@
           "images-en/backend-engineering-part-2/p10.webp"
         ]
       },
-      "translation": "translations/backend-engineering-part-2.md"
+      "translation": "translations/backend-engineering-part-2.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "后端与系统设计"
+      ]
     },
     {
       "slug": "system-design-part-1",
@@ -203,7 +227,18 @@
           "images-en/system-design-part-1/p05.webp"
         ]
       },
-      "translation": "translations/system-design-part-1.md"
+      "translation": "translations/system-design-part-1.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "后端与系统设计"
+      ]
     },
     {
       "slug": "system-design-part-2",
@@ -256,7 +291,18 @@
           "images-en/system-design-part-2/p05.webp"
         ]
       },
-      "translation": "translations/system-design-part-2.md"
+      "translation": "translations/system-design-part-2.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "后端与系统设计"
+      ]
     },
     {
       "slug": "system-design-patterns",
@@ -309,7 +355,18 @@
           "images-en/system-design-patterns/p05.webp"
         ]
       },
-      "translation": "translations/system-design-patterns.md"
+      "translation": "translations/system-design-patterns.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "后端与系统设计"
+      ]
     },
     {
       "slug": "rate-limiter",
@@ -362,7 +419,18 @@
           "images-en/rate-limiter/p05.webp"
         ]
       },
-      "translation": "translations/rate-limiter.md"
+      "translation": "translations/rate-limiter.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "网络与基础设施"
+      ]
     },
     {
       "slug": "docker",
@@ -415,7 +483,18 @@
           "images-en/docker/p05.webp"
         ]
       },
-      "translation": "translations/docker.md"
+      "translation": "translations/docker.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "网络与基础设施"
+      ]
     },
     {
       "slug": "networking",
@@ -466,7 +545,18 @@
           "images-en/networking/p05.webp"
         ]
       },
-      "translation": "translations/networking.md"
+      "translation": "translations/networking.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "网络与基础设施"
+      ]
     },
     {
       "slug": "harness-engineering",
@@ -519,7 +609,18 @@
           "images-en/harness-engineering/p05.webp"
         ]
       },
-      "translation": "translations/harness-engineering.md"
+      "translation": "translations/harness-engineering.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "ai-engineering",
@@ -570,7 +671,18 @@
           "images-en/ai-engineering/p05.webp"
         ]
       },
-      "translation": "translations/ai-engineering.md"
+      "translation": "translations/ai-engineering.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "neuroplasticity",
@@ -623,7 +735,18 @@
           "images-en/neuroplasticity/p05.webp"
         ]
       },
-      "translation": "translations/neuroplasticity.md"
+      "translation": "translations/neuroplasticity.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "其他"
+      ]
     },
     {
       "slug": "ai-engineer-hiring",
@@ -676,7 +799,18 @@
           "images-en/ai-engineer-hiring/p04.webp"
         ]
       },
-      "translation": "translations/ai-engineer-hiring.md"
+      "translation": "translations/ai-engineer-hiring.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "operating-systems-part-1",
@@ -732,7 +866,18 @@
           "images-en/operating-systems-part-1/p02.webp"
         ]
       },
-      "translation": "translations/operating-systems-part-1.md"
+      "translation": "translations/operating-systems-part-1.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "后端与系统设计"
+      ]
     },
     {
       "slug": "12-words-build-software",
@@ -814,7 +959,18 @@
           "images-en/12-words-build-software/p12.webp"
         ]
       },
-      "translation": "translations/12-words-build-software.md"
+      "translation": "translations/12-words-build-software.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "软件工程",
+      "topic_en": "Software Engineering",
+      "tags": [
+        "软件工程",
+        "其他"
+      ]
     },
     {
       "slug": "ai-slop-production-words",
@@ -896,7 +1052,18 @@
           "images-en/ai-slop-production-words/p12.webp"
         ]
       },
-      "translation": "translations/ai-slop-production-words.md"
+      "translation": "translations/ai-slop-production-words.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "psychology-tricks-apps-hooked",
@@ -953,7 +1120,18 @@
           "images-en/psychology-tricks-apps-hooked/p06.webp"
         ]
       },
-      "translation": "translations/psychology-tricks-apps-hooked.md"
+      "translation": "translations/psychology-tricks-apps-hooked.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ]
     },
     {
       "slug": "ranked-ai-agents-reliable",
@@ -998,7 +1176,18 @@
           "images-en/ranked-ai-agents-reliable/p01.webp"
         ]
       },
-      "translation": "translations/ranked-ai-agents-reliable.md"
+      "translation": "translations/ranked-ai-agents-reliable.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "ugly-ui-words",
@@ -1080,7 +1269,18 @@
           "images-en/ugly-ui-words/p12.webp"
         ]
       },
-      "translation": "translations/ugly-ui-words.md"
+      "translation": "translations/ugly-ui-words.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "product-words-features",
@@ -1162,7 +1362,18 @@
           "images-en/product-words-features/p12.webp"
         ]
       },
-      "translation": "translations/product-words-features.md"
+      "translation": "translations/product-words-features.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "why-fixes-make-things-worse",
@@ -1219,7 +1430,18 @@
           "images-en/why-fixes-make-things-worse/p06.webp"
         ]
       },
-      "translation": "translations/why-fixes-make-things-worse.md"
+      "translation": "translations/why-fixes-make-things-worse.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "后端与系统设计"
+      ]
     },
     {
       "slug": "statistics-ideas-dangerously-smart",
@@ -1276,7 +1498,18 @@
           "images-en/statistics-ideas-dangerously-smart/p06.webp"
         ]
       },
-      "translation": "translations/statistics-ideas-dangerously-smart.md"
+      "translation": "translations/statistics-ideas-dangerously-smart.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ]
     },
     {
       "slug": "agents-full-workday",
@@ -1333,7 +1566,18 @@
           "images-en/agents-full-workday/p06.webp"
         ]
       },
-      "translation": "translations/agents-full-workday.md"
+      "translation": "translations/agents-full-workday.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "decision-making-ideas-dangerously-clear-headed",
@@ -1390,7 +1634,18 @@
           "images-en/decision-making-ideas-dangerously-clear-headed/p06.webp"
         ]
       },
-      "translation": "translations/decision-making-ideas-dangerously-clear-headed.md"
+      "translation": "translations/decision-making-ideas-dangerously-clear-headed.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ]
     },
     {
       "slug": "ontology-ai-agents",
@@ -1447,7 +1702,18 @@
           "images-en/ontology-ai-agents/p06.webp"
         ]
       },
-      "translation": "translations/ontology-ai-agents.md"
+      "translation": "translations/ontology-ai-agents.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "inference-engineering",
@@ -1504,7 +1770,18 @@
           "images-en/inference-engineering/p06.webp"
         ]
       },
-      "translation": "translations/inference-engineering.md"
+      "translation": "translations/inference-engineering.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "pattern-recognition",
@@ -1561,7 +1838,18 @@
           "images-en/pattern-recognition/p06.webp"
         ]
       },
-      "translation": "translations/pattern-recognition.md"
+      "translation": "translations/pattern-recognition.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ]
     },
     {
       "slug": "quantum-engineering",
@@ -1618,7 +1906,18 @@
           "images-en/quantum-engineering/p06.webp"
         ]
       },
-      "translation": "translations/quantum-engineering.md"
+      "translation": "translations/quantum-engineering.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "其他"
+      ]
     },
     {
       "slug": "marketing-tricks",
@@ -1665,7 +1964,18 @@
           "images-en/marketing-tricks/p04.webp"
         ]
       },
-      "translation": "translations/marketing-tricks.md"
+      "translation": "translations/marketing-tricks.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "其他"
+      ]
     },
     {
       "slug": "evals-for-ai-engineers",
@@ -1712,7 +2022,18 @@
           "images-en/evals-for-ai-engineers/p04.webp"
         ]
       },
-      "translation": "translations/evals-for-ai-engineers.md"
+      "translation": "translations/evals-for-ai-engineers.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "其他"
+      ]
     },
     {
       "slug": "metacognition-learning",
@@ -1769,7 +2090,18 @@
           "images-en/metacognition-learning/p06.webp"
         ]
       },
-      "translation": "translations/metacognition-learning.md"
+      "translation": "translations/metacognition-learning.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "其他"
+      ]
     },
     {
       "slug": "learn-anything-research",
@@ -1816,7 +2148,18 @@
           "images-en/learn-anything-research/p04.webp"
         ]
       },
-      "translation": "translations/learn-anything-research.md"
+      "translation": "translations/learn-anything-research.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "其他"
+      ]
     },
     {
       "slug": "uber-vibe-30000-apps",
@@ -1869,7 +2212,18 @@
           "images-en/uber-vibe-30000-apps/p05.webp"
         ]
       },
-      "translation": "translations/uber-vibe-30000-apps.md"
+      "translation": "translations/uber-vibe-30000-apps.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "ideas-stop-losing-everything",
@@ -1926,7 +2280,18 @@
           "images-en/ideas-stop-losing-everything/p06.webp"
         ]
       },
-      "translation": "translations/ideas-stop-losing-everything.md"
+      "translation": "translations/ideas-stop-losing-everything.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ]
     },
     {
       "slug": "words-stop-leaking-user-data",
@@ -1983,7 +2348,18 @@
           "images-en/words-stop-leaking-user-data/p06.webp"
         ]
       },
-      "translation": "translations/words-stop-leaking-user-data.md"
+      "translation": "translations/words-stop-leaking-user-data.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "mom-test-people-want",
@@ -2030,7 +2406,18 @@
           "images-en/mom-test-people-want/p04.webp"
         ]
       },
-      "translation": "translations/mom-test-people-want.md"
+      "translation": "translations/mom-test-people-want.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "其他"
+      ]
     },
     {
       "slug": "evals-more-notes",
@@ -2073,7 +2460,18 @@
           "images-en/evals-more-notes/p03.webp"
         ]
       },
-      "translation": "translations/evals-more-notes.md"
+      "translation": "translations/evals-more-notes.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "其他"
+      ]
     },
     {
       "slug": "vram-explained",
@@ -2126,7 +2524,18 @@
           "images-en/vram-explained/p05.webp"
         ]
       },
-      "translation": "translations/vram-explained.md"
+      "translation": "translations/vram-explained.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "psychology-of-money-two-ideas",
@@ -2165,7 +2574,18 @@
           "images-en/psychology-of-money-two-ideas/p02.webp"
         ]
       },
-      "translation": "translations/psychology-of-money-two-ideas.md"
+      "translation": "translations/psychology-of-money-two-ideas.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ]
     },
     {
       "slug": "harness-engineering-three-pages",
@@ -2214,7 +2634,18 @@
           "images-en/harness-engineering-three-pages/p03.webp"
         ]
       },
-      "translation": "translations/harness-engineering-three-pages.md"
+      "translation": "translations/harness-engineering-three-pages.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "langchain-autonomous-agents-five-pages",
@@ -2271,7 +2702,18 @@
           "images-en/langchain-autonomous-agents-five-pages/p06.webp"
         ]
       },
-      "translation": "translations/langchain-autonomous-agents-five-pages.md"
+      "translation": "translations/langchain-autonomous-agents-five-pages.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "how-ai-sees-images",
@@ -2328,7 +2770,18 @@
           "images-en/how-ai-sees-images/p06.webp"
         ]
       },
-      "translation": "translations/how-ai-sees-images.md"
+      "translation": "translations/how-ai-sees-images.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "words-apps-feel-instant",
@@ -2385,7 +2838,17 @@
           "images-en/words-apps-feel-instant/p06.webp"
         ]
       },
-      "translation": "translations/words-apps-feel-instant.md"
+      "translation": "translations/words-apps-feel-instant.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "软件工程",
+      "topic_en": "Software Engineering",
+      "tags": [
+        "软件工程"
+      ]
     },
     {
       "slug": "phone-35b-moe",
@@ -2438,7 +2901,18 @@
           "images-en/phone-35b-moe/p05.webp"
         ]
       },
-      "translation": "translations/phone-35b-moe.md"
+      "translation": "translations/phone-35b-moe.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "mental-traps-best-decisions",
@@ -2497,7 +2971,18 @@
           "images-en/mental-traps-best-decisions/p07.webp"
         ]
       },
-      "translation": "translations/mental-traps-best-decisions.md"
+      "translation": "translations/mental-traps-best-decisions.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ]
     },
     {
       "slug": "ai-harness-simple-story",
@@ -2552,7 +3037,18 @@
           "images-en/ai-harness-simple-story/p07.webp"
         ]
       },
-      "translation": "translations/ai-harness-simple-story.md"
+      "translation": "translations/ai-harness-simple-story.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
     },
     {
       "slug": "becoming-who-you-want-49-ready",
@@ -2605,7 +3101,18 @@
           "images-en/becoming-who-you-want-49-ready/p05.webp"
         ]
       },
-      "translation": "translations/becoming-who-you-want-49-ready.md"
+      "translation": "translations/becoming-who-you-want-49-ready.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "心理与自我"
+      ]
     },
     {
       "slug": "thinking-in-systems",
@@ -2666,7 +3173,25 @@
           "images-en/thinking-in-systems/p07.webp"
         ]
       },
-      "translation": "translations/thinking-in-systems.md"
+      "translation": "translations/thinking-in-systems.md",
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "其他"
+      ]
     }
-  ]
+  ],
+  "topic_labels": {
+    "网络与系统": "Networks & Systems",
+    "AI 与 Agent": "AI & Agents",
+    "软件工程": "Software Engineering",
+    "思维与决策": "Thinking & Decisions",
+    "成长与表达": "Growth & Expression"
+  }
 }

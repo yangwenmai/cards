@@ -2,14 +2,21 @@
 "use strict";
 
 const WEEK = 7 * 24 * 60 * 60 * 1000;
-const CATEGORY_ORDER = ["后端与系统设计", "网络与基础设施", "AI 工程", "其他"];
+const CATEGORY_ORDER = ["后端与系统设计", "网络与基础设施", "AI 工程", "软件工程", "心理与自我", "其他"];
+const TOPIC_ORDER = ["网络与系统", "AI 与 Agent", "软件工程", "思维与决策", "成长与表达"];
+const DEFAULT_AUTHOR = {
+  name: "Vineer Pasam",
+  handle: "@vineerpasam",
+  url: "https://x.com/vineerpasam"
+};
 const ALL = "全部";
 
 const homeEl = document.getElementById("home");
 const setEl = document.getElementById("set");
 const catalogEl = document.getElementById("catalog");
 const statsEl = document.getElementById("stats");
-const filtersEl = document.getElementById("filters");
+const authorFiltersEl = document.getElementById("author-filters");
+const topicFiltersEl = document.getElementById("topic-filters");
 const resultEl = document.getElementById("result");
 const searchEl = document.getElementById("q");
 const lightbox = document.getElementById("lightbox");
@@ -27,8 +34,10 @@ const lbClose = document.getElementById("lb-close");
 const state = {
   items: [],
   categories: {},
+  topicLabels: {},
   lang: "zh",
-  cat: ALL,
+  author: ALL,
+  topic: ALL,
   q: "",
   homeScroll: 0,
   booted: false,
@@ -44,12 +53,13 @@ const state = {
 function t(key) {
   const en = state.lang === "en";
   const text = {
-    brand: en ? "Vineer Cards" : "Vineer 图卡",
+    brand: en ? "Knowledge Cards" : "知识图卡",
+    siteTitle: en ? "English Knowledge Cards — Chinese Translations" : "英文知识图卡中文译文合集",
     sets: en ? "sets" : "套",
     pages: en ? "pages" : "页",
     updated: en ? "Updated" : "最近更新",
     all: en ? "All" : "全部",
-    search: en ? "Search titles, summaries, topics" : "搜索标题、简介或主题",
+    search: en ? "Search titles, summaries, topics, or authors" : "搜索标题、简介、主题或作者",
     empty: en ? "No matching cards" : "没有匹配的图卡",
     missing: en ? "No such set" : "没有这一套",
     back: en ? "All cards" : "全部图卡",
@@ -75,7 +85,9 @@ function t(key) {
     enlarge: en ? "Enlarge" : "放大查看",
     loadError: en ? "Could not load data.json." : "没有载入 data.json。",
     skip: en ? "Skip to content" : "跳到内容",
-    filters: en ? "Categories" : "分类",
+    authorFilter: en ? "Author" : "作者",
+    topicFilter: en ? "Topic" : "主题",
+    by: en ? "By" : "作者",
     langGroup: en ? "Language" : "语言"
   };
   return text[key] || "";
@@ -149,6 +161,58 @@ function categoryLabel(cat) {
   return textOf(item && item.category_en) || cat;
 }
 
+function authorOf(item) {
+  const raw = item && item.author && typeof item.author === "object" ? item.author : null;
+  const name = textOf(raw && raw.name) || DEFAULT_AUTHOR.name;
+  const handle = textOf(raw && raw.handle) || DEFAULT_AUTHOR.handle;
+  const url = safeUrl((raw && raw.url) || "") || DEFAULT_AUTHOR.url;
+  return { name, handle, url };
+}
+
+function authorKey(item) {
+  const author = authorOf(item);
+  return author.handle || author.name;
+}
+
+function authorLabel(key) {
+  if (key === ALL) return t("all");
+  const item = state.items.find((entry) => authorKey(entry) === key);
+  if (!item) return key;
+  const author = authorOf(item);
+  return state.lang === "en" ? author.name : `${author.name}（${author.handle}）`;
+}
+
+function topicOf(item) {
+  return textOf(item.topic);
+}
+
+function topicLabel(topic) {
+  if (topic === ALL) return t("all");
+  if (!topic) return "";
+  if (state.lang !== "en") return topic;
+  if (state.topicLabels && textOf(state.topicLabels[topic])) return state.topicLabels[topic];
+  const item = state.items.find((entry) => topicOf(entry) === topic);
+  return textOf(item && item.topic_en) || topic;
+}
+
+function authorAttribution(item) {
+  const author = authorOf(item);
+  const wrap = document.createElement("p");
+  wrap.className = "author";
+  const label = document.createElement("span");
+  label.className = "author-label";
+  label.textContent = `${t("by")} `;
+  wrap.append(label);
+  if (author.url) {
+    const link = extLink(author.url, state.lang === "en" ? `${author.name} (${author.handle})` : `${author.name}（${author.handle}）`);
+    link.className = "author-link";
+    wrap.append(link);
+  } else {
+    wrap.append(document.createTextNode(state.lang === "en" ? `${author.name} (${author.handle})` : `${author.name}（${author.handle}）`));
+  }
+  return wrap;
+}
+
 function seriesName(item) {
   return textOf(item.series);
 }
@@ -217,7 +281,9 @@ function haystack(item) {
   const topics = state.lang === "en" && Array.isArray(item.topics_en) ? item.topics_en : (item.topics || []);
   const summary = state.lang === "en" ? item.summary_en : item.summary_zh;
   const titles = [item.title_zh, item.title_en];
-  return [...titles, summary, ...topics]
+  const author = authorOf(item);
+  const tags = Array.isArray(item.tags) ? item.tags : [];
+  return [...titles, summary, ...topics, topicOf(item), item.topic_en, author.name, author.handle, ...tags]
     .map(textOf)
     .filter(Boolean)
     .join("\n")
@@ -276,7 +342,7 @@ function canonicalHash(route, lang) {
 }
 
 function homeTitle() {
-  return t("brand");
+  return t("siteTitle");
 }
 
 function extLink(href, text) {
@@ -390,6 +456,7 @@ function card(item) {
   if (isNew(item.original_date)) titleLink.setAttribute("aria-label", `${titleText}, ${t("new")}`);
   h3.append(titleLink);
   body.append(h3);
+  body.append(authorAttribution(item));
   const en = optionalText("p", "en", secondaryTitle(item));
   const summary = optionalText("p", "summary", summaryText(item));
   const meta = metaLine(item);
@@ -456,7 +523,8 @@ function unitsFor(list) {
 function visibleItems() {
   const q = state.q.trim().toLowerCase();
   return state.items.filter((item) => {
-    if (state.cat !== ALL && categoryOf(item) !== state.cat) return false;
+    if (state.author !== ALL && authorKey(item) !== state.author) return false;
+    if (state.topic !== ALL && topicOf(item) !== state.topic) return false;
     if (q && !haystack(item).includes(q)) return false;
     return true;
   });
@@ -507,34 +575,78 @@ function renderStats() {
   });
 }
 
-function renderFilters() {
-  const present = new Set(state.items.map(categoryOf).filter(Boolean));
-  const cats = [ALL, ...CATEGORY_ORDER.filter((cat) => present.has(cat) || CATEGORY_ORDER.includes(cat))];
+function uniqueAuthors() {
+  const keys = [];
   state.items.forEach((item) => {
-    const cat = categoryOf(item);
-    if (cat && !cats.includes(cat)) cats.push(cat);
+    const key = authorKey(item);
+    if (key && !keys.includes(key)) keys.push(key);
   });
-  filtersEl.replaceChildren();
-  cats.forEach((cat) => {
+  keys.sort((a, b) => authorLabel(a).localeCompare(authorLabel(b), state.lang === "en" ? "en" : "zh"));
+  return keys;
+}
+
+function uniqueTopics() {
+  const present = new Set(state.items.map(topicOf).filter(Boolean));
+  const ordered = TOPIC_ORDER.filter((topic) => present.has(topic));
+  present.forEach((topic) => {
+    if (!ordered.includes(topic)) ordered.push(topic);
+  });
+  return ordered;
+}
+
+function renderFilterGroup(container, values, selected, datasetKey, labelFn, onPick) {
+  if (!container) return;
+  container.replaceChildren();
+  values.forEach((value) => {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "filter";
-    btn.dataset.cat = cat;
-    btn.textContent = categoryLabel(cat);
-    btn.setAttribute("aria-pressed", cat === state.cat ? "true" : "false");
-    btn.addEventListener("click", () => {
-      state.cat = cat;
-      syncFilters();
-      renderCatalog();
-    });
-    filtersEl.append(btn);
+    btn.dataset[datasetKey] = value;
+    btn.textContent = labelFn(value);
+    btn.setAttribute("aria-pressed", value === selected ? "true" : "false");
+    btn.addEventListener("click", () => onPick(value));
+    container.append(btn);
   });
 }
 
+function renderFilters() {
+  renderFilterGroup(
+    authorFiltersEl,
+    [ALL, ...uniqueAuthors()],
+    state.author,
+    "author",
+    authorLabel,
+    (value) => {
+      state.author = value;
+      syncFilters();
+      renderCatalog();
+    }
+  );
+  renderFilterGroup(
+    topicFiltersEl,
+    [ALL, ...uniqueTopics()],
+    state.topic,
+    "topic",
+    topicLabel,
+    (value) => {
+      state.topic = value;
+      syncFilters();
+      renderCatalog();
+    }
+  );
+}
+
 function syncFilters() {
-  filtersEl.querySelectorAll(".filter").forEach((btn) => {
-    btn.setAttribute("aria-pressed", btn.dataset.cat === state.cat ? "true" : "false");
-  });
+  if (authorFiltersEl) {
+    authorFiltersEl.querySelectorAll(".filter").forEach((btn) => {
+      btn.setAttribute("aria-pressed", btn.dataset.author === state.author ? "true" : "false");
+    });
+  }
+  if (topicFiltersEl) {
+    topicFiltersEl.querySelectorAll(".filter").forEach((btn) => {
+      btn.setAttribute("aria-pressed", btn.dataset.topic === state.topic ? "true" : "false");
+    });
+  }
 }
 
 function renderCatalog() {
@@ -556,7 +668,7 @@ function renderCatalog() {
       if (items.length) catalogEl.append(categorySection("", items));
     }
   }
-  const filtering = state.cat !== ALL || state.q.trim();
+  const filtering = state.author !== ALL || state.topic !== ALL || state.q.trim();
   resultEl.textContent = state.booted && filtering ? countSets(list.length) : "";
 }
 
@@ -640,6 +752,15 @@ function buildSet(item) {
   title.tabIndex = -1;
   title.textContent = primaryTitle(item);
   frag.append(title);
+
+  frag.append(authorAttribution(item));
+  const topicBit = topicLabel(topicOf(item));
+  if (topicBit && topicOf(item)) {
+    const topicEl = document.createElement("p");
+    topicEl.className = "set-topic";
+    topicEl.textContent = `${t("topicFilter")} · ${topicBit}`;
+    frag.append(topicEl);
+  }
 
   const en = optionalText("p", "set-en", secondaryTitle(item));
   const summary = optionalText("p", "set-summary", summaryText(item));
@@ -1147,17 +1268,37 @@ function applyChrome() {
   if (intro) {
     if (lang === "en") {
       fillRich(intro, [
-        "Engineering cards by ",
-        extLink("https://x.com/vineerpasam", "Vineer (@vineerpasam)"),
-        ". Chinese versions by ",
+        "A bilingual collection of Chinese translations of high-quality English multi-page knowledge cards. Originals by ",
+        extLink("https://x.com/vineerpasam", "Vineer Pasam"),
+        ", ",
+        extLink("https://x.com/_sumitjha_", "Sumit Jha"),
+        ", ",
+        extLink("https://x.com/alex_prompter", "Alex Prompter"),
+        ", ",
+        extLink("https://x.com/charureadss", "charu"),
+        ", ",
+        extLink("https://x.com/booknoteapp", "BookNote"),
+        ", ",
+        extLink("https://x.com/MentalityOfMenX", "Mentality of Men"),
+        ", and others. Chinese versions by ",
         extLink("https://x.com/MaiYangAI", "@MaiYangAI"),
-        " keep the original layout and were posted on X as quotes of the originals."
+        " keep the original layout and quote the source posts on X."
       ]);
     } else {
       fillRich(intro, [
-        "这些是 ",
-        extLink("https://x.com/vineerpasam", "Vineer（@vineerpasam）"),
-        " 的工程图卡。中文版由 ",
+        "高质量英文多页知识图卡的中文译文合集。原卡来自 ",
+        extLink("https://x.com/vineerpasam", "Vineer Pasam"),
+        "、",
+        extLink("https://x.com/_sumitjha_", "Sumit Jha"),
+        "、",
+        extLink("https://x.com/alex_prompter", "Alex Prompter"),
+        "、",
+        extLink("https://x.com/charureadss", "charu"),
+        "、",
+        extLink("https://x.com/booknoteapp", "BookNote"),
+        "、",
+        extLink("https://x.com/MentalityOfMenX", "Mentality of Men"),
+        " 等作者。中文版由 ",
         extLink("https://x.com/MaiYangAI", "@MaiYangAI"),
         " 翻译，版式与原卡一致，并在 X 上引用原帖发布。"
       ]);
@@ -1167,25 +1308,30 @@ function applyChrome() {
   if (footer) {
     if (lang === "en") {
       fillRich(footer, [
-        "Original cards by ",
-        extLink("https://x.com/vineerpasam", "Vineer (@vineerpasam)"),
-        ". Chinese versions by ",
+        "Original cards by their respective authors, linked on each set. Chinese translations by ",
         extLink("https://x.com/MaiYangAI", "@MaiYangAI"),
+        ". Site: ",
+        extLink("https://yangwenmai.github.io/cards/", "yangwenmai.github.io/cards"),
         "."
       ]);
     } else {
       fillRich(footer, [
-        "原卡作者 ",
-        extLink("https://x.com/vineerpasam", "Vineer（@vineerpasam）"),
-        "。中文版 ",
+        "原卡版权归各原作者，每套图卡均标明作者并链回原帖。中文译文 ",
         extLink("https://x.com/MaiYangAI", "@MaiYangAI"),
+        "。站点 ",
+        extLink("https://yangwenmai.github.io/cards/", "yangwenmai.github.io/cards"),
         "。"
       ]);
     }
   }
   searchEl.placeholder = t("search");
   searchEl.setAttribute("aria-label", t("search"));
-  filtersEl.setAttribute("aria-label", t("filters"));
+  const authorLabelEl = document.getElementById("author-filter-label");
+  const topicLabelEl = document.getElementById("topic-filter-label");
+  if (authorLabelEl) authorLabelEl.textContent = t("authorFilter");
+  if (topicLabelEl) topicLabelEl.textContent = t("topicFilter");
+  if (authorFiltersEl) authorFiltersEl.setAttribute("aria-label", t("authorFilter"));
+  if (topicFiltersEl) topicFiltersEl.setAttribute("aria-label", t("topicFilter"));
   const langGroup = document.getElementById("lang");
   if (langGroup) langGroup.setAttribute("aria-label", t("langGroup"));
   const zhBtn = document.getElementById("lang-zh");
@@ -1193,7 +1339,10 @@ function applyChrome() {
   if (zhBtn) zhBtn.setAttribute("aria-pressed", lang === "zh" ? "true" : "false");
   if (enBtn) enBtn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
   const github = document.getElementById("github");
-  if (github) github.title = lang === "zh" ? "源代码" : "GitHub";
+  if (github) {
+    github.href = "https://github.com/yangwenmai/cards";
+    github.title = lang === "zh" ? "源代码" : "GitHub";
+  }
   lbClose.textContent = t("close");
   lbZoomIn.setAttribute("aria-label", t("zoomIn"));
   lbZoomOut.setAttribute("aria-label", t("zoomOut"));
@@ -1252,6 +1401,7 @@ async function init() {
     const list = Array.isArray(data.series) ? data.series : [];
     state.items = list.filter((item) => item && typeof item.slug === "string" && item.slug);
     state.categories = data.categories && typeof data.categories === "object" ? data.categories : {};
+    state.topicLabels = data.topic_labels && typeof data.topic_labels === "object" ? data.topic_labels : {};
   } catch (e) {
     showLoadError();
     return;
