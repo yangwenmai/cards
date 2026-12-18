@@ -9,6 +9,556 @@
   },
   "series": [
     {
+      "slug": "mom-ai-change-life",
+      "title_zh": "如何真正用 AI 改变你的生活",
+      "title_en": "How to Really Use AI to Change Your Life",
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "20 页长指南，从盘点时间、反驳偏见、模拟职场对话到验证商业想法与 30 天实验，提供 20 条可直接使用的 Prompt 与研究出处。",
+      "summary_en": "A 20-page practical guide with 20 research-backed prompts for using AI to build real skills, validate business ideas, and run a 30-day experiment.",
+      "topics": [
+        "如何真正用 AI 改变你的生活",
+        "第 2 页",
+        "第 3 页",
+        "第 4 页",
+        "第 5 页",
+        "第 6 页",
+        "第 7 页",
+        "第 8 页",
+        "第 9 页",
+        "第 10 页",
+        "第 11 页",
+        "第 12 页",
+        "第 13 页",
+        "第 14 页",
+        "第 15 页",
+        "第 16 页",
+        "第 17 页",
+        "第 18 页",
+        "第 19 页",
+        "第 20 页"
+      ],
+      "topics_en": [
+        "How to Really Use AI to Change Your Life",
+        "Page 2",
+        "Page 3",
+        "Page 4",
+        "Page 5",
+        "Page 6",
+        "Page 7",
+        "Page 8",
+        "Page 9",
+        "Page 10",
+        "Page 11",
+        "Page 12",
+        "Page 13",
+        "Page 14",
+        "Page 15",
+        "Page 16",
+        "Page 17",
+        "Page 18",
+        "Page 19",
+        "Page 20"
+      ],
+      "pages": 20,
+      "original_url": "https://x.com/MentalityOfMenX/status/2133604054664351993",
+      "original_date": "2026-12-18T11:30:00+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2133950741328826740",
+      "mai_published_at": "2026-12-18T14:15:00+08:00",
+      "images": {
+        "cover": "images/mom-ai-change-life/cover.webp",
+        "pages": [
+          "images/mom-ai-change-life/p01.webp",
+          "images/mom-ai-change-life/p02.webp",
+          "images/mom-ai-change-life/p03.webp",
+          "images/mom-ai-change-life/p04.webp",
+          "images/mom-ai-change-life/p05.webp",
+          "images/mom-ai-change-life/p06.webp",
+          "images/mom-ai-change-life/p07.webp",
+          "images/mom-ai-change-life/p08.webp",
+          "images/mom-ai-change-life/p09.webp",
+          "images/mom-ai-change-life/p10.webp",
+          "images/mom-ai-change-life/p11.webp",
+          "images/mom-ai-change-life/p12.webp",
+          "images/mom-ai-change-life/p13.webp",
+          "images/mom-ai-change-life/p14.webp",
+          "images/mom-ai-change-life/p15.webp",
+          "images/mom-ai-change-life/p16.webp",
+          "images/mom-ai-change-life/p17.webp",
+          "images/mom-ai-change-life/p18.webp",
+          "images/mom-ai-change-life/p19.webp",
+          "images/mom-ai-change-life/p20.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/mom-ai-change-life/cover.webp",
+        "pages": [
+          "images-en/mom-ai-change-life/p01.webp",
+          "images-en/mom-ai-change-life/p02.webp",
+          "images-en/mom-ai-change-life/p03.webp",
+          "images-en/mom-ai-change-life/p04.webp",
+          "images-en/mom-ai-change-life/p05.webp",
+          "images-en/mom-ai-change-life/p06.webp",
+          "images-en/mom-ai-change-life/p07.webp",
+          "images-en/mom-ai-change-life/p08.webp",
+          "images-en/mom-ai-change-life/p09.webp",
+          "images-en/mom-ai-change-life/p10.webp",
+          "images-en/mom-ai-change-life/p11.webp",
+          "images-en/mom-ai-change-life/p12.webp",
+          "images-en/mom-ai-change-life/p13.webp",
+          "images-en/mom-ai-change-life/p14.webp",
+          "images-en/mom-ai-change-life/p15.webp",
+          "images-en/mom-ai-change-life/p16.webp",
+          "images-en/mom-ai-change-life/p17.webp",
+          "images-en/mom-ai-change-life/p18.webp",
+          "images-en/mom-ai-change-life/p19.webp",
+          "images-en/mom-ai-change-life/p20.webp"
+        ]
+      },
+      "author": {
+        "name": "Mentality of Men",
+        "handle": "@MentalityOfMenX",
+        "url": "https://x.com/MentalityOfMenX"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ]
+    },
+    {
+      "slug": "sneha-impossible-problems",
+      "title_zh": "如何解决人人都说不可能的难题",
+      "title_en": "How to Solve Problems Everyone Calls Impossible",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "9 页讲第一性原理思考的 11 个想法，从 Euclid 公理、Toyota 五个为什么到 SpaceX 电池成本和 Zappos 低成本检验，附五个决策提问与词汇表。",
+      "summary_en": "11 ideas of first-principles thinking explained through true stories, plus 5 decision questions and a glossary.",
+      "topics": [
+        "如何解决人人都说不可能的难题",
+        "第 2 页",
+        "第 3 页",
+        "第 4 页",
+        "第 5 页",
+        "第 6 页",
+        "第 7 页",
+        "第 8 页",
+        "第 9 页"
+      ],
+      "topics_en": [
+        "How to Solve Problems Everyone Calls Impossible",
+        "Page 2",
+        "Page 3",
+        "Page 4",
+        "Page 5",
+        "Page 6",
+        "Page 7",
+        "Page 8",
+        "Page 9"
+      ],
+      "pages": 9,
+      "original_url": "https://x.com/snehanaikAI/status/2133821978276716549",
+      "original_date": "2026-12-18T13:00:00+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2133950131405799726",
+      "mai_published_at": "2026-12-18T14:10:00+08:00",
+      "images": {
+        "cover": "images/sneha-impossible-problems/cover.webp",
+        "pages": [
+          "images/sneha-impossible-problems/p01.webp",
+          "images/sneha-impossible-problems/p02.webp",
+          "images/sneha-impossible-problems/p03.webp",
+          "images/sneha-impossible-problems/p04.webp",
+          "images/sneha-impossible-problems/p05.webp",
+          "images/sneha-impossible-problems/p06.webp",
+          "images/sneha-impossible-problems/p07.webp",
+          "images/sneha-impossible-problems/p08.webp",
+          "images/sneha-impossible-problems/p09.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/sneha-impossible-problems/cover.webp",
+        "pages": [
+          "images-en/sneha-impossible-problems/p01.webp",
+          "images-en/sneha-impossible-problems/p02.webp",
+          "images-en/sneha-impossible-problems/p03.webp",
+          "images-en/sneha-impossible-problems/p04.webp",
+          "images-en/sneha-impossible-problems/p05.webp",
+          "images-en/sneha-impossible-problems/p06.webp",
+          "images-en/sneha-impossible-problems/p07.webp",
+          "images-en/sneha-impossible-problems/p08.webp",
+          "images-en/sneha-impossible-problems/p09.webp"
+        ]
+      },
+      "author": {
+        "name": "Sneha",
+        "handle": "@snehanaikAI",
+        "url": "https://x.com/snehanaikAI"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ]
+    },
+    {
+      "slug": "ryan-8020-learning",
+      "title_zh": "如何用 80/20 法则快速学会任何东西",
+      "title_en": "How to Use the 80/20 Rule to Learn Anything Fast",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "9 页讲透如何把 80/20 法则用在学习上：拆解技能、找出关键 20%、自我测试、混合练习与间隔复习，以及如何用 AI 辅助而不让 AI 替你练。",
+      "summary_en": "A 9-page field guide to applying the 80/20 rule to learn any skill fast, including deliberate practice, interleaving, and using AI wisely.",
+      "topics": [
+        "如何用 80/20 法则快速学会任何东西",
+        "第 2 页",
+        "第 3 页",
+        "第 4 页",
+        "第 5 页",
+        "第 6 页",
+        "第 7 页",
+        "第 8 页",
+        "第 9 页"
+      ],
+      "topics_en": [
+        "How to Use the 80/20 Rule to Learn Anything Fast",
+        "Page 2",
+        "Page 3",
+        "Page 4",
+        "Page 5",
+        "Page 6",
+        "Page 7",
+        "Page 8",
+        "Page 9"
+      ],
+      "pages": 9,
+      "original_url": "https://x.com/thisdudelikesAI/status/2133850593261449577",
+      "original_date": "2026-12-18T12:30:00+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2133949587094130998",
+      "mai_published_at": "2026-12-18T14:05:00+08:00",
+      "images": {
+        "cover": "images/ryan-8020-learning/cover.webp",
+        "pages": [
+          "images/ryan-8020-learning/p01.webp",
+          "images/ryan-8020-learning/p02.webp",
+          "images/ryan-8020-learning/p03.webp",
+          "images/ryan-8020-learning/p04.webp",
+          "images/ryan-8020-learning/p05.webp",
+          "images/ryan-8020-learning/p06.webp",
+          "images/ryan-8020-learning/p07.webp",
+          "images/ryan-8020-learning/p08.webp",
+          "images/ryan-8020-learning/p09.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/ryan-8020-learning/cover.webp",
+        "pages": [
+          "images-en/ryan-8020-learning/p01.webp",
+          "images-en/ryan-8020-learning/p02.webp",
+          "images-en/ryan-8020-learning/p03.webp",
+          "images-en/ryan-8020-learning/p04.webp",
+          "images-en/ryan-8020-learning/p05.webp",
+          "images-en/ryan-8020-learning/p06.webp",
+          "images-en/ryan-8020-learning/p07.webp",
+          "images-en/ryan-8020-learning/p08.webp",
+          "images-en/ryan-8020-learning/p09.webp"
+        ]
+      },
+      "author": {
+        "name": "Ryan Hart",
+        "handle": "@thisdudelikesAI",
+        "url": "https://x.com/thisdudelikesAI"
+      },
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "其他"
+      ]
+    },
+    {
+      "slug": "skywalker-art-of-war",
+      "title_zh": "如何用《孙子兵法》识破操纵",
+      "title_en": "How to Use The Art of War to Spot Manipulation",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "用《孙子兵法》里的九句话对照 K 线图，讲交易里的假动作、诱饵、假突破、假撤退，以及开盘前要问自己的七个问题。",
+      "summary_en": "Nine lines from The Art of War drawn on charts to spot market manipulation, plus seven questions before the open.",
+      "topics": [
+        "如何用《孙子兵法》识破操纵",
+        "第 2 页",
+        "第 3 页",
+        "第 4 页",
+        "第 5 页",
+        "第 6 页",
+        "第 7 页"
+      ],
+      "topics_en": [
+        "How to Use The Art of War to Spot Manipulation",
+        "Page 2",
+        "Page 3",
+        "Page 4",
+        "Page 5",
+        "Page 6",
+        "Page 7"
+      ],
+      "pages": 7,
+      "original_url": "https://x.com/NQskywalker/status/2133627704293417462",
+      "original_date": "2026-12-18T12:00:00+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2133949097837007170",
+      "mai_published_at": "2026-12-18T14:00:00+08:00",
+      "images": {
+        "cover": "images/skywalker-art-of-war/cover.webp",
+        "pages": [
+          "images/skywalker-art-of-war/p01.webp",
+          "images/skywalker-art-of-war/p02.webp",
+          "images/skywalker-art-of-war/p03.webp",
+          "images/skywalker-art-of-war/p04.webp",
+          "images/skywalker-art-of-war/p05.webp",
+          "images/skywalker-art-of-war/p06.webp",
+          "images/skywalker-art-of-war/p07.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/skywalker-art-of-war/cover.webp",
+        "pages": [
+          "images-en/skywalker-art-of-war/p01.webp",
+          "images-en/skywalker-art-of-war/p02.webp",
+          "images-en/skywalker-art-of-war/p03.webp",
+          "images-en/skywalker-art-of-war/p04.webp",
+          "images-en/skywalker-art-of-war/p05.webp",
+          "images-en/skywalker-art-of-war/p06.webp",
+          "images-en/skywalker-art-of-war/p07.webp"
+        ]
+      },
+      "author": {
+        "name": "skywalker",
+        "handle": "@NQskywalker",
+        "url": "https://x.com/NQskywalker"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ]
+    },
+    {
+      "title_en": "Understand Caching in 1 Post",
+      "original_date": "2026-12-17T11:05:48+08:00",
+      "topic_en": "Networks & Systems",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2133753735067418954"
+      ],
+      "topics": [
+        "缓存",
+        "Cache 分层",
+        "Redis 基础",
+        "Cache-aside",
+        "写入模式",
+        "缓存失效",
+        "故障模式",
+        "Cache 清单"
+      ],
+      "category": "后端与系统设计",
+      "topics_en": [
+        "Caching",
+        "Cache Layers",
+        "Redis Basics",
+        "Cache-aside",
+        "Write Patterns",
+        "Cache Invalidation",
+        "Failure Modes",
+        "Cache Checklist"
+      ],
+      "images": {
+        "cover": "images/sumit-caching/cover.webp",
+        "pages": [
+          "images/sumit-caching/p01.webp",
+          "images/sumit-caching/p02.webp",
+          "images/sumit-caching/p03.webp",
+          "images/sumit-caching/p04.webp",
+          "images/sumit-caching/p05.webp",
+          "images/sumit-caching/p06.webp",
+          "images/sumit-caching/p07.webp",
+          "images/sumit-caching/p08.webp"
+        ]
+      },
+      "original_url": "https://x.com/_sumitjha_/status/2133398224929247429",
+      "pages": 8,
+      "topic": "网络与系统",
+      "summary_zh": "八页讲缓存：缓存是什么、Cache 分层、Redis 基础、Cache-aside、写入模式、缓存失效、故障模式，最后是 Cache 清单。",
+      "images_en": {
+        "cover": "images-en/sumit-caching/cover.webp",
+        "pages": [
+          "images-en/sumit-caching/p01.webp",
+          "images-en/sumit-caching/p02.webp",
+          "images-en/sumit-caching/p03.webp",
+          "images-en/sumit-caching/p04.webp",
+          "images-en/sumit-caching/p05.webp",
+          "images-en/sumit-caching/p06.webp",
+          "images-en/sumit-caching/p07.webp",
+          "images-en/sumit-caching/p08.webp"
+        ]
+      },
+      "category_en": "Backend & System Design",
+      "title_zh": "一篇讲懂缓存（Caching）",
+      "summary_en": "Eight pages on caching: what caching is, cache layers, Redis basics, cache-aside, write patterns, cache invalidation, failure modes, and a final cache checklist.",
+      "slug": "sumit-caching",
+      "mai_url": "https://x.com/MaiYangAI/status/2133753433719205962",
+      "tags": [
+        "网络与系统",
+        "后端与系统设计"
+      ],
+      "author": {
+        "name": "Sumit Jha",
+        "handle": "@_sumitjha_",
+        "url": "https://x.com/_sumitjha_"
+      },
+      "mai_published_at": "2026-12-18T10:37:16+08:00"
+    },
+    {
+      "title_en": "How to Make Better Decisions When You Are Unsure",
+      "original_date": "2026-12-16T21:46:03+08:00",
+      "topic_en": "Thinking & Decisions",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2133752613976043832"
+      ],
+      "topics": [
+        "不确定时如何做更好的决定（封面）：好的决定不等于好的结果、快思维与慢思维",
+        "单向门与双向门、说出你真正想要的",
+        "不要只在「是」与「否」之间选择、当选项太多时",
+        "问问通常会怎样、当心锚点与默认选项",
+        "损失比收益更让人在意、询问他人但要分开问、想象它已经失败了",
+        "用时间来检验、实例：两份工作邀约、记决策日志",
+        "什么时候不要过度思考、一页纸决策清单、参考文献（上）",
+        "参考文献（下）"
+      ],
+      "category": "心理与自我",
+      "topics_en": [
+        "How to Make Better Decisions When You Are Unsure (cover): A Good Decision Is Not a Good Outcome, Fast Mind Slow Mind",
+        "One-Way and Two-Way Doors, Say What You Really Want",
+        "Never Choose Between Only Yes and No, When There Are Too Many Options",
+        "Ask How It Usually Goes, Watch Out for Anchors and Defaults",
+        "Losses Feel Bigger Than Gains, Ask Others But Separately, Imagine It Has Already Failed",
+        "Test It Against Time, Worked Case: Two Job Offers, Keep a Decision Journal",
+        "When Not to Overthink It, A One-Page Decision Checklist, References (part 1)",
+        "References (part 2)"
+      ],
+      "images": {
+        "cover": "images/charu-better-decisions/cover.webp",
+        "pages": [
+          "images/charu-better-decisions/p01.webp",
+          "images/charu-better-decisions/p02.webp",
+          "images/charu-better-decisions/p03.webp",
+          "images/charu-better-decisions/p04.webp",
+          "images/charu-better-decisions/p05.webp",
+          "images/charu-better-decisions/p06.webp",
+          "images/charu-better-decisions/p07.webp",
+          "images/charu-better-decisions/p08.webp"
+        ]
+      },
+      "original_url": "https://x.com/charureadss/status/2133196962732351905",
+      "pages": 8,
+      "topic": "思维与决策",
+      "summary_zh": "八页讲不确定时怎么做决定：好的决定不等于好的结果、快思维与慢思维、单向门与双向门、先说出真正想要的、不要只在是与否之间选、选项太多、问问通常会怎样、当心锚点与默认选项、损失厌恶、分开询问他人、事前验尸、用时间检验、两份工作邀约实例、决策日志、什么时候不要过度思考、一页纸决策清单，最后是参考文献。",
+      "images_en": {
+        "cover": "images-en/charu-better-decisions/cover.webp",
+        "pages": [
+          "images-en/charu-better-decisions/p01.webp",
+          "images-en/charu-better-decisions/p02.webp",
+          "images-en/charu-better-decisions/p03.webp",
+          "images-en/charu-better-decisions/p04.webp",
+          "images-en/charu-better-decisions/p05.webp",
+          "images-en/charu-better-decisions/p06.webp",
+          "images-en/charu-better-decisions/p07.webp",
+          "images-en/charu-better-decisions/p08.webp"
+        ]
+      },
+      "category_en": "Psychology & Self",
+      "title_zh": "不确定时如何做更好的决定",
+      "summary_en": "Eight pages on deciding under uncertainty: a good decision is not a good outcome, fast and slow thinking, one-way and two-way doors, saying what you really want, not choosing only between yes and no, too many options, asking how it usually goes, anchors and defaults, loss aversion, asking others separately, imagining failure, testing against time, a worked case of two job offers, a decision journal, when not to overthink, a one-page decision checklist, and references.",
+      "slug": "charu-better-decisions",
+      "mai_url": "https://x.com/MaiYangAI/status/2133752302490337487",
+      "tags": [
+        "思维与决策",
+        "心理与自我"
+      ],
+      "author": {
+        "name": "charu",
+        "handle": "@charureadss",
+        "url": "https://x.com/charureadss"
+      },
+      "mai_published_at": "2026-12-18T10:32:46+08:00"
+    },
+    {
+      "title_en": "Prompt Engineering in 5 Pages",
+      "original_date": "2026-12-17T02:06:00+08:00",
+      "topic_en": "AI & Agents",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2133750632125464644"
+      ],
+      "topics": [
+        "5 页讲透提示词（封面）",
+        "角色与任务",
+        "上下文",
+        "格式",
+        "示例",
+        "检查与自测"
+      ],
+      "category": "AI 工程",
+      "topics_en": [
+        "Prompt Engineering in 5 Pages (cover)",
+        "Role and Goal: Task",
+        "Context",
+        "Format",
+        "Examples",
+        "Check and Quiz"
+      ],
+      "images": {
+        "cover": "images/alex-prompter-prompting/cover.webp",
+        "pages": [
+          "images/alex-prompter-prompting/p01.webp",
+          "images/alex-prompter-prompting/p02.webp",
+          "images/alex-prompter-prompting/p03.webp",
+          "images/alex-prompter-prompting/p04.webp",
+          "images/alex-prompter-prompting/p05.webp",
+          "images/alex-prompter-prompting/p06.webp"
+        ]
+      },
+      "original_url": "https://x.com/alex_prompter/status/2133262380209778980",
+      "pages": 6,
+      "topic": "AI 与 Agent",
+      "summary_zh": "六页讲怎样写出在 ChatGPT、Claude 和 Gemini 里都好用的提示词：封面之后依次讲角色与任务、上下文、格式、示例，最后一页是使用前的检查和自测题。",
+      "images_en": {
+        "cover": "images-en/alex-prompter-prompting/cover.webp",
+        "pages": [
+          "images-en/alex-prompter-prompting/p01.webp",
+          "images-en/alex-prompter-prompting/p02.webp",
+          "images-en/alex-prompter-prompting/p03.webp",
+          "images-en/alex-prompter-prompting/p04.webp",
+          "images-en/alex-prompter-prompting/p05.webp",
+          "images-en/alex-prompter-prompting/p06.webp"
+        ]
+      },
+      "category_en": "AI Engineering",
+      "title_zh": "5 页讲透提示词工程",
+      "summary_en": "Six pages on writing prompts that work well in ChatGPT, Claude and Gemini: after the cover, persona and task, context, format, examples, and a final page on checking before use with a short quiz.",
+      "slug": "alex-prompter-prompting",
+      "mai_url": "https://x.com/MaiYangAI/status/2133750492396486928",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ],
+      "author": {
+        "name": "Alex Prompter",
+        "handle": "@alex_prompter",
+        "url": "https://x.com/alex_prompter"
+      },
+      "mai_published_at": "2026-12-18T10:25:35+08:00"
+    },
+    {
       "title_en": "How to Increase Your Aura",
       "original_date": "2026-12-17T18:24:08+08:00",
       "topic_en": "Growth & Expression",
@@ -175,220 +725,6 @@
         "网络与系统",
         "其他"
       ]
-    },
-    {
-      "title_en": "Understand Caching in 1 Post",
-      "original_date": "2026-12-17T11:05:48+08:00",
-      "topic_en": "Networks & Systems",
-      "mai_reply_urls": [
-        "https://x.com/MaiYangAI/status/2133753735067418954"
-      ],
-      "topics": [
-        "缓存",
-        "Cache 分层",
-        "Redis 基础",
-        "Cache-aside",
-        "写入模式",
-        "缓存失效",
-        "故障模式",
-        "Cache 清单"
-      ],
-      "category": "后端与系统设计",
-      "topics_en": [
-        "Caching",
-        "Cache Layers",
-        "Redis Basics",
-        "Cache-aside",
-        "Write Patterns",
-        "Cache Invalidation",
-        "Failure Modes",
-        "Cache Checklist"
-      ],
-      "images": {
-        "cover": "images/sumit-caching/cover.webp",
-        "pages": [
-          "images/sumit-caching/p01.webp",
-          "images/sumit-caching/p02.webp",
-          "images/sumit-caching/p03.webp",
-          "images/sumit-caching/p04.webp",
-          "images/sumit-caching/p05.webp",
-          "images/sumit-caching/p06.webp",
-          "images/sumit-caching/p07.webp",
-          "images/sumit-caching/p08.webp"
-        ]
-      },
-      "original_url": "https://x.com/_sumitjha_/status/2133398224929247429",
-      "pages": 8,
-      "topic": "网络与系统",
-      "summary_zh": "八页讲缓存：缓存是什么、Cache 分层、Redis 基础、Cache-aside、写入模式、缓存失效、故障模式，最后是 Cache 清单。",
-      "images_en": {
-        "cover": "images-en/sumit-caching/cover.webp",
-        "pages": [
-          "images-en/sumit-caching/p01.webp",
-          "images-en/sumit-caching/p02.webp",
-          "images-en/sumit-caching/p03.webp",
-          "images-en/sumit-caching/p04.webp",
-          "images-en/sumit-caching/p05.webp",
-          "images-en/sumit-caching/p06.webp",
-          "images-en/sumit-caching/p07.webp",
-          "images-en/sumit-caching/p08.webp"
-        ]
-      },
-      "category_en": "Backend & System Design",
-      "title_zh": "一篇讲懂缓存（Caching）",
-      "summary_en": "Eight pages on caching: what caching is, cache layers, Redis basics, cache-aside, write patterns, cache invalidation, failure modes, and a final cache checklist.",
-      "slug": "sumit-caching",
-      "mai_url": "https://x.com/MaiYangAI/status/2133753433719205962",
-      "tags": [
-        "网络与系统",
-        "后端与系统设计"
-      ],
-      "author": {
-        "name": "Sumit Jha",
-        "handle": "@_sumitjha_",
-        "url": "https://x.com/_sumitjha_"
-      },
-      "mai_published_at": "2026-12-18T10:37:16+08:00"
-    },
-    {
-      "title_en": "Prompt Engineering in 5 Pages",
-      "original_date": "2026-12-17T02:06:00+08:00",
-      "topic_en": "AI & Agents",
-      "mai_reply_urls": [
-        "https://x.com/MaiYangAI/status/2133750632125464644"
-      ],
-      "topics": [
-        "5 页讲透提示词（封面）",
-        "角色与任务",
-        "上下文",
-        "格式",
-        "示例",
-        "检查与自测"
-      ],
-      "category": "AI 工程",
-      "topics_en": [
-        "Prompt Engineering in 5 Pages (cover)",
-        "Role and Goal: Task",
-        "Context",
-        "Format",
-        "Examples",
-        "Check and Quiz"
-      ],
-      "images": {
-        "cover": "images/alex-prompter-prompting/cover.webp",
-        "pages": [
-          "images/alex-prompter-prompting/p01.webp",
-          "images/alex-prompter-prompting/p02.webp",
-          "images/alex-prompter-prompting/p03.webp",
-          "images/alex-prompter-prompting/p04.webp",
-          "images/alex-prompter-prompting/p05.webp",
-          "images/alex-prompter-prompting/p06.webp"
-        ]
-      },
-      "original_url": "https://x.com/alex_prompter/status/2133262380209778980",
-      "pages": 6,
-      "topic": "AI 与 Agent",
-      "summary_zh": "六页讲怎样写出在 ChatGPT、Claude 和 Gemini 里都好用的提示词：封面之后依次讲角色与任务、上下文、格式、示例，最后一页是使用前的检查和自测题。",
-      "images_en": {
-        "cover": "images-en/alex-prompter-prompting/cover.webp",
-        "pages": [
-          "images-en/alex-prompter-prompting/p01.webp",
-          "images-en/alex-prompter-prompting/p02.webp",
-          "images-en/alex-prompter-prompting/p03.webp",
-          "images-en/alex-prompter-prompting/p04.webp",
-          "images-en/alex-prompter-prompting/p05.webp",
-          "images-en/alex-prompter-prompting/p06.webp"
-        ]
-      },
-      "category_en": "AI Engineering",
-      "title_zh": "5 页讲透提示词工程",
-      "summary_en": "Six pages on writing prompts that work well in ChatGPT, Claude and Gemini: after the cover, persona and task, context, format, examples, and a final page on checking before use with a short quiz.",
-      "slug": "alex-prompter-prompting",
-      "mai_url": "https://x.com/MaiYangAI/status/2133750492396486928",
-      "tags": [
-        "AI 与 Agent",
-        "AI 工程"
-      ],
-      "author": {
-        "name": "Alex Prompter",
-        "handle": "@alex_prompter",
-        "url": "https://x.com/alex_prompter"
-      },
-      "mai_published_at": "2026-12-18T10:25:35+08:00"
-    },
-    {
-      "title_en": "How to Make Better Decisions When You Are Unsure",
-      "original_date": "2026-12-16T21:46:03+08:00",
-      "topic_en": "Thinking & Decisions",
-      "mai_reply_urls": [
-        "https://x.com/MaiYangAI/status/2133752613976043832"
-      ],
-      "topics": [
-        "不确定时如何做更好的决定（封面）：好的决定不等于好的结果、快思维与慢思维",
-        "单向门与双向门、说出你真正想要的",
-        "不要只在「是」与「否」之间选择、当选项太多时",
-        "问问通常会怎样、当心锚点与默认选项",
-        "损失比收益更让人在意、询问他人但要分开问、想象它已经失败了",
-        "用时间来检验、实例：两份工作邀约、记决策日志",
-        "什么时候不要过度思考、一页纸决策清单、参考文献（上）",
-        "参考文献（下）"
-      ],
-      "category": "心理与自我",
-      "topics_en": [
-        "How to Make Better Decisions When You Are Unsure (cover): A Good Decision Is Not a Good Outcome, Fast Mind Slow Mind",
-        "One-Way and Two-Way Doors, Say What You Really Want",
-        "Never Choose Between Only Yes and No, When There Are Too Many Options",
-        "Ask How It Usually Goes, Watch Out for Anchors and Defaults",
-        "Losses Feel Bigger Than Gains, Ask Others But Separately, Imagine It Has Already Failed",
-        "Test It Against Time, Worked Case: Two Job Offers, Keep a Decision Journal",
-        "When Not to Overthink It, A One-Page Decision Checklist, References (part 1)",
-        "References (part 2)"
-      ],
-      "images": {
-        "cover": "images/charu-better-decisions/cover.webp",
-        "pages": [
-          "images/charu-better-decisions/p01.webp",
-          "images/charu-better-decisions/p02.webp",
-          "images/charu-better-decisions/p03.webp",
-          "images/charu-better-decisions/p04.webp",
-          "images/charu-better-decisions/p05.webp",
-          "images/charu-better-decisions/p06.webp",
-          "images/charu-better-decisions/p07.webp",
-          "images/charu-better-decisions/p08.webp"
-        ]
-      },
-      "original_url": "https://x.com/charureadss/status/2133196962732351905",
-      "pages": 8,
-      "topic": "思维与决策",
-      "summary_zh": "八页讲不确定时怎么做决定：好的决定不等于好的结果、快思维与慢思维、单向门与双向门、先说出真正想要的、不要只在是与否之间选、选项太多、问问通常会怎样、当心锚点与默认选项、损失厌恶、分开询问他人、事前验尸、用时间检验、两份工作邀约实例、决策日志、什么时候不要过度思考、一页纸决策清单，最后是参考文献。",
-      "images_en": {
-        "cover": "images-en/charu-better-decisions/cover.webp",
-        "pages": [
-          "images-en/charu-better-decisions/p01.webp",
-          "images-en/charu-better-decisions/p02.webp",
-          "images-en/charu-better-decisions/p03.webp",
-          "images-en/charu-better-decisions/p04.webp",
-          "images-en/charu-better-decisions/p05.webp",
-          "images-en/charu-better-decisions/p06.webp",
-          "images-en/charu-better-decisions/p07.webp",
-          "images-en/charu-better-decisions/p08.webp"
-        ]
-      },
-      "category_en": "Psychology & Self",
-      "title_zh": "不确定时如何做更好的决定",
-      "summary_en": "Eight pages on deciding under uncertainty: a good decision is not a good outcome, fast and slow thinking, one-way and two-way doors, saying what you really want, not choosing only between yes and no, too many options, asking how it usually goes, anchors and defaults, loss aversion, asking others separately, imagining failure, testing against time, a worked case of two job offers, a decision journal, when not to overthink, a one-page decision checklist, and references.",
-      "slug": "charu-better-decisions",
-      "mai_url": "https://x.com/MaiYangAI/status/2133752302490337487",
-      "tags": [
-        "思维与决策",
-        "心理与自我"
-      ],
-      "author": {
-        "name": "charu",
-        "handle": "@charureadss",
-        "url": "https://x.com/charureadss"
-      },
-      "mai_published_at": "2026-12-18T10:32:46+08:00"
     },
     {
       "slug": "becoming-who-you-want-49-ready",
@@ -591,6 +927,119 @@
       ]
     },
     {
+      "title_en": "Understand All Git Commands in 1 Post",
+      "original_date": "2026-12-15T11:00:00+08:00",
+      "topic_en": "Software Engineering",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2132824546260725771",
+        "https://x.com/MaiYangAI/status/2132824835642511470",
+        "https://x.com/MaiYangAI/status/2132825023908086236",
+        "https://x.com/MaiYangAI/status/2132825163263803602"
+      ],
+      "topics": [
+        "Git 怎么工作",
+        "初始化与配置",
+        "日常基础",
+        "查看历史",
+        "分支",
+        "合并",
+        "Rebase",
+        "远程仓库",
+        "撤销改动",
+        "撤销提交",
+        "储藏（Stash）",
+        "标签",
+        "进阶工具",
+        "Pull Request 工作流",
+        "忽略与清理",
+        "危险操作",
+        "什么时候用什么"
+      ],
+      "category": "软件工程",
+      "topics_en": [
+        "How Git Works",
+        "Setup & Config",
+        "Daily Basics",
+        "Viewing History",
+        "Branching",
+        "Merging",
+        "Rebase",
+        "Remotes",
+        "Undo Changes",
+        "Undo Commits",
+        "Stash",
+        "Tags",
+        "Power Tools",
+        "Pull Request Workflow",
+        "Ignore & Cleanup",
+        "Danger Zone",
+        "What to Use When"
+      ],
+      "images": {
+        "cover": "images/sumit-git-commands/cover.webp",
+        "pages": [
+          "images/sumit-git-commands/p01.webp",
+          "images/sumit-git-commands/p02.webp",
+          "images/sumit-git-commands/p03.webp",
+          "images/sumit-git-commands/p04.webp",
+          "images/sumit-git-commands/p05.webp",
+          "images/sumit-git-commands/p06.webp",
+          "images/sumit-git-commands/p07.webp",
+          "images/sumit-git-commands/p08.webp",
+          "images/sumit-git-commands/p09.webp",
+          "images/sumit-git-commands/p10.webp",
+          "images/sumit-git-commands/p11.webp",
+          "images/sumit-git-commands/p12.webp",
+          "images/sumit-git-commands/p13.webp",
+          "images/sumit-git-commands/p14.webp",
+          "images/sumit-git-commands/p15.webp",
+          "images/sumit-git-commands/p16.webp",
+          "images/sumit-git-commands/p17.webp"
+        ]
+      },
+      "original_url": "https://x.com/_sumitjha_/status/2132671992705016190",
+      "pages": 17,
+      "topic": "软件工程",
+      "summary_zh": "十七页讲 Git 命令：Git 怎么工作、初始化与配置、日常基础、查看历史、分支、合并、rebase、远程仓库、撤销改动、撤销提交、储藏（stash）、标签、进阶工具、Pull Request 工作流、忽略与清理、危险操作，最后一页是「什么时候用什么」速查表。",
+      "images_en": {
+        "cover": "images-en/sumit-git-commands/cover.webp",
+        "pages": [
+          "images-en/sumit-git-commands/p01.webp",
+          "images-en/sumit-git-commands/p02.webp",
+          "images-en/sumit-git-commands/p03.webp",
+          "images-en/sumit-git-commands/p04.webp",
+          "images-en/sumit-git-commands/p05.webp",
+          "images-en/sumit-git-commands/p06.webp",
+          "images-en/sumit-git-commands/p07.webp",
+          "images-en/sumit-git-commands/p08.webp",
+          "images-en/sumit-git-commands/p09.webp",
+          "images-en/sumit-git-commands/p10.webp",
+          "images-en/sumit-git-commands/p11.webp",
+          "images-en/sumit-git-commands/p12.webp",
+          "images-en/sumit-git-commands/p13.webp",
+          "images-en/sumit-git-commands/p14.webp",
+          "images-en/sumit-git-commands/p15.webp",
+          "images-en/sumit-git-commands/p16.webp",
+          "images-en/sumit-git-commands/p17.webp"
+        ]
+      },
+      "category_en": "Software Engineering",
+      "translation": "translations/sumit-git-commands.md",
+      "title_zh": "一篇讲懂所有 Git 命令",
+      "summary_en": "Seventeen pages on Git commands: how Git works, setup and config, daily basics, viewing history, branching, merging, rebase, remotes, undo changes, undo commits, stash, tags, power tools, the pull request workflow, ignore and cleanup, the danger zone, and a final “what to use when” cheat sheet.",
+      "slug": "sumit-git-commands",
+      "mai_url": "https://x.com/MaiYangAI/status/2132824208149537198",
+      "tags": [
+        "软件工程"
+      ],
+      "author": {
+        "name": "Sumit Jha",
+        "handle": "@_sumitjha_",
+        "url": "https://x.com/_sumitjha_"
+      },
+      "mai_published_at": "2026-12-15T21:04:51+08:00"
+    },
+    {
       "slug": "phone-35b-moe",
       "title_zh": "350 亿参数的模型怎么在手机上跑起来",
       "title_en": "A 35 billion parameter AI model can run on a phone",
@@ -722,117 +1171,75 @@
       ]
     },
     {
-      "title_en": "Understand All Git Commands in 1 Post",
-      "original_date": "2026-12-15T11:00:00+08:00",
-      "topic_en": "Software Engineering",
+      "title_en": "Understand MCP (Model Context Protocol) in 1 Post",
+      "original_date": "2026-12-14T11:00:01+08:00",
+      "topic_en": "AI & Agents",
       "mai_reply_urls": [
-        "https://x.com/MaiYangAI/status/2132824546260725771",
-        "https://x.com/MaiYangAI/status/2132824835642511470",
-        "https://x.com/MaiYangAI/status/2132825023908086236",
-        "https://x.com/MaiYangAI/status/2132825163263803602"
+        "https://x.com/MaiYangAI/status/2132679639529304388"
       ],
       "topics": [
-        "Git 怎么工作",
-        "初始化与配置",
-        "日常基础",
-        "查看历史",
-        "分支",
-        "合并",
-        "Rebase",
-        "远程仓库",
-        "撤销改动",
-        "撤销提交",
-        "储藏（Stash）",
-        "标签",
-        "进阶工具",
-        "Pull Request 工作流",
-        "忽略与清理",
-        "危险操作",
-        "什么时候用什么"
+        "什么是 MCP？",
+        "架构",
+        "Server 能提供什么",
+        "传输方式",
+        "请求流程",
+        "构建一个 Server",
+        "安全"
       ],
-      "category": "软件工程",
+      "category": "AI 工程",
       "topics_en": [
-        "How Git Works",
-        "Setup & Config",
-        "Daily Basics",
-        "Viewing History",
-        "Branching",
-        "Merging",
-        "Rebase",
-        "Remotes",
-        "Undo Changes",
-        "Undo Commits",
-        "Stash",
-        "Tags",
-        "Power Tools",
-        "Pull Request Workflow",
-        "Ignore & Cleanup",
-        "Danger Zone",
-        "What to Use When"
+        "What is MCP?",
+        "Architecture",
+        "What Servers Expose",
+        "Transports",
+        "The Request Flow",
+        "Building a Server",
+        "Security"
       ],
       "images": {
-        "cover": "images/sumit-git-commands/cover.webp",
+        "cover": "images/sumit-mcp/cover.webp",
         "pages": [
-          "images/sumit-git-commands/p01.webp",
-          "images/sumit-git-commands/p02.webp",
-          "images/sumit-git-commands/p03.webp",
-          "images/sumit-git-commands/p04.webp",
-          "images/sumit-git-commands/p05.webp",
-          "images/sumit-git-commands/p06.webp",
-          "images/sumit-git-commands/p07.webp",
-          "images/sumit-git-commands/p08.webp",
-          "images/sumit-git-commands/p09.webp",
-          "images/sumit-git-commands/p10.webp",
-          "images/sumit-git-commands/p11.webp",
-          "images/sumit-git-commands/p12.webp",
-          "images/sumit-git-commands/p13.webp",
-          "images/sumit-git-commands/p14.webp",
-          "images/sumit-git-commands/p15.webp",
-          "images/sumit-git-commands/p16.webp",
-          "images/sumit-git-commands/p17.webp"
+          "images/sumit-mcp/p01.webp",
+          "images/sumit-mcp/p02.webp",
+          "images/sumit-mcp/p03.webp",
+          "images/sumit-mcp/p04.webp",
+          "images/sumit-mcp/p05.webp",
+          "images/sumit-mcp/p06.webp",
+          "images/sumit-mcp/p07.webp"
         ]
       },
-      "original_url": "https://x.com/_sumitjha_/status/2132671992705016190",
-      "pages": 17,
-      "topic": "软件工程",
-      "summary_zh": "十七页讲 Git 命令：Git 怎么工作、初始化与配置、日常基础、查看历史、分支、合并、rebase、远程仓库、撤销改动、撤销提交、储藏（stash）、标签、进阶工具、Pull Request 工作流、忽略与清理、危险操作，最后一页是「什么时候用什么」速查表。",
+      "original_url": "https://x.com/_sumitjha_/status/2132309609276928479",
+      "pages": 7,
+      "topic": "AI 与 Agent",
+      "summary_zh": "七页讲 MCP：什么是 MCP、架构（谁和谁对话）、Server 能提供什么、传输方式、运行时的请求流程、自己动手做一个 Server，以及上线前要注意的安全问题。",
       "images_en": {
-        "cover": "images-en/sumit-git-commands/cover.webp",
+        "cover": "images-en/sumit-mcp/cover.webp",
         "pages": [
-          "images-en/sumit-git-commands/p01.webp",
-          "images-en/sumit-git-commands/p02.webp",
-          "images-en/sumit-git-commands/p03.webp",
-          "images-en/sumit-git-commands/p04.webp",
-          "images-en/sumit-git-commands/p05.webp",
-          "images-en/sumit-git-commands/p06.webp",
-          "images-en/sumit-git-commands/p07.webp",
-          "images-en/sumit-git-commands/p08.webp",
-          "images-en/sumit-git-commands/p09.webp",
-          "images-en/sumit-git-commands/p10.webp",
-          "images-en/sumit-git-commands/p11.webp",
-          "images-en/sumit-git-commands/p12.webp",
-          "images-en/sumit-git-commands/p13.webp",
-          "images-en/sumit-git-commands/p14.webp",
-          "images-en/sumit-git-commands/p15.webp",
-          "images-en/sumit-git-commands/p16.webp",
-          "images-en/sumit-git-commands/p17.webp"
+          "images-en/sumit-mcp/p01.webp",
+          "images-en/sumit-mcp/p02.webp",
+          "images-en/sumit-mcp/p03.webp",
+          "images-en/sumit-mcp/p04.webp",
+          "images-en/sumit-mcp/p05.webp",
+          "images-en/sumit-mcp/p06.webp",
+          "images-en/sumit-mcp/p07.webp"
         ]
       },
-      "category_en": "Software Engineering",
-      "translation": "translations/sumit-git-commands.md",
-      "title_zh": "一篇讲懂所有 Git 命令",
-      "summary_en": "Seventeen pages on Git commands: how Git works, setup and config, daily basics, viewing history, branching, merging, rebase, remotes, undo changes, undo commits, stash, tags, power tools, the pull request workflow, ignore and cleanup, the danger zone, and a final “what to use when” cheat sheet.",
-      "slug": "sumit-git-commands",
-      "mai_url": "https://x.com/MaiYangAI/status/2132824208149537198",
+      "category_en": "AI Engineering",
+      "translation": "translations/sumit-mcp.md",
+      "title_zh": "一篇讲懂 MCP（Model Context Protocol）",
+      "summary_en": "Seven pages on MCP: what MCP is, the architecture (who talks to whom), what servers expose, transports, the request flow at runtime, building a server, and security before you ship.",
+      "slug": "sumit-mcp",
+      "mai_url": "https://x.com/MaiYangAI/status/2132679219654308277",
       "tags": [
-        "软件工程"
+        "AI 与 Agent",
+        "AI 工程"
       ],
       "author": {
         "name": "Sumit Jha",
         "handle": "@_sumitjha_",
         "url": "https://x.com/_sumitjha_"
       },
-      "mai_published_at": "2026-12-15T21:04:51+08:00"
+      "mai_published_at": "2026-12-15T11:28:43+08:00"
     },
     {
       "slug": "how-ai-sees-images",
@@ -901,6 +1308,81 @@
         "AI 与 Agent",
         "AI 工程"
       ]
+    },
+    {
+      "title_en": "How to Use Systems Thinking to Win at Life",
+      "original_date": "2026-12-13T21:33:44+08:00",
+      "topic_en": "Thinking & Decisions",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2132628721404395771"
+      ],
+      "topics": [
+        "如何用系统思维赢得人生（封面）",
+        "看清事件之下、什么是系统、存量与流量",
+        "增强回路、调节回路、延迟",
+        "增长极限、瓶颈",
+        "杠杆点、系统优于目标、局面塑造行为",
+        "饮鸩止渴的修补、余量",
+        "实战案例：毫无变化的加薪、忙了一整天却没做完",
+        "如何在一页纸上画出一个系统、四个发力处"
+      ],
+      "category": "其他",
+      "topics_en": [
+        "How to Use Systems Thinking to Win at Life (cover)",
+        "Look Below the Event, What a System Is, Stocks and Flows",
+        "Reinforcing Loops, Balancing Loops, Delays",
+        "Limits to Growth, Bottlenecks",
+        "Leverage Points, Systems Over Goals, Systems Shape Behavior",
+        "Fixes That Fail, Slack",
+        "Worked cases: the pay rise that changes nothing, busy all day and nothing finished",
+        "How to Draw a System on One Page, Four Places to Push"
+      ],
+      "images": {
+        "cover": "images/booknote-systems-thinking/cover.webp",
+        "pages": [
+          "images/booknote-systems-thinking/p01.webp",
+          "images/booknote-systems-thinking/p02.webp",
+          "images/booknote-systems-thinking/p03.webp",
+          "images/booknote-systems-thinking/p04.webp",
+          "images/booknote-systems-thinking/p05.webp",
+          "images/booknote-systems-thinking/p06.webp",
+          "images/booknote-systems-thinking/p07.webp",
+          "images/booknote-systems-thinking/p08.webp"
+        ]
+      },
+      "original_url": "https://x.com/BookNoteApp/status/2132106701067411949",
+      "pages": 8,
+      "topic": "思维与决策",
+      "summary_zh": "八页讲系统思维：看清事件之下的模式和结构、什么是系统、存量与流量、增强回路与调节回路、延迟、增长极限、瓶颈、杠杆点、系统优于目标、局面塑造行为、饮鸩止渴的修补和余量，附两个实战案例，以及如何在一页纸上画出一个系统和从弱到强的四个发力处。",
+      "images_en": {
+        "cover": "images-en/booknote-systems-thinking/cover.webp",
+        "pages": [
+          "images-en/booknote-systems-thinking/p01.webp",
+          "images-en/booknote-systems-thinking/p02.webp",
+          "images-en/booknote-systems-thinking/p03.webp",
+          "images-en/booknote-systems-thinking/p04.webp",
+          "images-en/booknote-systems-thinking/p05.webp",
+          "images-en/booknote-systems-thinking/p06.webp",
+          "images-en/booknote-systems-thinking/p07.webp",
+          "images-en/booknote-systems-thinking/p08.webp"
+        ]
+      },
+      "category_en": "Other",
+      "translation": "translations/booknote-systems-thinking.md",
+      "title_zh": "如何用系统思维赢得人生",
+      "summary_en": "Eight pages on systems thinking: seeing the patterns and structure below events, what a system is, stocks and flows, reinforcing and balancing loops, delays, limits to growth, bottlenecks, leverage points, systems over goals, how situations shape behavior, fixes that fail and slack, with two worked cases, plus how to draw a system on one page and four places to push, from weakest to strongest.",
+      "slug": "booknote-systems-thinking",
+      "mai_url": "https://x.com/MaiYangAI/status/2132628157173743818",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ],
+      "author": {
+        "name": "BookNote",
+        "handle": "@BookNoteApp",
+        "url": "https://x.com/BookNoteApp"
+      },
+      "mai_published_at": "2026-12-15T08:05:49+08:00"
     },
     {
       "slug": "langchain-autonomous-agents-five-pages",
@@ -1029,152 +1511,6 @@
         "AI 与 Agent",
         "AI 工程"
       ]
-    },
-    {
-      "title_en": "Understand MCP (Model Context Protocol) in 1 Post",
-      "original_date": "2026-12-14T11:00:01+08:00",
-      "topic_en": "AI & Agents",
-      "mai_reply_urls": [
-        "https://x.com/MaiYangAI/status/2132679639529304388"
-      ],
-      "topics": [
-        "什么是 MCP？",
-        "架构",
-        "Server 能提供什么",
-        "传输方式",
-        "请求流程",
-        "构建一个 Server",
-        "安全"
-      ],
-      "category": "AI 工程",
-      "topics_en": [
-        "What is MCP?",
-        "Architecture",
-        "What Servers Expose",
-        "Transports",
-        "The Request Flow",
-        "Building a Server",
-        "Security"
-      ],
-      "images": {
-        "cover": "images/sumit-mcp/cover.webp",
-        "pages": [
-          "images/sumit-mcp/p01.webp",
-          "images/sumit-mcp/p02.webp",
-          "images/sumit-mcp/p03.webp",
-          "images/sumit-mcp/p04.webp",
-          "images/sumit-mcp/p05.webp",
-          "images/sumit-mcp/p06.webp",
-          "images/sumit-mcp/p07.webp"
-        ]
-      },
-      "original_url": "https://x.com/_sumitjha_/status/2132309609276928479",
-      "pages": 7,
-      "topic": "AI 与 Agent",
-      "summary_zh": "七页讲 MCP：什么是 MCP、架构（谁和谁对话）、Server 能提供什么、传输方式、运行时的请求流程、自己动手做一个 Server，以及上线前要注意的安全问题。",
-      "images_en": {
-        "cover": "images-en/sumit-mcp/cover.webp",
-        "pages": [
-          "images-en/sumit-mcp/p01.webp",
-          "images-en/sumit-mcp/p02.webp",
-          "images-en/sumit-mcp/p03.webp",
-          "images-en/sumit-mcp/p04.webp",
-          "images-en/sumit-mcp/p05.webp",
-          "images-en/sumit-mcp/p06.webp",
-          "images-en/sumit-mcp/p07.webp"
-        ]
-      },
-      "category_en": "AI Engineering",
-      "translation": "translations/sumit-mcp.md",
-      "title_zh": "一篇讲懂 MCP（Model Context Protocol）",
-      "summary_en": "Seven pages on MCP: what MCP is, the architecture (who talks to whom), what servers expose, transports, the request flow at runtime, building a server, and security before you ship.",
-      "slug": "sumit-mcp",
-      "mai_url": "https://x.com/MaiYangAI/status/2132679219654308277",
-      "tags": [
-        "AI 与 Agent",
-        "AI 工程"
-      ],
-      "author": {
-        "name": "Sumit Jha",
-        "handle": "@_sumitjha_",
-        "url": "https://x.com/_sumitjha_"
-      },
-      "mai_published_at": "2026-12-15T11:28:43+08:00"
-    },
-    {
-      "title_en": "How to Use Systems Thinking to Win at Life",
-      "original_date": "2026-12-13T21:33:44+08:00",
-      "topic_en": "Thinking & Decisions",
-      "mai_reply_urls": [
-        "https://x.com/MaiYangAI/status/2132628721404395771"
-      ],
-      "topics": [
-        "如何用系统思维赢得人生（封面）",
-        "看清事件之下、什么是系统、存量与流量",
-        "增强回路、调节回路、延迟",
-        "增长极限、瓶颈",
-        "杠杆点、系统优于目标、局面塑造行为",
-        "饮鸩止渴的修补、余量",
-        "实战案例：毫无变化的加薪、忙了一整天却没做完",
-        "如何在一页纸上画出一个系统、四个发力处"
-      ],
-      "category": "其他",
-      "topics_en": [
-        "How to Use Systems Thinking to Win at Life (cover)",
-        "Look Below the Event, What a System Is, Stocks and Flows",
-        "Reinforcing Loops, Balancing Loops, Delays",
-        "Limits to Growth, Bottlenecks",
-        "Leverage Points, Systems Over Goals, Systems Shape Behavior",
-        "Fixes That Fail, Slack",
-        "Worked cases: the pay rise that changes nothing, busy all day and nothing finished",
-        "How to Draw a System on One Page, Four Places to Push"
-      ],
-      "images": {
-        "cover": "images/booknote-systems-thinking/cover.webp",
-        "pages": [
-          "images/booknote-systems-thinking/p01.webp",
-          "images/booknote-systems-thinking/p02.webp",
-          "images/booknote-systems-thinking/p03.webp",
-          "images/booknote-systems-thinking/p04.webp",
-          "images/booknote-systems-thinking/p05.webp",
-          "images/booknote-systems-thinking/p06.webp",
-          "images/booknote-systems-thinking/p07.webp",
-          "images/booknote-systems-thinking/p08.webp"
-        ]
-      },
-      "original_url": "https://x.com/BookNoteApp/status/2132106701067411949",
-      "pages": 8,
-      "topic": "思维与决策",
-      "summary_zh": "八页讲系统思维：看清事件之下的模式和结构、什么是系统、存量与流量、增强回路与调节回路、延迟、增长极限、瓶颈、杠杆点、系统优于目标、局面塑造行为、饮鸩止渴的修补和余量，附两个实战案例，以及如何在一页纸上画出一个系统和从弱到强的四个发力处。",
-      "images_en": {
-        "cover": "images-en/booknote-systems-thinking/cover.webp",
-        "pages": [
-          "images-en/booknote-systems-thinking/p01.webp",
-          "images-en/booknote-systems-thinking/p02.webp",
-          "images-en/booknote-systems-thinking/p03.webp",
-          "images-en/booknote-systems-thinking/p04.webp",
-          "images-en/booknote-systems-thinking/p05.webp",
-          "images-en/booknote-systems-thinking/p06.webp",
-          "images-en/booknote-systems-thinking/p07.webp",
-          "images-en/booknote-systems-thinking/p08.webp"
-        ]
-      },
-      "category_en": "Other",
-      "translation": "translations/booknote-systems-thinking.md",
-      "title_zh": "如何用系统思维赢得人生",
-      "summary_en": "Eight pages on systems thinking: seeing the patterns and structure below events, what a system is, stocks and flows, reinforcing and balancing loops, delays, limits to growth, bottlenecks, leverage points, systems over goals, how situations shape behavior, fixes that fail and slack, with two worked cases, plus how to draw a system on one page and four places to push, from weakest to strongest.",
-      "slug": "booknote-systems-thinking",
-      "mai_url": "https://x.com/MaiYangAI/status/2132628157173743818",
-      "tags": [
-        "思维与决策",
-        "其他"
-      ],
-      "author": {
-        "name": "BookNote",
-        "handle": "@BookNoteApp",
-        "url": "https://x.com/BookNoteApp"
-      },
-      "mai_published_at": "2026-12-15T08:05:49+08:00"
     },
     {
       "slug": "psychology-of-money-two-ideas",
