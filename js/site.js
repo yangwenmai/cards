@@ -633,60 +633,6 @@ function card(item, opts) {
   return article;
 }
 
-function unitsFor(list) {
-  const seriesMap = new Map();
-  const units = [];
-  list.forEach((item) => {
-    const name = seriesName(item);
-    if (name) {
-      let unit = seriesMap.get(name);
-      if (!unit) {
-        unit = { kind: "series", name, label: seriesLabel(item), items: [] };
-        seriesMap.set(name, unit);
-        units.push(unit);
-      }
-      unit.items.push(item);
-    } else {
-      units.push({ kind: "single", name: "", items: [item] });
-    }
-  });
-  units.forEach((unit) => {
-    if (unit.kind !== "series") return;
-    unit.items.sort((a, b) => {
-      const pa = Number.isInteger(a.part) ? a.part : 9999;
-      const pb = Number.isInteger(b.part) ? b.part : 9999;
-      if (pa !== pb) return pa - pb;
-      return timeOf(b) - timeOf(a);
-    });
-  });
-  const order = new Map();
-  list.forEach((item, index) => order.set(item, index));
-  units.sort((a, b) => {
-    const ai = Math.min(...a.items.map((item) => (order.has(item) ? order.get(item) : 9999)));
-    const bi = Math.min(...b.items.map((item) => (order.has(item) ? order.get(item) : 9999)));
-    return ai - bi;
-  });
-  const blocks = [];
-  let singles = null;
-  const flush = () => {
-    if (singles) {
-      blocks.push(singles);
-      singles = null;
-    }
-  };
-  units.forEach((unit) => {
-    if (unit.kind === "single") {
-      if (!singles) singles = { kind: "singles", items: [] };
-      singles.items.push(unit.items[0]);
-    } else {
-      flush();
-      blocks.push(unit);
-    }
-  });
-  flush();
-  return blocks;
-}
-
 function filtersActive() {
   return state.author !== ALL || state.topic !== ALL || !!state.q.trim() || state.sort !== SORT_DEFAULT;
 }
@@ -907,23 +853,7 @@ function renderCatalog() {
   } else {
     const grid = document.createElement("div");
     grid.className = "cards";
-    unitsFor(list).forEach((block) => {
-      if (block.kind === "series") {
-        const box = document.createElement("section");
-        box.className = "series";
-        box.setAttribute("aria-label", block.label || block.name);
-        const label = document.createElement("p");
-        label.className = "series-name";
-        label.textContent = block.label || block.name;
-        const inner = document.createElement("div");
-        inner.className = "cards";
-        block.items.forEach((item) => inner.append(card(item)));
-        box.append(label, inner);
-        grid.append(box);
-      } else {
-        block.items.forEach((item) => grid.append(card(item)));
-      }
-    });
+    list.forEach((item) => grid.append(card(item)));
     catalogEl.append(grid);
   }
   if (state.booted) {
