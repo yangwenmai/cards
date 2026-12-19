@@ -9,6 +9,595 @@
   },
   "series": [
     {
+      "slug": "taqui-distributed-patterns",
+      "title_zh": "防止分布式系统崩溃的 4 个实用模式",
+      "title_en": "4 Handy Patterns That Keep Distributed Systems From Breaking",
+      "category": "后端与系统设计",
+      "category_en": "Backend & System Design",
+      "summary_zh": "四页讲防止分布式系统出问题的 4 个模式：Saga Pattern、Transactional Outbox、CQRS 和 Event Sourcing。每页讲模式的运作方式，配流程图、一个例子（电商订单、订单保存与事件发布、高流量电商、银行账户事件日志）和一张对照表，并总结核心思路与适用场景。",
+      "summary_en": "Four pages on 4 patterns that keep distributed systems from breaking: Saga Pattern, Transactional Outbox, CQRS and Event Sourcing. Each page explains how the pattern works, with a flow diagram, an example (e-commerce order checkout, order saved and event published, high-traffic e-commerce store, bank account event log) and a comparison table, plus the core idea and use cases.",
+      "topics": [
+        "Saga Pattern",
+        "Transactional Outbox",
+        "CQRS",
+        "Event Sourcing"
+      ],
+      "topics_en": [
+        "Saga Pattern",
+        "Transactional Outbox",
+        "CQRS",
+        "Event Sourcing"
+      ],
+      "pages": 4,
+      "original_url": "https://x.com/md_taqui_imam/status/2133445839154745468",
+      "original_date": "2026-12-17T14:15:00+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134435365586968577",
+      "mai_published_at": "2026-12-20T07:47:01+08:00",
+      "images": {
+        "cover": "images/taqui-distributed-patterns/cover.webp",
+        "pages": [
+          "images/taqui-distributed-patterns/p01.webp",
+          "images/taqui-distributed-patterns/p02.webp",
+          "images/taqui-distributed-patterns/p03.webp",
+          "images/taqui-distributed-patterns/p04.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/taqui-distributed-patterns/cover.webp",
+        "pages": [
+          "images-en/taqui-distributed-patterns/p01.webp",
+          "images-en/taqui-distributed-patterns/p02.webp",
+          "images-en/taqui-distributed-patterns/p03.webp",
+          "images-en/taqui-distributed-patterns/p04.webp"
+        ]
+      },
+      "author": {
+        "name": "Taqui",
+        "handle": "@md_taqui_imam",
+        "url": "https://x.com/md_taqui_imam"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "后端与系统设计"
+      ],
+      "source_metrics": {
+        "views": 12410,
+        "reposts": 52,
+        "bookmarks": 375,
+        "likes": 364,
+        "replies": 0,
+        "quotes": 2,
+        "source_created_at": "2026-12-17T06:15:00.000Z"
+      }
+    },
+    {
+      "slug": "mohit-se-concepts-2",
+      "title_zh": "进程、缓存、锁与编译，4 个软件工程核心概念",
+      "title_en": "4 Software Engineering Concepts Every Developer Should Know",
+      "category": "软件工程",
+      "category_en": "Software Engineering",
+      "summary_zh": "四页对比 4 组软件工程核心概念：进程 vs 线程、缓存 vs 缓冲、乐观锁 vs 悲观锁、编译器 vs 解释器。每页用示意图对比两者的流程，再给出定义和贴近生活的例子。",
+      "summary_en": "Four pages comparing 4 core software engineering concepts: process vs thread, caching vs buffering, optimistic vs pessimistic locking, and compiler vs interpreter. Each page contrasts the two flows with diagrams, then gives definitions and everyday examples.",
+      "topics": [
+        "进程 vs 线程",
+        "缓存 vs 缓冲",
+        "乐观锁 vs 悲观锁",
+        "编译器 vs 解释器"
+      ],
+      "topics_en": [
+        "Process vs Thread",
+        "Caching vs Buffering",
+        "Optimistic vs Pessimistic Locking",
+        "Compiler vs Interpreter"
+      ],
+      "pages": 4,
+      "original_url": "https://x.com/scooby_dooby07/status/2133777155637260552",
+      "original_date": "2026-12-18T12:11:32+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134434982232047893",
+      "mai_published_at": "2026-12-20T07:45:30+08:00",
+      "images": {
+        "cover": "images/mohit-se-concepts-2/cover.webp",
+        "pages": [
+          "images/mohit-se-concepts-2/p01.webp",
+          "images/mohit-se-concepts-2/p02.webp",
+          "images/mohit-se-concepts-2/p03.webp",
+          "images/mohit-se-concepts-2/p04.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/mohit-se-concepts-2/cover.webp",
+        "pages": [
+          "images-en/mohit-se-concepts-2/p01.webp",
+          "images-en/mohit-se-concepts-2/p02.webp",
+          "images-en/mohit-se-concepts-2/p03.webp",
+          "images-en/mohit-se-concepts-2/p04.webp"
+        ]
+      },
+      "author": {
+        "name": "Mohit",
+        "handle": "@scooby_dooby07",
+        "url": "https://x.com/scooby_dooby07"
+      },
+      "topic": "软件工程",
+      "topic_en": "Software Engineering",
+      "tags": [
+        "软件工程",
+        "软件工程"
+      ],
+      "source_metrics": {
+        "views": 16363,
+        "reposts": 83,
+        "bookmarks": 568,
+        "likes": 630,
+        "replies": 14,
+        "quotes": 2,
+        "source_created_at": "2026-12-18T04:11:32.000Z"
+      }
+    },
+    {
+      "slug": "vpn-simple-explanation",
+      "title_zh": "用最简单的方式讲清 VPN",
+      "title_en": "my non-tech friend asked me to explain VPNs in the dumbest way possible. so i drew this:",
+      "category": "网络与基础设施",
+      "category_en": "Networking & Infrastructure",
+      "summary_zh": "六页用明信片和信封讲 VPN：你的网络像一张明信片，VPN 是套在信封里的信封，网站为什么以为你在另一个国家，VPN 藏不住的东西，公司让你用的那种 VPN，以及 VPN 为什么会让你变慢。",
+      "summary_en": "Six pages explaining VPNs with postcards and envelopes: your internet is a postcard, a VPN is an envelope inside an envelope, why websites think you're in another country, what a VPN doesn't hide, the VPN your company makes you use, and why a VPN can slow you down.",
+      "topics": [
+        "Your internet is a postcard.（你的网络是一张明信片。）",
+        "A VPN is an envelope inside an envelope.（VPN 是套在信封里的信封。）",
+        "Why websites think you're in another country.（网站为什么以为你在另一个国家。）",
+        "What a VPN doesn't hide.（VPN 藏不住的东西。）",
+        "The VPN your company makes you use.（公司让你用的那种 VPN。）",
+        "Why a VPN can slow you down.（VPN 为什么会让你变慢。）"
+      ],
+      "topics_en": [
+        "Your internet is a postcard.",
+        "A VPN is an envelope inside an envelope.",
+        "Why websites think you're in another country.",
+        "What a VPN doesn't hide.",
+        "The VPN your company makes you use.",
+        "Why a VPN can slow you down."
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2133806886487216267",
+      "original_date": "2026-12-18T14:09:40+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134434605935497253",
+      "mai_published_at": "2026-12-20T07:44:00+08:00",
+      "images": {
+        "cover": "images/vpn-simple-explanation/cover.webp",
+        "pages": [
+          "images/vpn-simple-explanation/p01.webp",
+          "images/vpn-simple-explanation/p02.webp",
+          "images/vpn-simple-explanation/p03.webp",
+          "images/vpn-simple-explanation/p04.webp",
+          "images/vpn-simple-explanation/p05.webp",
+          "images/vpn-simple-explanation/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/vpn-simple-explanation/cover.webp",
+        "pages": [
+          "images-en/vpn-simple-explanation/p01.webp",
+          "images-en/vpn-simple-explanation/p02.webp",
+          "images-en/vpn-simple-explanation/p03.webp",
+          "images-en/vpn-simple-explanation/p04.webp",
+          "images-en/vpn-simple-explanation/p05.webp",
+          "images-en/vpn-simple-explanation/p06.webp"
+        ]
+      },
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "网络与基础设施"
+      ],
+      "source_metrics": {
+        "views": 1754,
+        "reposts": 6,
+        "bookmarks": 23,
+        "likes": 62,
+        "replies": 11,
+        "quotes": 1,
+        "source_created_at": "2026-12-18T06:09:40.000Z"
+      },
+      "translation": "translations/vpn-simple-explanation.md"
+    },
+    {
+      "slug": "curiousminds-first-principles",
+      "title_zh": "生活中的第一性原理",
+      "title_en": "First Principles for Real Life",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "八页讲生活中的第一性原理：你建立在什么之上、卡住的决定可以问的五个问题、这个会需要开一小时吗、Maya 试一次 20 分钟通话的例子、什么时候该停止拆解、这周检验一个假设，最后一页列出亚里士多德、Feynman 和《系统之美》等来源。",
+      "summary_en": "Eight pages on first principles for real life: what you are building on, five questions for a stuck decision, whether a meeting needs an hour, the example of Maya trying a 20-minute call, when to stop taking things apart, testing one assumption this week, and a last page crediting sources such as Aristotle, Feynman and Thinking in Systems.",
+      "topics": [
+        "生活中的第一性原理",
+        "你建立在什么之上？",
+        "卡住的决定，问这五个问题",
+        "这个会需要开一小时吗？",
+        "Maya 试了一次 20 分钟的通话",
+        "什么时候该停止拆解",
+        "这周检验一个假设",
+        "来源致谢"
+      ],
+      "topics_en": [
+        "First Principles for Real Life",
+        "What are you building on?",
+        "Five questions for a stuck decision",
+        "Does this meeting need an hour?",
+        "Maya tries a 20-minute call",
+        "When to stop taking it apart",
+        "Test one assumption this week",
+        "Source credits"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/CuriousMindsHub/status/2133581831798689904",
+      "original_date": "2026-12-17T23:15:23+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134434276007424100",
+      "mai_published_at": "2026-12-20T07:42:41+08:00",
+      "images": {
+        "cover": "images/curiousminds-first-principles/cover.webp",
+        "pages": [
+          "images/curiousminds-first-principles/p01.webp",
+          "images/curiousminds-first-principles/p02.webp",
+          "images/curiousminds-first-principles/p03.webp",
+          "images/curiousminds-first-principles/p04.webp",
+          "images/curiousminds-first-principles/p05.webp",
+          "images/curiousminds-first-principles/p06.webp",
+          "images/curiousminds-first-principles/p07.webp",
+          "images/curiousminds-first-principles/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/curiousminds-first-principles/cover.webp",
+        "pages": [
+          "images-en/curiousminds-first-principles/p01.webp",
+          "images-en/curiousminds-first-principles/p02.webp",
+          "images-en/curiousminds-first-principles/p03.webp",
+          "images-en/curiousminds-first-principles/p04.webp",
+          "images-en/curiousminds-first-principles/p05.webp",
+          "images-en/curiousminds-first-principles/p06.webp",
+          "images-en/curiousminds-first-principles/p07.webp",
+          "images-en/curiousminds-first-principles/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "Curious Minds",
+        "handle": "@CuriousMindsHub",
+        "url": "https://x.com/CuriousMindsHub"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ],
+      "source_metrics": {
+        "views": 5162,
+        "reposts": 20,
+        "bookmarks": 103,
+        "likes": 114,
+        "replies": 0,
+        "quotes": 0,
+        "source_created_at": "2026-12-17T15:15:23.000Z"
+      }
+    },
+    {
+      "slug": "jota-money-happier",
+      "title_zh": "如何用钱让自己更幸福，科学怎么说",
+      "title_en": "How to use your money to be happier, according to science",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "五页讲怎么用钱让自己更幸福：为什么新东西带来的快乐会消退、花钱买时间、把钱花在别人身上、花钱换经历、改变用法比多赚钱更重要，以及按收入分阶段安排支出的顺序，每页配研究和图表。",
+      "summary_en": "Five pages on using money to be happier: why the joy of new things fades, buying time, spending on others, paying for experiences, why changing how you spend matters more than earning more, and an order-of-operations ladder by income, each with research and charts.",
+      "topics": [
+        "如何用钱让自己更幸福，科学怎么说",
+        "第 2 页",
+        "第 3 页",
+        "第 4 页",
+        "第 5 页"
+      ],
+      "topics_en": [
+        "How to use your money to be happier, according to science",
+        "Page 2",
+        "Page 3",
+        "Page 4",
+        "Page 5"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/jota_snchez/status/2133626858705183155",
+      "original_date": "2026-12-18T02:14:18+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134433845130748349",
+      "mai_published_at": "2026-12-20T07:40:59+08:00",
+      "images": {
+        "cover": "images/jota-money-happier/cover.webp",
+        "pages": [
+          "images/jota-money-happier/p01.webp",
+          "images/jota-money-happier/p02.webp",
+          "images/jota-money-happier/p03.webp",
+          "images/jota-money-happier/p04.webp",
+          "images/jota-money-happier/p05.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/jota-money-happier/cover.webp",
+        "pages": [
+          "images-en/jota-money-happier/p01.webp",
+          "images-en/jota-money-happier/p02.webp",
+          "images-en/jota-money-happier/p03.webp",
+          "images-en/jota-money-happier/p04.webp",
+          "images-en/jota-money-happier/p05.webp"
+        ]
+      },
+      "author": {
+        "name": "Jota",
+        "handle": "@jota_snchez",
+        "url": "https://x.com/jota_snchez"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ],
+      "source_metrics": {
+        "views": 131043,
+        "reposts": 219,
+        "bookmarks": 2331,
+        "likes": 1817,
+        "replies": 15,
+        "quotes": 10,
+        "source_created_at": "2026-12-17T18:14:18.000Z"
+      }
+    },
+    {
+      "slug": "geniusgtx-cognitive-biases",
+      "title_zh": "如何识破毁掉你决策的 10 个认知偏差",
+      "title_en": "10 cognitive biases destroying your decisions (and how to spot each one)",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "六页讲 10 个毁掉决策的认知偏差，包括沉没成本谬误、幸存者偏差、锚定偏差、邓宁-克鲁格效应、基本归因错误、光环效应、损失厌恶、框架效应、可得性启发等，每个都配研究和例子，并给出怎么识破，最后一页是速查表。",
+      "summary_en": "Six pages on 10 cognitive biases that wreck decisions, including the sunk cost fallacy, survivorship bias, anchoring bias, the Dunning-Kruger effect, the fundamental attribution error, the halo effect, loss aversion, the framing effect and the availability heuristic, each with research, examples and how to spot it, plus a cheat sheet on the last page.",
+      "topics": [
+        "如何识破毁掉你决策的 10 个认知偏差",
+        "第 2 页",
+        "第 3 页",
+        "第 4 页",
+        "第 5 页",
+        "第 6 页"
+      ],
+      "topics_en": [
+        "How to Spot the 10 Cognitive Biases Wrecking Your Decisions",
+        "Page 2",
+        "Page 3",
+        "Page 4",
+        "Page 5",
+        "Page 6"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/GeniusGTX/status/2133391857258263013",
+      "original_date": "2026-12-17T10:40:29+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134433429424910358",
+      "mai_published_at": "2026-12-20T07:39:20+08:00",
+      "images": {
+        "cover": "images/geniusgtx-cognitive-biases/cover.webp",
+        "pages": [
+          "images/geniusgtx-cognitive-biases/p01.webp",
+          "images/geniusgtx-cognitive-biases/p02.webp",
+          "images/geniusgtx-cognitive-biases/p03.webp",
+          "images/geniusgtx-cognitive-biases/p04.webp",
+          "images/geniusgtx-cognitive-biases/p05.webp",
+          "images/geniusgtx-cognitive-biases/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/geniusgtx-cognitive-biases/cover.webp",
+        "pages": [
+          "images-en/geniusgtx-cognitive-biases/p01.webp",
+          "images-en/geniusgtx-cognitive-biases/p02.webp",
+          "images-en/geniusgtx-cognitive-biases/p03.webp",
+          "images-en/geniusgtx-cognitive-biases/p04.webp",
+          "images-en/geniusgtx-cognitive-biases/p05.webp",
+          "images-en/geniusgtx-cognitive-biases/p06.webp"
+        ]
+      },
+      "author": {
+        "name": "GeniusThinking",
+        "handle": "@GeniusGTX",
+        "url": "https://x.com/GeniusGTX"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ],
+      "source_metrics": {
+        "views": 26259,
+        "reposts": 123,
+        "bookmarks": 769,
+        "likes": 608,
+        "replies": 8,
+        "quotes": 3,
+        "source_created_at": "2026-12-17T02:40:29.000Z"
+      }
+    },
+    {
+      "slug": "k1rallik-poteto-skills",
+      "title_zh": "Lauren Tan 的 pstack 与 8 个 AI skill",
+      "title_en": "99% of people are still using AI wrong — Lauren Tan's pstack and 8 AI skills",
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "八页整理 Lauren Tan（poteto）pstack 里的 8 个 AI skill：说清问题、只有一行的 skill、Arena 还是 swarm、让 AI 来玩游戏、打破这个修复、让提醒退役，以及构建你自己的模式。整组用一个游戏里的跳跃 bug 当例子，每页有流程图、代码或提示词，以及可以照做的步骤。",
+      "summary_en": "Eight pages on 8 AI skills from Lauren Tan's (poteto) pstack: name the problem, the one-line skill, arena or swarm, make AI play the game, break the fix, retire the reminder, and build your own mode. The set uses a jump bug in a game as its running example, with diagrams, code or prompts, and steps to follow on each page.",
+      "topics": [
+        "Lauren Tan 的 pstack",
+        "说清问题",
+        "只有一行的 skill",
+        "Arena 还是 swarm?",
+        "让 AI 来玩游戏",
+        "打破这个修复",
+        "让提醒退役",
+        "构建你自己的模式"
+      ],
+      "topics_en": [
+        "Lauren Tan's pstack",
+        "Name the problem",
+        "The one-line skill",
+        "Arena or swarm?",
+        "Make AI play the game",
+        "Break the fix",
+        "Retire the reminder",
+        "Build your own mode"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/k1rallik/status/2133991210545246212",
+      "original_date": "2026-12-19T02:22:06+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134432771065991446",
+      "mai_published_at": "2026-12-20T07:36:43+08:00",
+      "images": {
+        "cover": "images/k1rallik-poteto-skills/cover.webp",
+        "pages": [
+          "images/k1rallik-poteto-skills/p01.webp",
+          "images/k1rallik-poteto-skills/p02.webp",
+          "images/k1rallik-poteto-skills/p03.webp",
+          "images/k1rallik-poteto-skills/p04.webp",
+          "images/k1rallik-poteto-skills/p05.webp",
+          "images/k1rallik-poteto-skills/p06.webp",
+          "images/k1rallik-poteto-skills/p07.webp",
+          "images/k1rallik-poteto-skills/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/k1rallik-poteto-skills/cover.webp",
+        "pages": [
+          "images-en/k1rallik-poteto-skills/p01.webp",
+          "images-en/k1rallik-poteto-skills/p02.webp",
+          "images-en/k1rallik-poteto-skills/p03.webp",
+          "images-en/k1rallik-poteto-skills/p04.webp",
+          "images-en/k1rallik-poteto-skills/p05.webp",
+          "images-en/k1rallik-poteto-skills/p06.webp",
+          "images-en/k1rallik-poteto-skills/p07.webp",
+          "images-en/k1rallik-poteto-skills/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "BuBBliK",
+        "handle": "@k1rallik",
+        "url": "https://x.com/k1rallik"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ],
+      "source_metrics": {
+        "views": 174940,
+        "reposts": 123,
+        "bookmarks": 1707,
+        "likes": 963,
+        "replies": 13,
+        "quotes": 5,
+        "source_created_at": "2026-12-18T18:22:06.000Z"
+      }
+    },
+    {
+      "slug": "blockbelle-psychological-effects",
+      "title_zh": "看过就忘不掉的 10 个心理效应",
+      "title_en": "once you see these 10 psychological effects, you can't unsee them",
+      "category": "心理与自我",
+      "category_en": "Psychology & Self",
+      "summary_zh": "十页讲 10 个心理效应：聚光灯效应、皮格马利翁（罗森塔尔）效应、蔡格尼克效应、光环效应、本杰明·富兰克林效应、出丑效应、单纯曝光效应、峰终定律、狄德罗效应和巴德尔-迈因霍夫效应。每页配手绘插图、一段解释和三条能直接用的做法，页脚标着提出者与年份。",
+      "summary_en": "Ten pages on 10 psychological effects: the spotlight effect, the Pygmalion (Rosenthal) effect, the Zeigarnik effect, the halo effect, the Benjamin Franklin effect, the pratfall effect, the mere exposure effect, the peak-end rule, the Diderot effect, and the Baader-Meinhof effect. Each page has a hand-drawn illustration, an explanation and three practical tips, with the originator and year in the footer.",
+      "topics": [
+        "聚光灯效应",
+        "皮格马利翁（罗森塔尔）效应",
+        "蔡格尼克效应",
+        "光环效应",
+        "本杰明·富兰克林效应",
+        "出丑效应",
+        "单纯曝光效应",
+        "峰终定律",
+        "狄德罗效应",
+        "巴德尔-迈因霍夫效应"
+      ],
+      "topics_en": [
+        "once you see these 10 psychological effects, you can't unsee them",
+        "Page 2",
+        "Page 3",
+        "Page 4",
+        "Page 5",
+        "Page 6",
+        "Page 7",
+        "Page 8",
+        "Page 9",
+        "Page 10"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/blockbelle/status/2133919702716186775",
+      "original_date": "2026-12-18T21:37:58+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134432462486843835",
+      "mai_published_at": "2026-12-20T07:35:29+08:00",
+      "images": {
+        "cover": "images/blockbelle-psychological-effects/cover.webp",
+        "pages": [
+          "images/blockbelle-psychological-effects/p01.webp",
+          "images/blockbelle-psychological-effects/p02.webp",
+          "images/blockbelle-psychological-effects/p03.webp",
+          "images/blockbelle-psychological-effects/p04.webp",
+          "images/blockbelle-psychological-effects/p05.webp",
+          "images/blockbelle-psychological-effects/p06.webp",
+          "images/blockbelle-psychological-effects/p07.webp",
+          "images/blockbelle-psychological-effects/p08.webp",
+          "images/blockbelle-psychological-effects/p09.webp",
+          "images/blockbelle-psychological-effects/p10.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/blockbelle-psychological-effects/cover.webp",
+        "pages": [
+          "images-en/blockbelle-psychological-effects/p01.webp",
+          "images-en/blockbelle-psychological-effects/p02.webp",
+          "images-en/blockbelle-psychological-effects/p03.webp",
+          "images-en/blockbelle-psychological-effects/p04.webp",
+          "images-en/blockbelle-psychological-effects/p05.webp",
+          "images-en/blockbelle-psychological-effects/p06.webp",
+          "images-en/blockbelle-psychological-effects/p07.webp",
+          "images-en/blockbelle-psychological-effects/p08.webp",
+          "images-en/blockbelle-psychological-effects/p09.webp",
+          "images-en/blockbelle-psychological-effects/p10.webp"
+        ]
+      },
+      "author": {
+        "name": "blockbelle",
+        "handle": "@blockbelle",
+        "url": "https://x.com/blockbelle"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "心理与自我"
+      ],
+      "source_metrics": {
+        "views": 22211,
+        "reposts": 163,
+        "bookmarks": 486,
+        "likes": 808,
+        "replies": 34,
+        "quotes": 3,
+        "source_created_at": "2026-12-18T13:37:58.000Z"
+      }
+    },
+    {
       "slug": "charureadss-problem-representation",
       "title_zh": "如何解决任何问题",
       "title_en": "Most problems are not solved by trying harder, They are solved by representing them better.",
