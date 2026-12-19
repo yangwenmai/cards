@@ -9,6 +9,784 @@
   },
   "series": [
     {
+      "slug": "charureadss-problem-representation",
+      "title_zh": "如何解决任何问题",
+      "title_en": "Most problems are not solved by trying harder, They are solved by representing them better.",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "八页讲问题表征：先界定问题与差距、跳出第一套框架、生成与孵化、用竞争性假设/基准率/事前验尸验证、系统与根因，再到诊断表、追踪表、七天实战检验，最后是术语表和参考文献。",
+      "summary_en": "Eight pages on problem representation: defining the gap, escaping the first frame, generation and incubation, testing with competing hypotheses, base rates and a pre-mortem, systems and root causes, then a diagnosis table, a tracking sheet and a seven-day test, ending with a glossary and references.",
+      "topics": [
+        "如何解决任何问题（01 问题就是差距 / 02 专家看的是结构）",
+        "01 界定问题（03 先界定再求解 / 04 约束条件就是线索 / 05 拆解成子目标）",
+        "02 跳出第一框架（06 你的第一套方法可能会蒙蔽你 / 07 重构对象本身 / 08 借用已解决的问题）",
+        "03 生成与孵化（09 各自生成集体评判 / 10 保护工作记忆 / 11 先孵化再睡一觉）",
+        "04 验证它（12 提出竞争性假设 / 13 从基准率出发 / 14 从外部视角做预测 / 15 做一次事前验尸）",
+        "05 系统与根因（16 用系统思维看问题 / 17 找根因而不是找替罪羊 / 18 检查清单胜过记忆 / 19 在不确定性中做决策）",
+        "06 实用系统（20 先诊断再开药 / 21 实战案例 / 22 一页追踪表 / 23 十个错误 / 24 七天实战检验）",
+        "袖珍术语表 / 25 核心结论 / 26 研究说明与来源审计 / 27 参考文献"
+      ],
+      "topics_en": [
+        "Most problems are not solved by trying harder, They are solved by representing them better.",
+        "Page 2",
+        "Page 3",
+        "Page 4",
+        "Page 5",
+        "Page 6",
+        "Page 7",
+        "Page 8"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/charureadss/status/2133976724492972058",
+      "original_date": "2026-12-19T01:24:33+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134425349106618634",
+      "mai_published_at": "2026-12-20T07:07:13+08:00",
+      "images": {
+        "cover": "images/charureadss-problem-representation/cover.webp",
+        "pages": [
+          "images/charureadss-problem-representation/p01.webp",
+          "images/charureadss-problem-representation/p02.webp",
+          "images/charureadss-problem-representation/p03.webp",
+          "images/charureadss-problem-representation/p04.webp",
+          "images/charureadss-problem-representation/p05.webp",
+          "images/charureadss-problem-representation/p06.webp",
+          "images/charureadss-problem-representation/p07.webp",
+          "images/charureadss-problem-representation/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/charureadss-problem-representation/cover.webp",
+        "pages": [
+          "images-en/charureadss-problem-representation/p01.webp",
+          "images-en/charureadss-problem-representation/p02.webp",
+          "images-en/charureadss-problem-representation/p03.webp",
+          "images-en/charureadss-problem-representation/p04.webp",
+          "images-en/charureadss-problem-representation/p05.webp",
+          "images-en/charureadss-problem-representation/p06.webp",
+          "images-en/charureadss-problem-representation/p07.webp",
+          "images-en/charureadss-problem-representation/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "charu",
+        "handle": "@charureadss",
+        "url": "https://x.com/charureadss"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ],
+      "source_metrics": {
+        "views": 14782,
+        "reposts": 219,
+        "bookmarks": 644,
+        "likes": 782,
+        "replies": 5,
+        "quotes": 2,
+        "source_created_at": "2026-12-18T17:24:33.000Z"
+      }
+    },
+    {
+      "slug": "theprasad-negotiation",
+      "title_zh": "如何练就强悍的谈判能力",
+      "title_en": "How to become dangerously good at negotiation",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "七页讲 20 条谈判原则：建立 BATNA 筹码、分清立场与利益、定好开价/目标价/底线价、MESO 多方案报价、战术同理心、校准问题，以及怎么在不聊崩的前提下说不，配 12 张对照表和示意图。",
+      "summary_en": "Seven pages with 20 negotiation principles: building a BATNA, separating positions from interests, setting opening, target and walk-away numbers, MESO offers, tactical empathy, calibrated questions, and saying no without blowing up the deal, with 12 comparison tables and diagrams.",
+      "topics": [
+        "如何练就强悍的谈判能力（01 建立筹码 / 02 立场与利益）",
+        "图 2–4（03 锚定效应 / 04 三个数字 / 05 习惯沉默）",
+        "图 5–6（06 提问填平信息差 / 07 有条件让步 / 08 价格与价值）",
+        "图 7–8（09 把蛋糕做大 / 10 MESO 多方案报价 / 11 压力下高情商 / 12 战术同理心）",
+        "图 9–10（13 校准问题 / 14 别盲目各退一半 / 15 搞清决策链 / 16 损失厌恶）",
+        "图 11（17 谈条款别只谈价格 / 18 不聊崩地说「不」 / 19 谈判前就已开始）",
+        "图 12（20 敢于起身走人 / 写在最后：值得深研的 5 门学科）"
+      ],
+      "topics_en": [
+        "How to become dangerously good at negotiation",
+        "Page 2",
+        "Page 3",
+        "Page 4",
+        "Page 5",
+        "Page 6",
+        "Page 7"
+      ],
+      "pages": 7,
+      "original_url": "https://x.com/theprasad_/status/2133910164616962381",
+      "original_date": "2026-12-18T21:00:04+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134425039466627557",
+      "mai_published_at": "2026-12-20T07:05:59+08:00",
+      "images": {
+        "cover": "images/theprasad-negotiation/cover.webp",
+        "pages": [
+          "images/theprasad-negotiation/p01.webp",
+          "images/theprasad-negotiation/p02.webp",
+          "images/theprasad-negotiation/p03.webp",
+          "images/theprasad-negotiation/p04.webp",
+          "images/theprasad-negotiation/p05.webp",
+          "images/theprasad-negotiation/p06.webp",
+          "images/theprasad-negotiation/p07.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/theprasad-negotiation/cover.webp",
+        "pages": [
+          "images-en/theprasad-negotiation/p01.webp",
+          "images-en/theprasad-negotiation/p02.webp",
+          "images-en/theprasad-negotiation/p03.webp",
+          "images-en/theprasad-negotiation/p04.webp",
+          "images-en/theprasad-negotiation/p05.webp",
+          "images-en/theprasad-negotiation/p06.webp",
+          "images-en/theprasad-negotiation/p07.webp"
+        ]
+      },
+      "author": {
+        "name": "Prasad",
+        "handle": "@theprasad_",
+        "url": "https://x.com/theprasad_"
+      },
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "其他"
+      ],
+      "source_metrics": {
+        "views": 65958,
+        "reposts": 356,
+        "bookmarks": 1810,
+        "likes": 1707,
+        "replies": 20,
+        "quotes": 7,
+        "source_created_at": "2026-12-18T13:00:04.000Z"
+      }
+    },
+    {
+      "slug": "chatgptricks-socratic-ai",
+      "title_zh": "如何用苏格拉底方法搭配 AI 像天才一样思考",
+      "title_en": "How to use the Socratic Method with AI to think like a genius",
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "十页讲怎么用苏格拉底方法搭配 AI：把 AI 从给答案的助手变成追问你的提问者，引用宾大、哈佛和斯坦福的研究，拆出六类提问和一条核心提示词，并列出五个适用场景和五个常见陷阱。",
+      "summary_en": "Ten pages on using the Socratic method with AI: turning AI from an answer machine into a questioner, citing studies from Penn, Harvard and Stanford, six question types, one core prompt, five use cases and five common traps.",
+      "topics": [
+        "如何用苏格拉底方法搭配 AI 像天才一样思考",
+        "第 2 页",
+        "第 3 页",
+        "第 4 页",
+        "第 5 页",
+        "第 6 页",
+        "第 7 页",
+        "第 8 页",
+        "第 9 页",
+        "第 10 页"
+      ],
+      "topics_en": [
+        "How to use the Socratic Method with AI to think like a genius",
+        "Page 2",
+        "Page 3",
+        "Page 4",
+        "Page 5",
+        "Page 6",
+        "Page 7",
+        "Page 8",
+        "Page 9",
+        "Page 10"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/chatgptricks/status/2133872193385959633",
+      "original_date": "2026-12-18T18:29:10+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134424701820715199",
+      "mai_published_at": "2026-12-20T07:04:39+08:00",
+      "images": {
+        "cover": "images/chatgptricks-socratic-ai/cover.webp",
+        "pages": [
+          "images/chatgptricks-socratic-ai/p01.webp",
+          "images/chatgptricks-socratic-ai/p02.webp",
+          "images/chatgptricks-socratic-ai/p03.webp",
+          "images/chatgptricks-socratic-ai/p04.webp",
+          "images/chatgptricks-socratic-ai/p05.webp",
+          "images/chatgptricks-socratic-ai/p06.webp",
+          "images/chatgptricks-socratic-ai/p07.webp",
+          "images/chatgptricks-socratic-ai/p08.webp",
+          "images/chatgptricks-socratic-ai/p09.webp",
+          "images/chatgptricks-socratic-ai/p10.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/chatgptricks-socratic-ai/cover.webp",
+        "pages": [
+          "images-en/chatgptricks-socratic-ai/p01.webp",
+          "images-en/chatgptricks-socratic-ai/p02.webp",
+          "images-en/chatgptricks-socratic-ai/p03.webp",
+          "images-en/chatgptricks-socratic-ai/p04.webp",
+          "images-en/chatgptricks-socratic-ai/p05.webp",
+          "images-en/chatgptricks-socratic-ai/p06.webp",
+          "images-en/chatgptricks-socratic-ai/p07.webp",
+          "images-en/chatgptricks-socratic-ai/p08.webp",
+          "images-en/chatgptricks-socratic-ai/p09.webp",
+          "images-en/chatgptricks-socratic-ai/p10.webp"
+        ]
+      },
+      "author": {
+        "name": "AI / Tech",
+        "handle": "@chatgptricks",
+        "url": "https://x.com/chatgptricks"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ],
+      "source_metrics": {
+        "views": 12923,
+        "reposts": 49,
+        "bookmarks": 522,
+        "likes": 325,
+        "replies": 9,
+        "quotes": 1,
+        "source_created_at": "2026-12-18T10:29:10.000Z"
+      }
+    },
+    {
+      "slug": "0xgoel-kafka-7-levels",
+      "title_zh": "Kafka 的 7 个层级",
+      "title_en": "If you can't explain these 7 levels, don't put Kafka on your resume",
+      "category": "后端与系统设计",
+      "category_en": "Backend & System Design",
+      "summary_zh": "八页梳理 Kafka 的 7 个层级：Partition、Producer、Consumer Group、投递语义、副本复制、数据保留，以及生产环境排查消费积压和毒丸消息，每页配结构图和关键参数。",
+      "summary_en": "Eight pages on Kafka's 7 levels: partitions, producers, consumer groups, delivery semantics, replication, retention, and production issues such as consumer lag and poison messages, each with diagrams and key settings.",
+      "topics": [
+        "Kafka 的 7 个层级",
+        "第 1 级：Partition（分区）",
+        "第 2 级：Producer（生产者）",
+        "第 3 级：Consumer Group",
+        "第 4 级：投递语义（Delivery）",
+        "第 5 级：副本复制（Replication）",
+        "第 6 级：数据保留（Retention）",
+        "第 7 级：生产环境（Production）"
+      ],
+      "topics_en": [
+        "If you can't explain these 7 levels, don't put Kafka on your resume",
+        "Page 2",
+        "Page 3",
+        "Page 4",
+        "Page 5",
+        "Page 6",
+        "Page 7",
+        "Page 8"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/0xgoel/status/2133962248431538426",
+      "original_date": "2026-12-19T00:27:01+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134308351462797377",
+      "mai_published_at": "2026-12-19T23:22:19+08:00",
+      "images": {
+        "cover": "images/0xgoel-kafka-7-levels/cover.webp",
+        "pages": [
+          "images/0xgoel-kafka-7-levels/p01.webp",
+          "images/0xgoel-kafka-7-levels/p02.webp",
+          "images/0xgoel-kafka-7-levels/p03.webp",
+          "images/0xgoel-kafka-7-levels/p04.webp",
+          "images/0xgoel-kafka-7-levels/p05.webp",
+          "images/0xgoel-kafka-7-levels/p06.webp",
+          "images/0xgoel-kafka-7-levels/p07.webp",
+          "images/0xgoel-kafka-7-levels/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/0xgoel-kafka-7-levels/cover.webp",
+        "pages": [
+          "images-en/0xgoel-kafka-7-levels/p01.webp",
+          "images-en/0xgoel-kafka-7-levels/p02.webp",
+          "images-en/0xgoel-kafka-7-levels/p03.webp",
+          "images-en/0xgoel-kafka-7-levels/p04.webp",
+          "images-en/0xgoel-kafka-7-levels/p05.webp",
+          "images-en/0xgoel-kafka-7-levels/p06.webp",
+          "images-en/0xgoel-kafka-7-levels/p07.webp",
+          "images-en/0xgoel-kafka-7-levels/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "Devansh Goel",
+        "handle": "@0xgoel",
+        "url": "https://x.com/0xgoel"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "后端与系统设计"
+      ],
+      "source_metrics": {
+        "views": 19650,
+        "reposts": 86,
+        "bookmarks": 628,
+        "likes": 495,
+        "replies": 8,
+        "quotes": 2,
+        "source_created_at": "2026-12-18T16:27:01.000Z"
+      }
+    },
+    {
+      "slug": "getting-lucky",
+      "title_zh": "解释为什么有些人总能走运的那些想法",
+      "title_en": "The ideas that explain why some people keep getting lucky",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "六页《科学学》（The Science of Science）笔记：第 1 张是 Dashun Wang 与 Albert-László Barabási 的出版封面（英文原图保留），其后五页讲幸运表面积、弱关系、马太效应、早期的挫折和高光连发期，每页附「怎么用」。",
+      "summary_en": "Six images: the published cover of The Science of Science by Dashun Wang and Albert-László Barabási (kept in English), then five notes on luck surface area, weak ties, the Matthew effect, the early setback, and hot streaks—each with a short “Use it” tip.",
+      "topics": [
+        "书籍封面：The Science of Science",
+        "幸运表面积（Luck Surface Area）",
+        "弱关系（Weak Ties）",
+        "马太效应（The Matthew Effect）",
+        "早期的挫折（The Early Setback）",
+        "高光连发期（Hot Streaks）"
+      ],
+      "topics_en": [
+        "Book cover: The Science of Science",
+        "Luck Surface Area",
+        "Weak Ties",
+        "The Matthew Effect",
+        "The Early Setback",
+        "Hot Streaks"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2134297990475231559",
+      "original_date": "2026-12-19T22:41:08+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134305047089401945",
+      "mai_published_at": "2026-12-19T23:09:11+08:00",
+      "images": {
+        "cover": "images/getting-lucky/cover.webp",
+        "pages": [
+          "images/getting-lucky/p01.webp",
+          "images/getting-lucky/p02.webp",
+          "images/getting-lucky/p03.webp",
+          "images/getting-lucky/p04.webp",
+          "images/getting-lucky/p05.webp",
+          "images/getting-lucky/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/getting-lucky/cover.webp",
+        "pages": [
+          "images-en/getting-lucky/p01.webp",
+          "images-en/getting-lucky/p02.webp",
+          "images-en/getting-lucky/p03.webp",
+          "images-en/getting-lucky/p04.webp",
+          "images-en/getting-lucky/p05.webp",
+          "images-en/getting-lucky/p06.webp"
+        ]
+      },
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ],
+      "source_metrics": {
+        "views": 1825,
+        "reposts": 5,
+        "bookmarks": 41,
+        "likes": 47,
+        "replies": 5,
+        "quotes": 1,
+        "source_created_at": "2026-12-19T14:41:08.000Z"
+      },
+      "translation": "translations/getting-lucky.md"
+    },
+    {
+      "slug": "paulklayvc-vc-20s-advice",
+      "title_zh": "顶级风投给 20 多岁年轻人的建议",
+      "title_en": "advice for your 20s from the biggest venture capitalists",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "十页整理 10 位风险投资人给 20 多岁年轻人的建议：Marc Andreessen、Bill Gurley、Jess Lee、Paul Graham、Matt Huang、Aileen Lee、Naval Ravikant、Peter Thiel、Vinod Khosla、Reid Hoffman，每人一页三条，从毕业后该补的技能讲到选工作、选创业公司和进入新领域。",
+      "summary_en": "Ten pages of advice for your 20s from 10 venture capitalists: Marc Andreessen, Bill Gurley, Jess Lee, Paul Graham, Matt Huang, Aileen Lee, Naval Ravikant, Peter Thiel, Vinod Khosla and Reid Hoffman, three points per page, from skills to build after graduation to choosing jobs, startups and new fields.",
+      "topics": [
+        "Marc Andreessen（a16z）— 大学毕业后值得掌握的技能",
+        "Bill Gurley（Benchmark）— 如何向其他公司的人学习",
+        "Jess Lee（Sequoia Capital）— 如何选工作，发挥自己的长处",
+        "Paul Graham（Y Combinator）— 如何推出你的第一个产品",
+        "Matt Huang（Paradigm）— 他最初几笔投资的经验",
+        "Aileen Lee（Cowboy Ventures）— 她如何进入一个新领域",
+        "Naval Ravikant（AngelList）— 如何选创业公司，并向它的创始人学习",
+        "Peter Thiel（Founders Fund）— 问自己的三个问题",
+        "Vinod Khosla（Khosla Ventures）— 毕业后如何继续学习",
+        "Reid Hoffman（Greylock）— 如何创造下一个机会"
+      ],
+      "topics_en": [
+        "advice for your 20s from the biggest venture capitalists",
+        "Page 2",
+        "Page 3",
+        "Page 4",
+        "Page 5",
+        "Page 6",
+        "Page 7",
+        "Page 8",
+        "Page 9",
+        "Page 10"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/PaulKlayVC/status/2134283497892438216",
+      "original_date": "2026-12-19T21:43:33+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134302138792587773",
+      "mai_published_at": "2026-12-19T22:57:37+08:00",
+      "images": {
+        "cover": "images/paulklayvc-vc-20s-advice/cover.webp",
+        "pages": [
+          "images/paulklayvc-vc-20s-advice/p01.webp",
+          "images/paulklayvc-vc-20s-advice/p02.webp",
+          "images/paulklayvc-vc-20s-advice/p03.webp",
+          "images/paulklayvc-vc-20s-advice/p04.webp",
+          "images/paulklayvc-vc-20s-advice/p05.webp",
+          "images/paulklayvc-vc-20s-advice/p06.webp",
+          "images/paulklayvc-vc-20s-advice/p07.webp",
+          "images/paulklayvc-vc-20s-advice/p08.webp",
+          "images/paulklayvc-vc-20s-advice/p09.webp",
+          "images/paulklayvc-vc-20s-advice/p10.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/paulklayvc-vc-20s-advice/cover.webp",
+        "pages": [
+          "images-en/paulklayvc-vc-20s-advice/p01.webp",
+          "images-en/paulklayvc-vc-20s-advice/p02.webp",
+          "images-en/paulklayvc-vc-20s-advice/p03.webp",
+          "images-en/paulklayvc-vc-20s-advice/p04.webp",
+          "images-en/paulklayvc-vc-20s-advice/p05.webp",
+          "images-en/paulklayvc-vc-20s-advice/p06.webp",
+          "images-en/paulklayvc-vc-20s-advice/p07.webp",
+          "images-en/paulklayvc-vc-20s-advice/p08.webp",
+          "images-en/paulklayvc-vc-20s-advice/p09.webp",
+          "images-en/paulklayvc-vc-20s-advice/p10.webp"
+        ]
+      },
+      "author": {
+        "name": "Paul Klay",
+        "handle": "@PaulKlayVC",
+        "url": "https://x.com/PaulKlayVC"
+      },
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "其他"
+      ],
+      "source_metrics": {
+        "views": 70806,
+        "reposts": 73,
+        "bookmarks": 974,
+        "likes": 768,
+        "replies": 21,
+        "quotes": 7,
+        "source_created_at": "2026-12-19T13:43:33.000Z"
+      }
+    },
+    {
+      "slug": "mohit-vector-db-indexing",
+      "title_zh": "后端和 AI 工程师都该了解的 7 种向量数据库索引策略",
+      "title_en": "7 Vector Database Indexing Strategies Every Backend and AI Engineer Should Know",
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "九页讲后端和 AI 工程师该了解的 7 种向量数据库索引策略：Flat、IVF、HNSW、LSH、PQ、ScaNN、DiskANN，每种画出搜索过程并列出搜索时间、内存、召回率和适用场景，最后一页是对比表和选择流程图。",
+      "summary_en": "Nine pages on 7 vector database indexing strategies: Flat, IVF, HNSW, LSH, PQ, ScaNN and DiskANN, each drawn with its search process, search time, memory, recall and use cases, ending with a comparison table and a selection flowchart.",
+      "topics": [
+        "7 种向量数据库索引策略",
+        "Flat Index（暴力搜索）",
+        "IVF（倒排文件索引）",
+        "HNSW（分层 NSW）",
+        "LSH（局部敏感哈希）",
+        "乘积量化（PQ）",
+        "ScaNN（可扩展最近邻）",
+        "DiskANN（基于磁盘的 ANN）",
+        "对比与适用场景"
+      ],
+      "topics_en": [
+        "7 Vector Database Indexing Strategies Every Backend and AI Engineer Should Know",
+        "Page 2",
+        "Page 3",
+        "Page 4",
+        "Page 5",
+        "Page 6",
+        "Page 7",
+        "Page 8",
+        "Page 9"
+      ],
+      "pages": 9,
+      "original_url": "https://x.com/scooby_dooby07/status/2133899869144350927",
+      "original_date": "2026-12-18T20:19:09+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134292179149324716",
+      "mai_published_at": "2026-12-19T22:18:03+08:00",
+      "images": {
+        "cover": "images/mohit-vector-db-indexing/cover.webp",
+        "pages": [
+          "images/mohit-vector-db-indexing/p01.webp",
+          "images/mohit-vector-db-indexing/p02.webp",
+          "images/mohit-vector-db-indexing/p03.webp",
+          "images/mohit-vector-db-indexing/p04.webp",
+          "images/mohit-vector-db-indexing/p05.webp",
+          "images/mohit-vector-db-indexing/p06.webp",
+          "images/mohit-vector-db-indexing/p07.webp",
+          "images/mohit-vector-db-indexing/p08.webp",
+          "images/mohit-vector-db-indexing/p09.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/mohit-vector-db-indexing/cover.webp",
+        "pages": [
+          "images-en/mohit-vector-db-indexing/p01.webp",
+          "images-en/mohit-vector-db-indexing/p02.webp",
+          "images-en/mohit-vector-db-indexing/p03.webp",
+          "images-en/mohit-vector-db-indexing/p04.webp",
+          "images-en/mohit-vector-db-indexing/p05.webp",
+          "images-en/mohit-vector-db-indexing/p06.webp",
+          "images-en/mohit-vector-db-indexing/p07.webp",
+          "images-en/mohit-vector-db-indexing/p08.webp",
+          "images-en/mohit-vector-db-indexing/p09.webp"
+        ]
+      },
+      "author": {
+        "name": "Mohit",
+        "handle": "@scooby_dooby07",
+        "url": "https://x.com/scooby_dooby07"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ],
+      "source_metrics": {
+        "views": 7024,
+        "reposts": 34,
+        "bookmarks": 204,
+        "likes": 207,
+        "replies": 10,
+        "quotes": 1,
+        "source_created_at": "2026-12-18T12:19:09.000Z"
+      }
+    },
+    {
+      "slug": "paulklayvc-ai-founders-20s-advice",
+      "title_zh": "顶级 AI 创始人给 20 多岁年轻人的建议",
+      "title_en": "advice for your 20s from the biggest AI founders",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "十页整理 10 位 AI 创始人给 20 多岁年轻人的建议：Dario Amodei、Sam Altman、Demis Hassabis、Jensen Huang、Andrej Karpathy、Yann LeCun、Fei-Fei Li、Ilya Sutskever、Aravind Srinivas、Elon Musk，每人一页三条，底部标注原播客和演讲的时间戳。",
+      "summary_en": "Ten pages of advice for your 20s from 10 AI founders: Dario Amodei, Sam Altman, Demis Hassabis, Jensen Huang, Andrej Karpathy, Yann LeCun, Fei-Fei Li, Ilya Sutskever, Aravind Srinivas and Elon Musk, three points per page, with timestamps of the original podcasts and talks.",
+      "topics": [
+        "Dario Amodei — 25 岁如何选职业",
+        "Sam Altman — 决定去哪儿工作",
+        "Demis Hassabis — 学 AI 之余还该学什么",
+        "Jensen Huang — 怎么用 AI 导师来学习",
+        "Andrej Karpathy — 如何学一门新学科",
+        "Yann LeCun — 如果 AI 会写代码，该学什么",
+        "Fei-Fei Li — 如何准备软件工程师面试",
+        "Ilya Sutskever — 如何找到原创想法",
+        "Aravind Srinivas — 如何挑选创业点子",
+        "Elon Musk — 如何弄清自己真正感兴趣的事"
+      ],
+      "topics_en": [
+        "advice for your 20s from the biggest AI founders",
+        "Page 2",
+        "Page 3",
+        "Page 4",
+        "Page 5",
+        "Page 6",
+        "Page 7",
+        "Page 8",
+        "Page 9",
+        "Page 10"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/PaulKlayVC/status/2134008595540779445",
+      "original_date": "2026-12-19T03:31:11+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134276215917707340",
+      "mai_published_at": "2026-12-19T21:14:37+08:00",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2134276439776309658",
+        "https://x.com/MaiYangAI/status/2134276556390560171"
+      ],
+      "images": {
+        "cover": "images/paulklayvc-ai-founders-20s-advice/cover.webp",
+        "pages": [
+          "images/paulklayvc-ai-founders-20s-advice/p01.webp",
+          "images/paulklayvc-ai-founders-20s-advice/p02.webp",
+          "images/paulklayvc-ai-founders-20s-advice/p03.webp",
+          "images/paulklayvc-ai-founders-20s-advice/p04.webp",
+          "images/paulklayvc-ai-founders-20s-advice/p05.webp",
+          "images/paulklayvc-ai-founders-20s-advice/p06.webp",
+          "images/paulklayvc-ai-founders-20s-advice/p07.webp",
+          "images/paulklayvc-ai-founders-20s-advice/p08.webp",
+          "images/paulklayvc-ai-founders-20s-advice/p09.webp",
+          "images/paulklayvc-ai-founders-20s-advice/p10.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/paulklayvc-ai-founders-20s-advice/cover.webp",
+        "pages": [
+          "images-en/paulklayvc-ai-founders-20s-advice/p01.webp",
+          "images-en/paulklayvc-ai-founders-20s-advice/p02.webp",
+          "images-en/paulklayvc-ai-founders-20s-advice/p03.webp",
+          "images-en/paulklayvc-ai-founders-20s-advice/p04.webp",
+          "images-en/paulklayvc-ai-founders-20s-advice/p05.webp",
+          "images-en/paulklayvc-ai-founders-20s-advice/p06.webp",
+          "images-en/paulklayvc-ai-founders-20s-advice/p07.webp",
+          "images-en/paulklayvc-ai-founders-20s-advice/p08.webp",
+          "images-en/paulklayvc-ai-founders-20s-advice/p09.webp",
+          "images-en/paulklayvc-ai-founders-20s-advice/p10.webp"
+        ]
+      },
+      "author": {
+        "name": "Paul Klay",
+        "handle": "@PaulKlayVC",
+        "url": "https://x.com/PaulKlayVC"
+      },
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "其他"
+      ],
+      "source_metrics": {
+        "views": 570777,
+        "reposts": 449,
+        "bookmarks": 4814,
+        "likes": 3908,
+        "replies": 61,
+        "quotes": 30,
+        "source_created_at": "2026-12-18T19:31:11.000Z"
+      }
+    },
+    {
+      "slug": "mom-train-brain-hard-things",
+      "title_zh": "如何训练你的大脑去享受难事",
+      "title_en": "How to Train Your Brain to Enjoy Hard Things",
+      "category": "心理与自我",
+      "category_en": "Psychology & Self",
+      "summary_zh": "十六页讲怎么训练大脑去享受难事：选合适的难度、奖励的作用、在好的感觉里结束练习、练习改变了什么、习惯养成要多久，附七天实验和三条路线，最后两页列出研究来源。",
+      "summary_en": "Sixteen pages on training your brain to enjoy hard things: choosing the right difficulty, the role of rewards, ending practice on a good feeling, what practice changes, how long habits take, a seven-day experiment and three routes, with research sources on the last two pages.",
+      "topics": [
+        "如何训练你的大脑去享受难事",
+        "为什么选难的路？",
+        "挑一个更合适的难度",
+        "你会接受这个交易吗？",
+        "当钱停下来的时候",
+        "把下一章留着",
+        "在好的感觉里结束",
+        "让努力算数",
+        "练习改变了什么",
+        "留下一份有帮助的记录",
+        "养成一个习惯要多久？",
+        "最初别扭的那一分钟",
+        "你的七天实验",
+        "三条路线",
+        "研究来源 01–08",
+        "研究来源 09–16"
+      ],
+      "topics_en": [
+        "How to Train Your Brain to Enjoy Hard Things",
+        "Page 2",
+        "Page 3",
+        "Page 4",
+        "Page 5",
+        "Page 6",
+        "Page 7",
+        "Page 8",
+        "Page 9",
+        "Page 10",
+        "Page 11",
+        "Page 12",
+        "Page 13",
+        "Page 14",
+        "Page 15",
+        "Page 16"
+      ],
+      "pages": 16,
+      "original_url": "https://x.com/MentalityOfMenX/status/2133945084320375114",
+      "original_date": "2026-12-18T23:18:49+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134262508621865051",
+      "mai_published_at": "2026-12-19T20:20:09+08:00",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2134262680412205217",
+        "https://x.com/MaiYangAI/status/2134262785307464019",
+        "https://x.com/MaiYangAI/status/2134262871081038036"
+      ],
+      "images": {
+        "cover": "images/mom-train-brain-hard-things/cover.webp",
+        "pages": [
+          "images/mom-train-brain-hard-things/p01.webp",
+          "images/mom-train-brain-hard-things/p02.webp",
+          "images/mom-train-brain-hard-things/p03.webp",
+          "images/mom-train-brain-hard-things/p04.webp",
+          "images/mom-train-brain-hard-things/p05.webp",
+          "images/mom-train-brain-hard-things/p06.webp",
+          "images/mom-train-brain-hard-things/p07.webp",
+          "images/mom-train-brain-hard-things/p08.webp",
+          "images/mom-train-brain-hard-things/p09.webp",
+          "images/mom-train-brain-hard-things/p10.webp",
+          "images/mom-train-brain-hard-things/p11.webp",
+          "images/mom-train-brain-hard-things/p12.webp",
+          "images/mom-train-brain-hard-things/p13.webp",
+          "images/mom-train-brain-hard-things/p14.webp",
+          "images/mom-train-brain-hard-things/p15.webp",
+          "images/mom-train-brain-hard-things/p16.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/mom-train-brain-hard-things/cover.webp",
+        "pages": [
+          "images-en/mom-train-brain-hard-things/p01.webp",
+          "images-en/mom-train-brain-hard-things/p02.webp",
+          "images-en/mom-train-brain-hard-things/p03.webp",
+          "images-en/mom-train-brain-hard-things/p04.webp",
+          "images-en/mom-train-brain-hard-things/p05.webp",
+          "images-en/mom-train-brain-hard-things/p06.webp",
+          "images-en/mom-train-brain-hard-things/p07.webp",
+          "images-en/mom-train-brain-hard-things/p08.webp",
+          "images-en/mom-train-brain-hard-things/p09.webp",
+          "images-en/mom-train-brain-hard-things/p10.webp",
+          "images-en/mom-train-brain-hard-things/p11.webp",
+          "images-en/mom-train-brain-hard-things/p12.webp",
+          "images-en/mom-train-brain-hard-things/p13.webp",
+          "images-en/mom-train-brain-hard-things/p14.webp",
+          "images-en/mom-train-brain-hard-things/p15.webp",
+          "images-en/mom-train-brain-hard-things/p16.webp"
+        ]
+      },
+      "author": {
+        "name": "Mentality of Men",
+        "handle": "@MentalityOfMenX",
+        "url": "https://x.com/MentalityOfMenX"
+      },
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "心理与自我"
+      ],
+      "source_metrics": {
+        "views": 30064,
+        "reposts": 341,
+        "bookmarks": 1280,
+        "likes": 1402,
+        "replies": 6,
+        "quotes": 8,
+        "source_created_at": "2026-12-18T15:18:49.000Z"
+      }
+    },
+    {
       "slug": "mom-ai-change-life",
       "title_zh": "如何真正用 AI 改变你的生活",
       "title_en": "How to Really Use AI to Change Your Life",
