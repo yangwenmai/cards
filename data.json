@@ -9,6 +9,93 @@
   },
   "series": [
     {
+      "slug": "charureadss-10-classic-novels",
+      "title_zh": "10 本经典小说的速读解读",
+      "title_en": "10 Classic Books Explained for Quick Read",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "10 页经典小说速读卡，涵盖《道林·格雷的画像》《了不起的盖茨比》《1984》《简·爱》《傲慢与偏见》《基督山伯爵》《卡拉马佐夫兄弟》《罪与罚》《呼啸山庄》《动物农场》，每页包含出版年份、页数、慢读时长、故事梗概、6 个核心看点与 3 个读前思考。",
+      "summary_en": "10 quick-read cards for classic novels — The Picture of Dorian Gray, The Great Gatsby, 1984, Jane Eyre, Pride and Prejudice, The Count of Monte Cristo, The Brothers Karamazov, Crime and Punishment, Wuthering Heights, and Animal Farm — each with year, page count, slow-read time, story summary, 6 key themes, and 3 pre-reading questions.",
+      "topics": [
+        "道林·格雷的画像",
+        "了不起的盖茨比",
+        "1984",
+        "简·爱",
+        "傲慢与偏见",
+        "基督山伯爵",
+        "卡拉马佐夫兄弟",
+        "罪与罚",
+        "呼啸山庄",
+        "动物农场"
+      ],
+      "topics_en": [
+        "The Picture of Dorian Gray",
+        "The Great Gatsby",
+        "1984",
+        "Jane Eyre",
+        "Pride and Prejudice",
+        "The Count of Monte Cristo",
+        "The Brothers Karamazov",
+        "Crime and Punishment",
+        "Wuthering Heights",
+        "Animal Farm"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/charureadss/status/2134514632232419376",
+      "original_date": "2026-12-20T13:02:00+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/charureadss-10-classic-novels/cover.webp",
+        "pages": [
+          "images/charureadss-10-classic-novels/p01.webp",
+          "images/charureadss-10-classic-novels/p02.webp",
+          "images/charureadss-10-classic-novels/p03.webp",
+          "images/charureadss-10-classic-novels/p04.webp",
+          "images/charureadss-10-classic-novels/p05.webp",
+          "images/charureadss-10-classic-novels/p06.webp",
+          "images/charureadss-10-classic-novels/p07.webp",
+          "images/charureadss-10-classic-novels/p08.webp",
+          "images/charureadss-10-classic-novels/p09.webp",
+          "images/charureadss-10-classic-novels/p10.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/charureadss-10-classic-novels/cover.webp",
+        "pages": [
+          "images-en/charureadss-10-classic-novels/p01.webp",
+          "images-en/charureadss-10-classic-novels/p02.webp",
+          "images-en/charureadss-10-classic-novels/p03.webp",
+          "images-en/charureadss-10-classic-novels/p04.webp",
+          "images-en/charureadss-10-classic-novels/p05.webp",
+          "images-en/charureadss-10-classic-novels/p06.webp",
+          "images-en/charureadss-10-classic-novels/p07.webp",
+          "images-en/charureadss-10-classic-novels/p08.webp",
+          "images-en/charureadss-10-classic-novels/p09.webp",
+          "images-en/charureadss-10-classic-novels/p10.webp"
+        ]
+      },
+      "author": {
+        "name": "charu",
+        "handle": "@charureadss",
+        "url": "https://x.com/charureadss"
+      },
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "其他"
+      ],
+      "source_metrics": {
+        "likes": 159,
+        "reposts": 20,
+        "replies": 0,
+        "quotes": 1,
+        "bookmarks": 101,
+        "views": 2797
+      }
+    },
+    {
       "slug": "sumitjha-rate-limiting",
       "title_zh": "限流策略详解",
       "title_en": "Rate Limiting Strategies Explained",
@@ -1215,6 +1302,162 @@
       }
     },
     {
+      "slug": "charureadss-habits-design",
+      "title_zh": "习惯是设计问题，不是意志力问题",
+      "title_en": "The Neuroscience of Habit · Notes (Your habits are not a willpower report card. They're a design problem.)",
+      "category": "心理与自我",
+      "category_en": "Psychology & Self",
+      "summary_zh": "七页讲习惯的神经科学：习惯是大脑构建的捷径，自动化平均要约 66 天；大脑天生节省力气；习惯回路（线索、渴求、反应、奖励）；重复会清出道路；宏大计划为何崩塌；给每个习惯迷你、加强、精英三种规格；设计习惯而不是与它对抗。",
+      "summary_en": "Seven pages on the neuroscience of habit: a habit is a shortcut the brain builds and automaticity takes about 66 days on average; the brain is built to save effort; the habit loop (cue, craving, response, reward); repetition clears the path; why grand plans collapse; give every habit three sizes (mini, plus, elite); design the habit, don't fight it.",
+      "topics": [
+        "1/7 习惯是大脑构建的一条捷径",
+        "2/7 大脑天生就会节省力气",
+        "3/7 每个习惯都靠一个回路运转",
+        "4/7 重复会清出道路",
+        "5/7 宏大计划为何会崩塌",
+        "6/7 给每个习惯三种规格",
+        "7/7 设计习惯，别和它对抗"
+      ],
+      "topics_en": [
+        "1/7 A habit is a shortcut your brain builds",
+        "2/7 Your brain is built to save effort",
+        "3/7 Every habit runs on a loop",
+        "4/7 Repetition clears the path",
+        "5/7 Why grand plans collapse",
+        "6/7 Give every habit three sizes",
+        "7/7 Design the habit, don't fight it"
+      ],
+      "pages": 7,
+      "original_url": "https://x.com/charureadss/status/2134357570391527465",
+      "original_date": "2026-12-20T02:37:53+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/charureadss-habits-design/cover.webp",
+        "pages": [
+          "images/charureadss-habits-design/p01.webp",
+          "images/charureadss-habits-design/p02.webp",
+          "images/charureadss-habits-design/p03.webp",
+          "images/charureadss-habits-design/p04.webp",
+          "images/charureadss-habits-design/p05.webp",
+          "images/charureadss-habits-design/p06.webp",
+          "images/charureadss-habits-design/p07.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/charureadss-habits-design/cover.webp",
+        "pages": [
+          "images-en/charureadss-habits-design/p01.webp",
+          "images-en/charureadss-habits-design/p02.webp",
+          "images-en/charureadss-habits-design/p03.webp",
+          "images-en/charureadss-habits-design/p04.webp",
+          "images-en/charureadss-habits-design/p05.webp",
+          "images-en/charureadss-habits-design/p06.webp",
+          "images-en/charureadss-habits-design/p07.webp"
+        ]
+      },
+      "author": {
+        "name": "charu",
+        "handle": "@charureadss",
+        "url": "https://x.com/charureadss"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "心理与自我"
+      ],
+      "source_metrics": {
+        "views": 912,
+        "reposts": 7,
+        "bookmarks": 24,
+        "likes": 36,
+        "replies": 1,
+        "quotes": 0,
+        "source_created_at": "2026-12-19T18:37:53.000Z"
+      }
+    },
+    {
+      "slug": "k1rallik-boris-claude-code",
+      "title_zh": "Boris Cherny 的 Claude Code 用法",
+      "title_en": "99% of people are using Claude Code wrong — Boris Cherny's Claude Code setup",
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "八页整理 Claude Code 作者 Boris Cherny 的用法：并行运行 agent、先规划再修改、用 CLAUDE.md 记下规则、把提示词存成命令、让另一个 agent 审查、用 PostToolUse hook 自动格式化、限定权限，以及让 Claude 证明修复有效。整组用音乐播放器里“按一次跳两首”的 bug 当例子，每页附一段可复制的提示词。",
+      "summary_en": "Eight pages on how Boris Cherny, the creator of Claude Code, uses it: run agents in parallel, plan before you patch, teach Claude the rule with CLAUDE.md, save your best prompt as a command, get a second opinion, automate the cleanup with a PostToolUse hook, choose what can run, and make Claude prove the fix. The set follows one bug in a music player, where one tap skips two tracks, and each page includes a copy-paste prompt.",
+      "topics": [
+        "Boris Cherny 的 Claude Code 用法",
+        "先规划，再动手修改",
+        "把规则教给 Claude",
+        "把最好的提示词存下来",
+        "听听第二种意见",
+        "让清理自动完成",
+        "选择哪些操作可以运行",
+        "让 Claude 证明给你看"
+      ],
+      "topics_en": [
+        "Boris Cherny's Claude Code setup",
+        "Plan before you patch",
+        "Teach Claude the rule",
+        "Save your best prompt",
+        "Get a second opinion",
+        "Automate the cleanup",
+        "Choose what can run",
+        "Make Claude prove it"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/k1rallik/status/2134336753175548043",
+      "original_date": "2026-12-20T01:15:10+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/k1rallik-boris-claude-code/cover.webp",
+        "pages": [
+          "images/k1rallik-boris-claude-code/p01.webp",
+          "images/k1rallik-boris-claude-code/p02.webp",
+          "images/k1rallik-boris-claude-code/p03.webp",
+          "images/k1rallik-boris-claude-code/p04.webp",
+          "images/k1rallik-boris-claude-code/p05.webp",
+          "images/k1rallik-boris-claude-code/p06.webp",
+          "images/k1rallik-boris-claude-code/p07.webp",
+          "images/k1rallik-boris-claude-code/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/k1rallik-boris-claude-code/cover.webp",
+        "pages": [
+          "images-en/k1rallik-boris-claude-code/p01.webp",
+          "images-en/k1rallik-boris-claude-code/p02.webp",
+          "images-en/k1rallik-boris-claude-code/p03.webp",
+          "images-en/k1rallik-boris-claude-code/p04.webp",
+          "images-en/k1rallik-boris-claude-code/p05.webp",
+          "images-en/k1rallik-boris-claude-code/p06.webp",
+          "images-en/k1rallik-boris-claude-code/p07.webp",
+          "images-en/k1rallik-boris-claude-code/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "BuBBliK",
+        "handle": "@k1rallik",
+        "url": "https://x.com/k1rallik"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ],
+      "source_metrics": {
+        "views": 3356,
+        "reposts": 5,
+        "bookmarks": 31,
+        "likes": 33,
+        "replies": 7,
+        "quotes": 1,
+        "source_created_at": "2026-12-19T17:15:10.000Z"
+      }
+    },
+    {
       "slug": "0xgoel-kafka-7-levels",
       "title_zh": "Kafka 的 7 个层级",
       "title_en": "If you can't explain these 7 levels, don't put Kafka on your resume",
@@ -1540,6 +1783,100 @@
       }
     },
     {
+      "slug": "booknote-leverage-wealth",
+      "title_zh": "如何运用杠杆积累世代财富",
+      "title_en": "How to Use Leverage to Build Generational Wealth",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "八页讲清杠杆：劳动力、资本、代码与媒体这几种杠杆，以及无需许可、稀缺知识、担责、所有权、判断力、写下来一次、把服务变成产品、借用他人的触达、风险与声誉。每一节配一个小故事和一张示意图，最后用物理治疗师 Anna 的经历把几种杠杆串起来。",
+      "summary_en": "Eight pages on leverage: labour, capital, and code and media, plus permissionless leverage, rare knowledge, accountability, ownership, judgement, writing it down once, turning a service into a product, borrowing other people's reach, risk and reputation. Each section has a short story and a diagram, and the last pages follow physiotherapist Anna as she puts several kinds of leverage together.",
+      "topics": [
+        "投入与产出",
+        "劳动力",
+        "资本",
+        "代码与媒体",
+        "从不必任何人点头的地方开始",
+        "建立在稀缺之上",
+        "担责",
+        "所有权",
+        "判断力",
+        "写下来一次",
+        "把服务变成产品",
+        "借用他人的触达",
+        "能毁掉你的杠杆",
+        "声誉会复利增长",
+        "实例：物理治疗师 Anna"
+      ],
+      "topics_en": [
+        "Inputs and Outputs",
+        "Labour",
+        "Capital",
+        "Code and Media",
+        "Start Where No One Has to Say Yes",
+        "Build on What Is Rare",
+        "Accountability",
+        "Ownership",
+        "Judgement",
+        "Write It Down Once",
+        "Turn a Service into a Product",
+        "Use Other People's Reach",
+        "Leverage That Can Ruin You",
+        "Reputation Compounds",
+        "Worked Case: Anna the Physiotherapist"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/BookNoteApp/status/2134280092654133323",
+      "original_date": "2026-12-19T21:30:01+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/booknote-leverage-wealth/cover.webp",
+        "pages": [
+          "images/booknote-leverage-wealth/p01.webp",
+          "images/booknote-leverage-wealth/p02.webp",
+          "images/booknote-leverage-wealth/p03.webp",
+          "images/booknote-leverage-wealth/p04.webp",
+          "images/booknote-leverage-wealth/p05.webp",
+          "images/booknote-leverage-wealth/p06.webp",
+          "images/booknote-leverage-wealth/p07.webp",
+          "images/booknote-leverage-wealth/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/booknote-leverage-wealth/cover.webp",
+        "pages": [
+          "images-en/booknote-leverage-wealth/p01.webp",
+          "images-en/booknote-leverage-wealth/p02.webp",
+          "images-en/booknote-leverage-wealth/p03.webp",
+          "images-en/booknote-leverage-wealth/p04.webp",
+          "images-en/booknote-leverage-wealth/p05.webp",
+          "images-en/booknote-leverage-wealth/p06.webp",
+          "images-en/booknote-leverage-wealth/p07.webp",
+          "images-en/booknote-leverage-wealth/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "BookNote",
+        "handle": "@BookNoteApp",
+        "url": "https://x.com/BookNoteApp"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ],
+      "source_metrics": {
+        "views": 58849,
+        "reposts": 264,
+        "bookmarks": 2048,
+        "likes": 1451,
+        "replies": 14,
+        "quotes": 13,
+        "source_created_at": "2026-12-19T13:30:01.000Z"
+      }
+    },
+    {
       "slug": "paulklayvc-ai-founders-20s-advice",
       "title_zh": "顶级 AI 创始人给 20 多岁年轻人的建议",
       "title_en": "advice for your 20s from the biggest AI founders",
@@ -1746,6 +2083,150 @@
         "replies": 6,
         "quotes": 8,
         "source_created_at": "2026-12-18T15:18:49.000Z"
+      }
+    },
+    {
+      "slug": "alex-prompter-mcp",
+      "title_zh": "5 页讲清 MCP",
+      "title_en": "MCP in 5 Pages",
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "七张图（书脊、封面加 5 页正文）讲 MCP：MCP 是什么，为什么像 AI 应用的 USB-C 接口；MCP Server 提供的 Resources、Tools 和 Prompts 三种能力；用 MCP 构建的真实工作流；服务器构建一次、在 Claude、ChatGPT、Visual Studio Code、Cursor 等客户端复用；以及服务器、客户端与安全基础，核心规则是只连接你信任的服务器。",
+      "summary_en": "Seven images (spine, cover and 5 content pages) on MCP: what MCP is and why it is like a USB-C port for AI apps; the three capabilities an MCP server offers (resources, tools and prompts); real workflows built with MCP; building a server once and reusing it across clients such as Claude, ChatGPT, Visual Studio Code and Cursor; and servers, clients and security basics, with the core rule of only connecting servers you trust.",
+      "topics": [
+        "书脊",
+        "封面：把 AI 应用连接到外部系统",
+        "1. MCP 是什么：AI 应用的 USB-C 接口",
+        "2. MCP Server 提供的三种能力",
+        "3. 用 MCP 构建的真实工作流",
+        "4. 服务器构建一次，在多个客户端复用",
+        "5. 服务器、客户端与安全基础"
+      ],
+      "topics_en": [
+        "Spine",
+        "Cover: Connect AI Apps to External Systems",
+        "1. What MCP Is: A USB-C Port for AI Apps",
+        "2. The Three Things an MCP Server Offers",
+        "3. Real Workflows Built With MCP",
+        "4. Build a Server Once, Reuse It Across Clients",
+        "5. Servers, Clients, and Security Basics"
+      ],
+      "pages": 7,
+      "original_url": "https://x.com/alex_prompter/status/2134257722153701875",
+      "original_date": "2026-12-19T20:01:08+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/alex-prompter-mcp/cover.webp",
+        "pages": [
+          "images/alex-prompter-mcp/p01.webp",
+          "images/alex-prompter-mcp/p02.webp",
+          "images/alex-prompter-mcp/p03.webp",
+          "images/alex-prompter-mcp/p04.webp",
+          "images/alex-prompter-mcp/p05.webp",
+          "images/alex-prompter-mcp/p06.webp",
+          "images/alex-prompter-mcp/p07.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/alex-prompter-mcp/cover.webp",
+        "pages": [
+          "images-en/alex-prompter-mcp/p01.webp",
+          "images-en/alex-prompter-mcp/p02.webp",
+          "images-en/alex-prompter-mcp/p03.webp",
+          "images-en/alex-prompter-mcp/p04.webp",
+          "images-en/alex-prompter-mcp/p05.webp",
+          "images-en/alex-prompter-mcp/p06.webp",
+          "images-en/alex-prompter-mcp/p07.webp"
+        ]
+      },
+      "author": {
+        "name": "Alex Prompter",
+        "handle": "@alex_prompter",
+        "url": "https://x.com/alex_prompter"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程"
+      ],
+      "source_metrics": {
+        "views": 9181,
+        "reposts": 15,
+        "bookmarks": 101,
+        "likes": 68,
+        "replies": 18,
+        "quotes": 0,
+        "source_created_at": "2026-12-19T12:01:08.000Z"
+      }
+    },
+    {
+      "slug": "charureadss-attractive-room",
+      "title_zh": "如何成为房间里最有吸引力的人",
+      "title_en": "How to become Most Attractive Person in the Room",
+      "category": "心理与自我",
+      "category_en": "Psychology & Self",
+      "summary_zh": "五页讲如何成为房间里最有吸引力的人：掌控气场、让别人感到自己重要、经营你自己的生活、说话要有温度、别再追逐别人的认可。",
+      "summary_en": "Five pages on becoming the most attractive person in the room: master your presence, make people feel important, develop your own life, speak with warmth, and stop chasing approval.",
+      "topics": [
+        "#1 气场：掌控你的气场",
+        "#2 人际技巧：让别人感到自己重要",
+        "#3 个人成长：经营你自己的生活",
+        "#4 沟通：说话要有温度",
+        "#5 心态：别再追逐别人的认可"
+      ],
+      "topics_en": [
+        "#1 Presence: Master Your Presence",
+        "#2 People Skills: Make People Feel Important",
+        "#3 Personal Growth: Develop Your Own Life",
+        "#4 Communication: Speak With Warmth",
+        "#5 Mindset: Stop Chasing Approval"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/charureadss/status/2134138782605877644",
+      "original_date": "2026-12-19T12:08:30+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/charureadss-attractive-room/cover.webp",
+        "pages": [
+          "images/charureadss-attractive-room/p01.webp",
+          "images/charureadss-attractive-room/p02.webp",
+          "images/charureadss-attractive-room/p03.webp",
+          "images/charureadss-attractive-room/p04.webp",
+          "images/charureadss-attractive-room/p05.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/charureadss-attractive-room/cover.webp",
+        "pages": [
+          "images-en/charureadss-attractive-room/p01.webp",
+          "images-en/charureadss-attractive-room/p02.webp",
+          "images-en/charureadss-attractive-room/p03.webp",
+          "images-en/charureadss-attractive-room/p04.webp",
+          "images-en/charureadss-attractive-room/p05.webp"
+        ]
+      },
+      "author": {
+        "name": "charu",
+        "handle": "@charureadss",
+        "url": "https://x.com/charureadss"
+      },
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "心理与自我"
+      ],
+      "source_metrics": {
+        "views": 1195,
+        "reposts": 3,
+        "bookmarks": 32,
+        "likes": 61,
+        "replies": 0,
+        "quotes": 0,
+        "source_created_at": "2026-12-19T04:08:30.000Z"
       }
     },
     {
