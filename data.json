@@ -9,6 +9,379 @@
   },
   "series": [
     {
+      "slug": "sumitjha-rate-limiting",
+      "title_zh": "限流策略详解",
+      "title_en": "Rate Limiting Strategies Explained",
+      "category": "后端与系统设计",
+      "category_en": "Backend & System Design",
+      "summary_zh": "九页讲限流策略：全局概览、固定窗口、滑动窗口日志、滑动窗口计数器、令牌桶、漏桶、分布式生产环境、选用速查表，以及令牌桶与漏桶的正面对比。",
+      "summary_en": "Nine pages on rate limiting strategies: the big picture, fixed window, sliding window log, sliding window counter, token bucket, leaky bucket, going distributed in production, a cheat sheet for which to use, and a head-to-head of token vs leaky bucket.",
+      "topics": [
+        "全局概览 — 限流",
+        "算法 #1 — 固定窗口",
+        "算法 #2 — 滑动窗口日志",
+        "算法 #3 — 滑动窗口计数器",
+        "算法 #4 — 令牌桶",
+        "算法 #5 — 漏桶",
+        "生产环境 — 走向分布式",
+        "速查表 — 该用哪一种",
+        "加餐 · 令牌桶 vs 漏桶"
+      ],
+      "topics_en": [
+        "The Big Picture — Rate Limiting",
+        "Algorithm #1 — Fixed Window",
+        "Algorithm #2 — Sliding Window Log",
+        "Algorithm #3 — Sliding Window Counter",
+        "Algorithm #4 — Token Bucket",
+        "Algorithm #5 — Leaky Bucket",
+        "In Production — Going Distributed",
+        "The Cheat Sheet — Which One to Use",
+        "Bonus · Token vs Leaky"
+      ],
+      "pages": 9,
+      "original_url": "https://x.com/_sumitjha_/status/2134144191076995077",
+      "original_date": "2026-12-19T12:30:00+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134499908153405685",
+      "mai_published_at": "2026-12-20T12:05:00+08:00",
+      "images": {
+        "cover": "images/sumitjha-rate-limiting/cover.webp",
+        "pages": [
+          "images/sumitjha-rate-limiting/p01.webp",
+          "images/sumitjha-rate-limiting/p02.webp",
+          "images/sumitjha-rate-limiting/p03.webp",
+          "images/sumitjha-rate-limiting/p04.webp",
+          "images/sumitjha-rate-limiting/p05.webp",
+          "images/sumitjha-rate-limiting/p06.webp",
+          "images/sumitjha-rate-limiting/p07.webp",
+          "images/sumitjha-rate-limiting/p08.webp",
+          "images/sumitjha-rate-limiting/p09.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/sumitjha-rate-limiting/cover.webp",
+        "pages": [
+          "images-en/sumitjha-rate-limiting/p01.webp",
+          "images-en/sumitjha-rate-limiting/p02.webp",
+          "images-en/sumitjha-rate-limiting/p03.webp",
+          "images-en/sumitjha-rate-limiting/p04.webp",
+          "images-en/sumitjha-rate-limiting/p05.webp",
+          "images-en/sumitjha-rate-limiting/p06.webp",
+          "images-en/sumitjha-rate-limiting/p07.webp",
+          "images-en/sumitjha-rate-limiting/p08.webp",
+          "images-en/sumitjha-rate-limiting/p09.webp"
+        ]
+      },
+      "author": {
+        "name": "Sumit Jha",
+        "handle": "@_sumitjha_",
+        "url": "https://x.com/_sumitjha_"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "后端与系统设计"
+      ],
+      "source_metrics": {
+        "views": 5082,
+        "reposts": 31,
+        "bookmarks": 194,
+        "likes": 239,
+        "replies": 11,
+        "quotes": 0,
+        "source_created_at": "2026-12-19T04:30:00.000Z"
+      }
+    },
+    {
+      "slug": "game-theory-smart-people-dont-win",
+      "title_zh": "博弈论解释了为什么聪明人也赢不了",
+      "title_en": "Game Theory Explains Why Smart People Don't Win",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "十页讲博弈论如何解释聪明人在金钱和竞争里卡住：美元拍卖、努力被吸收、堵车、隐形货币游戏、激励、离场时机、不公平的局、杠杆玩法，以及别人眼里的「运气」。",
+      "summary_en": "Ten pages on how game theory explains why smart people get stuck with money and competition: the dollar auction, absorbed effort, traffic jams, hidden money games, incentives, knowing when to leave, unfair games, leverage, and looking \"lucky.\"",
+      "topics": [
+        "博弈论与输赢矩阵",
+        "美元拍卖 / 寻租",
+        "努力被局里吸收",
+        "堵车与拥堵收费",
+        "货币贬值",
+        "激励结构",
+        "离场与对冲",
+        "换一场游戏",
+        "杠杆（AI · 代码 · 资本 · 媒体）",
+        "把目标当成游戏"
+      ],
+      "topics_en": [
+        "Game theory payoff matrix",
+        "Dollar auction / rent-seeking",
+        "Effort gets absorbed",
+        "Traffic jam & congestion pricing",
+        "Currency devaluation",
+        "Incentive structures",
+        "Leaving a game / hedging",
+        "Pick a different game",
+        "Leverage (AI · code · capital · media)",
+        "Treat goals as games"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/Tim_Denning/status/2130242284256133195",
+      "original_date": "2026-12-08T18:05:13+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134499006487089202",
+      "mai_published_at": "2026-12-20T12:04:00+08:00",
+      "images": {
+        "cover": "images/game-theory-smart-people-dont-win/cover.webp",
+        "pages": [
+          "images/game-theory-smart-people-dont-win/p01.webp",
+          "images/game-theory-smart-people-dont-win/p02.webp",
+          "images/game-theory-smart-people-dont-win/p03.webp",
+          "images/game-theory-smart-people-dont-win/p04.webp",
+          "images/game-theory-smart-people-dont-win/p05.webp",
+          "images/game-theory-smart-people-dont-win/p06.webp",
+          "images/game-theory-smart-people-dont-win/p07.webp",
+          "images/game-theory-smart-people-dont-win/p08.webp",
+          "images/game-theory-smart-people-dont-win/p09.webp",
+          "images/game-theory-smart-people-dont-win/p10.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/game-theory-smart-people-dont-win/cover.webp",
+        "pages": [
+          "images-en/game-theory-smart-people-dont-win/p01.webp",
+          "images-en/game-theory-smart-people-dont-win/p02.webp",
+          "images-en/game-theory-smart-people-dont-win/p03.webp",
+          "images-en/game-theory-smart-people-dont-win/p04.webp",
+          "images-en/game-theory-smart-people-dont-win/p05.webp",
+          "images-en/game-theory-smart-people-dont-win/p06.webp",
+          "images-en/game-theory-smart-people-dont-win/p07.webp",
+          "images-en/game-theory-smart-people-dont-win/p08.webp",
+          "images-en/game-theory-smart-people-dont-win/p09.webp",
+          "images-en/game-theory-smart-people-dont-win/p10.webp"
+        ]
+      },
+      "author": {
+        "name": "Tim Denning",
+        "handle": "@Tim_Denning",
+        "url": "https://x.com/Tim_Denning"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ]
+    },
+    {
+      "slug": "booknote-first-principles",
+      "title_zh": "如何用第一性原理思维解决任何问题",
+      "title_en": "How to Solve Any Problem Using First Principles Thinking",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "八页讲第一性原理思维：照抄与推理、什么是第一性原理、事实与假设、五个为什么、拆成部分、找到真正目标、真实限制与继承限制、从地基重建、用简单话解释、先验证再相信、什么时候别用，以及健身与转岗两个实战例子，最后是一页纸拆解与五个拆假设问题。",
+      "summary_en": "Eight pages on first principles thinking: copying vs reasoning, what first principles are, facts vs hypotheses, the five whys, breaking a problem into parts, finding the real goal, real vs inherited constraints, rebuilding from the ground up, explaining in plain words, verify before you believe, when not to use it, plus two worked cases on fitness and a career switch, ending with a one-page teardown and five questions to stress-test an assumption.",
+      "topics": [
+        "照抄，还是推理",
+        "什么是第一性原理；事实，还是假设；一直问为什么",
+        "拆成一个个部分；找到真正的目标",
+        "真实限制，还是继承来的限制；拿它和最小版本比",
+        "从地基上重建；用简单的话解释",
+        "先验证，再相信；什么时候别用；实例：没时间健身",
+        "实例：她并不需要的那门课；为什么这样做会让人不舒服",
+        "用一页纸拆解任何问题；拆开一个假设的五个问题"
+      ],
+      "topics_en": [
+        "Copying, or reasoning",
+        "What first principles are; fact or hypothesis; keep asking why",
+        "Break into parts; find the real goal",
+        "Real vs inherited constraints; compare with the minimum version",
+        "Rebuild from the ground up; explain in plain words",
+        "Verify first, then believe; when not to use it; case: no time to exercise",
+        "Case: the course she didn't need; why this feels uncomfortable",
+        "Deconstruct any problem on one page; five questions to stress-test a belief"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/BookNoteApp/status/2132830542512943392",
+      "original_date": "2026-12-15T12:00:00+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134498674856337693",
+      "mai_published_at": "2026-12-20T12:03:00+08:00",
+      "images": {
+        "cover": "images/booknote-first-principles/cover.webp",
+        "pages": [
+          "images/booknote-first-principles/p01.webp",
+          "images/booknote-first-principles/p02.webp",
+          "images/booknote-first-principles/p03.webp",
+          "images/booknote-first-principles/p04.webp",
+          "images/booknote-first-principles/p05.webp",
+          "images/booknote-first-principles/p06.webp",
+          "images/booknote-first-principles/p07.webp",
+          "images/booknote-first-principles/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/booknote-first-principles/cover.webp",
+        "pages": [
+          "images-en/booknote-first-principles/p01.webp",
+          "images-en/booknote-first-principles/p02.webp",
+          "images-en/booknote-first-principles/p03.webp",
+          "images-en/booknote-first-principles/p04.webp",
+          "images-en/booknote-first-principles/p05.webp",
+          "images-en/booknote-first-principles/p06.webp",
+          "images-en/booknote-first-principles/p07.webp",
+          "images-en/booknote-first-principles/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "BookNote",
+        "handle": "@BookNoteApp",
+        "url": "https://x.com/BookNoteApp"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ]
+    },
+    {
+      "slug": "geniusgtx-feynman-learn-anything",
+      "title_zh": "理查德·费曼如何学会任何事",
+      "title_en": "How Richard Feynman Learned Anything",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "五页讲费曼的学习方法：认识事物本身而不是名字、把不懂的列成清单、讲给大一新生听、自己重新做一遍、带一只不一样的工具箱、去玩别硬磨、别骗自己、到自己领域之外远远地学，最后附整套方法与速查表。",
+      "summary_en": "Five pages on how Feynman learned anything: know the thing itself not the name, list what you don't understand, explain it to a freshman, re-derive it yourself, carry a different toolbox, go play instead of grinding, don't fool yourself, and learn far outside your field, with the full method and a cheat sheet at the end.",
+      "topics": [
+        "认识事物本身，而不是名字",
+        "把你不懂的东西列成清单；讲给大一新生听",
+        "自己重新做一遍；带一只不一样的工具箱",
+        "去玩，别硬磨；别骗自己",
+        "到自己领域之外远远地学；速查表"
+      ],
+      "topics_en": [
+        "Know the thing itself, not the name",
+        "List what you don't understand; explain it to a freshman",
+        "Re-derive it yourself; carry a different toolbox",
+        "Go play, don't grind; don't fool yourself",
+        "Learn far outside your field; cheat sheet"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/GeniusGTX/status/2133627227581383078",
+      "original_date": "2026-12-17T12:00:00+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134498325147648499",
+      "mai_published_at": "2026-12-20T12:02:00+08:00",
+      "images": {
+        "cover": "images/geniusgtx-feynman-learn-anything/cover.webp",
+        "pages": [
+          "images/geniusgtx-feynman-learn-anything/p01.webp",
+          "images/geniusgtx-feynman-learn-anything/p02.webp",
+          "images/geniusgtx-feynman-learn-anything/p03.webp",
+          "images/geniusgtx-feynman-learn-anything/p04.webp",
+          "images/geniusgtx-feynman-learn-anything/p05.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/geniusgtx-feynman-learn-anything/cover.webp",
+        "pages": [
+          "images-en/geniusgtx-feynman-learn-anything/p01.webp",
+          "images-en/geniusgtx-feynman-learn-anything/p02.webp",
+          "images-en/geniusgtx-feynman-learn-anything/p03.webp",
+          "images-en/geniusgtx-feynman-learn-anything/p04.webp",
+          "images-en/geniusgtx-feynman-learn-anything/p05.webp"
+        ]
+      },
+      "author": {
+        "name": "GeniusThinking",
+        "handle": "@GeniusGTX",
+        "url": "https://x.com/GeniusGTX"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ]
+    },
+    {
+      "slug": "ravikantxm-critical-thinking",
+      "title_zh": "如何用批判性思维赢下人生",
+      "title_en": "How to Use Critical Thinking to Win at Life",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "八页讲批判性思维：把事实和故事分开、问清平时有多常发生、顺着利益激励往下查、算清手边的小账、多问一句然后呢、逆向思考会怎么失败，以及一张 10 分钟核查清单。",
+      "summary_en": "Eight pages on critical thinking to win at life: separate fact from story, ask how often it normally happens, follow the incentive, do the small maths, ask \"and then what?\", invert how it could fail, and a 10-minute check list.",
+      "topics": [
+        "如何用批判性思维赢下人生",
+        "把事实和故事分开",
+        "问清这件事平时有多常发生",
+        "顺着利益激励往下查",
+        "算清手边的小账",
+        "多问一句：然后呢？",
+        "逆向思考：这件事会怎么失败？",
+        "10 分钟核查清单"
+      ],
+      "topics_en": [
+        "How to Use Critical Thinking to Win at Life",
+        "Separate the fact from the story",
+        "Ask how often it normally happens",
+        "Follow the incentive",
+        "Do the small maths",
+        "Ask: and then what?",
+        "Invert: how could this fail?",
+        "The 10-minute check"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/ravikantxm/status/2134189273297670518",
+      "original_date": "2026-12-19T15:29:08+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2134497966714933309",
+      "mai_published_at": "2026-12-20T12:01:00+08:00",
+      "images": {
+        "cover": "images/ravikantxm-critical-thinking/cover.webp",
+        "pages": [
+          "images/ravikantxm-critical-thinking/p01.webp",
+          "images/ravikantxm-critical-thinking/p02.webp",
+          "images/ravikantxm-critical-thinking/p03.webp",
+          "images/ravikantxm-critical-thinking/p04.webp",
+          "images/ravikantxm-critical-thinking/p05.webp",
+          "images/ravikantxm-critical-thinking/p06.webp",
+          "images/ravikantxm-critical-thinking/p07.webp",
+          "images/ravikantxm-critical-thinking/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/ravikantxm-critical-thinking/cover.webp",
+        "pages": [
+          "images-en/ravikantxm-critical-thinking/p01.webp",
+          "images-en/ravikantxm-critical-thinking/p02.webp",
+          "images-en/ravikantxm-critical-thinking/p03.webp",
+          "images-en/ravikantxm-critical-thinking/p04.webp",
+          "images-en/ravikantxm-critical-thinking/p05.webp",
+          "images-en/ravikantxm-critical-thinking/p06.webp",
+          "images-en/ravikantxm-critical-thinking/p07.webp",
+          "images-en/ravikantxm-critical-thinking/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "RAVIKANT",
+        "handle": "@ravikantxm",
+        "url": "https://x.com/ravikantxm"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "思维与决策",
+        "其他"
+      ],
+      "source_metrics": {
+        "views": 7362,
+        "reposts": 90,
+        "bookmarks": 311,
+        "likes": 421,
+        "replies": 10,
+        "quotes": 2,
+        "source_created_at": "2026-12-19T07:29:08.000Z"
+      }
+    },
+    {
       "slug": "taqui-distributed-patterns",
       "title_zh": "防止分布式系统崩溃的 4 个实用模式",
       "title_en": "4 Handy Patterns That Keep Distributed Systems From Breaking",
@@ -5988,5 +6361,5 @@
     "思维与决策": "Thinking & Decisions",
     "成长与表达": "Growth & Expression"
   },
-  "metrics_updated_at": "2026-12-18"
+  "metrics_updated_at": "2026-12-20"
 }
