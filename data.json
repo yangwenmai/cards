@@ -9,6 +9,895 @@
   },
   "series": [
     {
+      "slug": "alex-prompter-structured-outputs-5-pages",
+      "title_zh": "5 页讲清 Structured Outputs",
+      "title_en": "Structured Outputs in 5 Pages",
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "7 张图（书脊、封面、5 页正文）讲怎么让 OpenAI 模型返回符合 schema 的 JSON：Structured Outputs 与 JSON mode 的区别，Responses API 里 text.format 的 json_schema 设置（name、strict: true、required 字段、additionalProperties: false），在 gpt-4o-2024-08-06 或更新的 snapshot 上搭第一个 schema 请求，refusal 字段、max tokens 限制和业务校验，以及上线前的一分钟检查。",
+      "summary_en": "Seven images (spine, cover, five content pages) on constraining OpenAI models to return schema-matched JSON: how Structured Outputs differ from JSON mode, the Responses API text.format json_schema setting (name, strict: true, required fields, additionalProperties: false), a first schema request on gpt-4o-2024-08-06 or later, refusal fields, max tokens limits and business validation, and a one-minute pre-launch check.",
+      "topics": [
+        "第 1 页：Structured Outputs 与 JSON Mode",
+        "第 2 页：Responses API 的设置",
+        "第 3 页：构建你的第一个 Schema 请求",
+        "第 4 页：应用仍须处理的限制",
+        "第 5 页：上线前的一分钟检查"
+      ],
+      "topics_en": [
+        "Page 1: Structured Outputs vs JSON Mode",
+        "Page 2: The Responses API Setting",
+        "Page 3: Build Your First Schema Payload",
+        "Page 4: Limits Your App Still Must Handle",
+        "Page 5: A One-Minute Pre-Launch Check"
+      ],
+      "pages": 7,
+      "original_url": "https://x.com/alex_prompter/status/2134740663254356432",
+      "original_date": "2026-12-21T04:00:10+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/alex-prompter-structured-outputs-5-pages/cover.webp",
+        "pages": [
+          "images/alex-prompter-structured-outputs-5-pages/p01.webp",
+          "images/alex-prompter-structured-outputs-5-pages/p02.webp",
+          "images/alex-prompter-structured-outputs-5-pages/p03.webp",
+          "images/alex-prompter-structured-outputs-5-pages/p04.webp",
+          "images/alex-prompter-structured-outputs-5-pages/p05.webp",
+          "images/alex-prompter-structured-outputs-5-pages/p06.webp",
+          "images/alex-prompter-structured-outputs-5-pages/p07.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/alex-prompter-structured-outputs-5-pages/cover.webp",
+        "pages": [
+          "images-en/alex-prompter-structured-outputs-5-pages/p01.webp",
+          "images-en/alex-prompter-structured-outputs-5-pages/p02.webp",
+          "images-en/alex-prompter-structured-outputs-5-pages/p03.webp",
+          "images-en/alex-prompter-structured-outputs-5-pages/p04.webp",
+          "images-en/alex-prompter-structured-outputs-5-pages/p05.webp",
+          "images-en/alex-prompter-structured-outputs-5-pages/p06.webp",
+          "images-en/alex-prompter-structured-outputs-5-pages/p07.webp"
+        ]
+      },
+      "author": {
+        "name": "Alex Prompter",
+        "handle": "@alex_prompter",
+        "url": "https://x.com/alex_prompter"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程",
+        "Structured Outputs",
+        "JSON Schema",
+        "OpenAI"
+      ],
+      "source_metrics": {
+        "views": 4327,
+        "reposts": 1,
+        "bookmarks": 13,
+        "likes": 9,
+        "replies": 1,
+        "quotes": 0,
+        "source_created_at": "2026-12-20T20:00:10.000Z"
+      }
+    },
+    {
+      "slug": "charureadss-20-unfair-advantages-readers",
+      "title_zh": "读书人的 20 个不公平优势",
+      "title_en": "20 Unfair Advantages of Being a Reader",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "20 张极简插画长图拆解读书人的 20 个长期优势：涵盖借来的经验、随叫随到的导师、第二记忆、更清晰的思考、更精准的措辞、共情力、模式识别、深度专注、决策框架、私人终身教育、品味与判断力、混乱中的定力、谈资、认识自己、历史视角、复利式好奇心、能回血的抽离、有说服力的写作、榜样带来的勇气与活出好几辈子。每页含核心观点与 4 条可落地做法。",
+      "summary_en": "Twenty minimalist illustrated cards breaking down 20 unfair advantages of being a reader: Borrowed Experience, Mentors on Demand, A Second Memory, Clearer Thinking, Better Words, Emotional Range, Pattern Recognition, Patience & Deep Focus, Decision Frameworks, A Private Education, Taste & Judgement, Calm in Chaos, Conversation Capital, Self-Knowledge, Historical Perspective, Compounding Curiosity, An Escape That Restores, Writing That Persuades, Courage by Example, and A Life Lived Many Times. Each card pairs a core idea with 4 practical ways to build it.",
+      "topics": [
+        "借来的经验",
+        "随叫随到的导师",
+        "第二记忆",
+        "更清晰的思考",
+        "更精准的措辞",
+        "更宽广的共情力",
+        "模式识别",
+        "耐心与深度专注",
+        "决策框架",
+        "私人的终身教育",
+        "品味与判断力",
+        "混乱中的定力",
+        "谈资与对话深度",
+        "认识自己",
+        "历史视角",
+        "复利式好奇心",
+        "能回血的抽离",
+        "有说服力的写作",
+        "榜样带来的勇气",
+        "活出好几辈子"
+      ],
+      "topics_en": [
+        "Borrowed Experience",
+        "Mentors on Demand",
+        "A Second Memory",
+        "Clearer Thinking",
+        "Better Words",
+        "Emotional Range",
+        "Pattern Recognition",
+        "Patience & Deep Focus",
+        "Decision Frameworks",
+        "A Private Education",
+        "Taste & Judgement",
+        "Calm in Chaos",
+        "Conversation Capital",
+        "Self-Knowledge",
+        "Historical Perspective",
+        "Compounding Curiosity",
+        "An Escape That Restores",
+        "Writing That Persuades",
+        "Courage by Example",
+        "A Life Lived Many Times"
+      ],
+      "pages": 20,
+      "original_url": "https://x.com/charureadss/status/2134736924258824646",
+      "original_date": "2026-12-21",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/charureadss-20-unfair-advantages-readers/cover.webp",
+        "pages": [
+          "images/charureadss-20-unfair-advantages-readers/p01.webp",
+          "images/charureadss-20-unfair-advantages-readers/p02.webp",
+          "images/charureadss-20-unfair-advantages-readers/p03.webp",
+          "images/charureadss-20-unfair-advantages-readers/p04.webp",
+          "images/charureadss-20-unfair-advantages-readers/p05.webp",
+          "images/charureadss-20-unfair-advantages-readers/p06.webp",
+          "images/charureadss-20-unfair-advantages-readers/p07.webp",
+          "images/charureadss-20-unfair-advantages-readers/p08.webp",
+          "images/charureadss-20-unfair-advantages-readers/p09.webp",
+          "images/charureadss-20-unfair-advantages-readers/p10.webp",
+          "images/charureadss-20-unfair-advantages-readers/p11.webp",
+          "images/charureadss-20-unfair-advantages-readers/p12.webp",
+          "images/charureadss-20-unfair-advantages-readers/p13.webp",
+          "images/charureadss-20-unfair-advantages-readers/p14.webp",
+          "images/charureadss-20-unfair-advantages-readers/p15.webp",
+          "images/charureadss-20-unfair-advantages-readers/p16.webp",
+          "images/charureadss-20-unfair-advantages-readers/p17.webp",
+          "images/charureadss-20-unfair-advantages-readers/p18.webp",
+          "images/charureadss-20-unfair-advantages-readers/p19.webp",
+          "images/charureadss-20-unfair-advantages-readers/p20.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/charureadss-20-unfair-advantages-readers/cover.webp",
+        "pages": [
+          "images-en/charureadss-20-unfair-advantages-readers/p01.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p02.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p03.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p04.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p05.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p06.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p07.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p08.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p09.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p10.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p11.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p12.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p13.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p14.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p15.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p16.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p17.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p18.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p19.webp",
+          "images-en/charureadss-20-unfair-advantages-readers/p20.webp"
+        ]
+      },
+      "author": {
+        "name": "charu",
+        "handle": "@charureadss",
+        "url": "https://x.com/charureadss"
+      },
+      "topic": "阅读与写作",
+      "topic_en": "Reading & Writing",
+      "tags": [
+        "阅读",
+        "思维与决策",
+        "写作",
+        "个人成长"
+      ],
+      "source_metrics": {
+        "views": 940,
+        "reposts": 8,
+        "bookmarks": 32,
+        "likes": 49,
+        "replies": 0,
+        "quotes": 0,
+        "source_created_at": "2026-12-20T19:45:18.000Z"
+      }
+    },
+    {
+      "slug": "charureadss-what-procrastination-tells-you",
+      "title_zh": "你的拖延症想告诉你什么",
+      "title_en": "What Your Procrastination Is Trying to Tell You",
+      "category": "心理与自我",
+      "category_en": "Psychology & Self",
+      "summary_zh": "8 页特别报告，把拖延当作信息来读：从回避循环、情绪调节、时间动机理论与任务厌恶，讲到害怕失败、完美主义、模糊与计划谬误；再给出分散截止日期、执行意图、缩小开始、自我关怀与设计环境等对策，并以诊断表、学生与写作者等案例、七天实地测试、十个常见错误和一页记录表收束，附袖珍术语表与 25 篇参考文献。",
+      "summary_en": "An eight-page special report treating delay as information: the avoidance loop, emotion regulation, temporal motivation theory and task aversiveness, then fear of failure, perfectionism, ambiguity and the planning fallacy; followed by levers such as spaced deadlines, implementation intentions, smaller starts, self-compassion and environment design, plus a diagnostic table, worked cases, a seven-day field test, ten errors, a one-page tracker, a pocket glossary and 25 references.",
+      "topics": [
+        "01 不是懒惰，是信号",
+        "02 情绪调节循环",
+        "03 这有多常见？",
+        "04 时间动机理论",
+        "05 任务厌恶",
+        "06 害怕失败",
+        "07 完美主义",
+        "08 模糊：没有下一步",
+        "09 计划谬误",
+        "10 截止日期，要分散",
+        "11 执行意图",
+        "12 让开始变得更小",
+        "13 自我关怀，而不是羞耻",
+        "14 账单随后才到",
+        "15 主动拖延与被动拖延",
+        "16 设计环境",
+        "17 当拖延是健康信号",
+        "18 你的拖延在说什么",
+        "19 案例：学生",
+        "20 案例：写作者、创业者、患者",
+        "21 七天实地测试",
+        "22 让你卡住的十个错误",
+        "23 测量它：一页记录表",
+        "24 干预研究说明了什么",
+        "25 结论",
+        "26 研究说明与来源审核",
+        "27 参考文献"
+      ],
+      "topics_en": [
+        "01 Not laziness, a signal",
+        "02 The emotion-regulation loop",
+        "03 How common is this?",
+        "04 Temporal motivation theory",
+        "05 Task aversiveness",
+        "06 Fear of failure",
+        "07 Perfectionism",
+        "08 Ambiguity: no next step",
+        "09 The planning fallacy",
+        "10 Deadlines, spaced",
+        "11 Implementation intentions",
+        "12 Make starting smaller",
+        "13 Self-compassion, not shame",
+        "14 The bill arrives later",
+        "15 Active versus passive",
+        "16 Design the environment",
+        "17 When delay is a health signal",
+        "18 What your delay is saying",
+        "19 Worked case: the student",
+        "20 Worked cases: writer, founder, patient",
+        "21 The seven-day field test",
+        "22 Ten errors that keep you stuck",
+        "23 Measure it: a one-page tracker",
+        "24 What the interventions show",
+        "25 The bottom line",
+        "26 Research notes and source audit",
+        "27 References"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/charureadss/status/2134726374942486564",
+      "original_date": "2026-12-21",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/charureadss-what-procrastination-tells-you/cover.webp",
+        "pages": [
+          "images/charureadss-what-procrastination-tells-you/p01.webp",
+          "images/charureadss-what-procrastination-tells-you/p02.webp",
+          "images/charureadss-what-procrastination-tells-you/p03.webp",
+          "images/charureadss-what-procrastination-tells-you/p04.webp",
+          "images/charureadss-what-procrastination-tells-you/p05.webp",
+          "images/charureadss-what-procrastination-tells-you/p06.webp",
+          "images/charureadss-what-procrastination-tells-you/p07.webp",
+          "images/charureadss-what-procrastination-tells-you/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/charureadss-what-procrastination-tells-you/cover.webp",
+        "pages": [
+          "images-en/charureadss-what-procrastination-tells-you/p01.webp",
+          "images-en/charureadss-what-procrastination-tells-you/p02.webp",
+          "images-en/charureadss-what-procrastination-tells-you/p03.webp",
+          "images-en/charureadss-what-procrastination-tells-you/p04.webp",
+          "images-en/charureadss-what-procrastination-tells-you/p05.webp",
+          "images-en/charureadss-what-procrastination-tells-you/p06.webp",
+          "images-en/charureadss-what-procrastination-tells-you/p07.webp",
+          "images-en/charureadss-what-procrastination-tells-you/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "charu",
+        "handle": "@charureadss",
+        "url": "https://x.com/charureadss"
+      },
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "拖延",
+        "心理",
+        "个人成长",
+        "思维与决策"
+      ],
+      "source_metrics": {
+        "views": 2124,
+        "reposts": 31,
+        "bookmarks": 83,
+        "likes": 115,
+        "replies": 1,
+        "quotes": 0,
+        "source_created_at": "2026-12-20T19:03:23.000Z"
+      }
+    },
+    {
+      "slug": "charureadss-5-principles-personal-brand",
+      "title_zh": "打造个人品牌的 5 条原则",
+      "title_en": "How to Build a Personal Brand: 5 Principles for Becoming Known, Trusted and Valuable",
+      "category": "心理与自我",
+      "category_en": "Psychology & Self",
+      "summary_zh": "5 页讲建立个人品牌的 5 条原则：选定定位、分享你所知道的、打造独特的声音、通过一致性建立信任、先让自己变得有价值。每页上方一张示意图，下方是标题、说明和 4 条做法。",
+      "summary_en": "Five pages on five principles for building a personal brand: choose your position, share what you know, develop a distinct voice, build trust through consistency, and become valuable first. Each page has a small diagram above a title, a short explanation and four tips.",
+      "topics": [
+        "01 选定你的定位（#1 定位）",
+        "02 分享你所知道的（#2 内容分享）",
+        "03 打造独特的声音（#3 声音）",
+        "04 通过一致性建立信任（#4 一致性）",
+        "05 先让自己变得有价值（#5 价值优先）"
+      ],
+      "topics_en": [
+        "01 Choose Your Position (#1 Positioning)",
+        "02 Share What You Know (#2 Content Sharing)",
+        "03 Develop a Distinct Voice (#3 Voice)",
+        "04 Build Trust Through Consistency (#4 Consistency)",
+        "05 Become Valuable First (#5 Value First)"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/charureadss/status/2134704493220774288",
+      "original_date": "2026-12-21T01:36:26+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/charureadss-5-principles-personal-brand/cover.webp",
+        "pages": [
+          "images/charureadss-5-principles-personal-brand/p01.webp",
+          "images/charureadss-5-principles-personal-brand/p02.webp",
+          "images/charureadss-5-principles-personal-brand/p03.webp",
+          "images/charureadss-5-principles-personal-brand/p04.webp",
+          "images/charureadss-5-principles-personal-brand/p05.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/charureadss-5-principles-personal-brand/cover.webp",
+        "pages": [
+          "images-en/charureadss-5-principles-personal-brand/p01.webp",
+          "images-en/charureadss-5-principles-personal-brand/p02.webp",
+          "images-en/charureadss-5-principles-personal-brand/p03.webp",
+          "images-en/charureadss-5-principles-personal-brand/p04.webp",
+          "images-en/charureadss-5-principles-personal-brand/p05.webp"
+        ]
+      },
+      "author": {
+        "name": "charu",
+        "handle": "@charureadss",
+        "url": "https://x.com/charureadss"
+      },
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "心理与自我"
+      ],
+      "source_metrics": {
+        "views": 595,
+        "reposts": 5,
+        "bookmarks": 19,
+        "likes": 23,
+        "replies": 0,
+        "quotes": 0,
+        "source_created_at": "2026-12-20T17:36:26.000Z"
+      }
+    },
+    {
+      "slug": "mentalityofmenx-15-psychology-pioneers",
+      "title_zh": "15 位心理学先驱，解释你为什么会成为今天的自己",
+      "title_en": "15 Pioneers of Psychology: Why You Are the Way You Are",
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "15 张报纸版式长图拆解 15 位心理学先驱的核心洞见：涵盖弗洛伊德（压抑与隐藏动机）、荣格（阴影与投射）、阿德勒（自卑感与合作）、弗兰克尔（意义疗法）、鲍尔比（依恋与安全基地）、斯金纳（回避与负强化）、班杜拉（观察学习）、罗杰斯（价值条件与认可代价）、马斯洛（需求层次）、埃里克森（自我认同与早闭）、费斯廷格（认知失调）、阿希（群体压力与从众）、洛夫特斯（记忆重塑与误导信息）、米歇尔（情境—反应模式）与德韦克（固定型与成长型思维）。每页含日常场景、核心观点、经典实验与边界提醒、以及三个自问问题。",
+      "summary_en": "Fifteen broadsheet-style cards distilling 15 psychology pioneers: Freud (hidden motives & repression), Jung (the shadow & projection), Adler (feeling inferior & cooperation), Frankl (finding meaning), Bowlby (secure base & attachment), Skinner (payoff of avoidance & negative reinforcement), Bandura (observational learning), Rogers (conditions of worth), Maslow (hierarchy of needs), Erikson (identity & foreclosure), Festinger (cognitive dissonance), Asch (conformity & speaking up), Loftus (misinformation & memory), Mischel (situation-behavior patterns), and Dweck (fixed vs. growth mindset).",
+      "topics": [
+        "01 弗洛伊德 · 隐藏的动机",
+        "02 荣格 · 阴影",
+        "03 阿德勒 · 自卑感",
+        "04 弗兰克尔 · 寻找意义",
+        "05 鲍尔比 · 出发的勇气",
+        "06 斯金纳 · 回避的回报",
+        "07 班杜拉 · 我们照搬的习惯",
+        "08 罗杰斯 · 讨好与认可的代价",
+        "09 马斯洛 · 你依然欠缺的东西",
+        "10 埃里克森 · 借来的身份",
+        "11 费斯廷格 · 为错误选择辩护",
+        "12 阿希 · 开口反对的代价",
+        "13 洛夫特斯 · 我们记住的故事",
+        "14 米歇尔 · 你在不同场合变成的人",
+        "15 德韦克 · 害怕显得愚蠢"
+      ],
+      "topics_en": [
+        "01 Freud on Hidden Motives",
+        "02 Jung on the Shadow",
+        "03 Adler on Feeling Inferior",
+        "04 Frankl on Finding Meaning",
+        "05 Bowlby on the Courage to Leave",
+        "06 Skinner on the Payoff of Avoidance",
+        "07 Bandura on the Habits We Copy",
+        "08 Rogers on the Price of Approval",
+        "09 Maslow on What You Still Need",
+        "10 Erikson on a Borrowed Identity",
+        "11 Festinger on Defending a Bad Choice",
+        "12 Asch on the Cost of Speaking Up",
+        "13 Loftus on the Stories We Remember",
+        "14 Mischel on the People You Become",
+        "15 Dweck on the Fear of Looking Stupid"
+      ],
+      "pages": 15,
+      "original_url": "https://x.com/MentalityOfMenX/status/2134689483761316116",
+      "original_date": "2026-12-21T00:36:48+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/mentalityofmenx-15-psychology-pioneers/cover.webp",
+        "pages": [
+          "images/mentalityofmenx-15-psychology-pioneers/p01.webp",
+          "images/mentalityofmenx-15-psychology-pioneers/p02.webp",
+          "images/mentalityofmenx-15-psychology-pioneers/p03.webp",
+          "images/mentalityofmenx-15-psychology-pioneers/p04.webp",
+          "images/mentalityofmenx-15-psychology-pioneers/p05.webp",
+          "images/mentalityofmenx-15-psychology-pioneers/p06.webp",
+          "images/mentalityofmenx-15-psychology-pioneers/p07.webp",
+          "images/mentalityofmenx-15-psychology-pioneers/p08.webp",
+          "images/mentalityofmenx-15-psychology-pioneers/p09.webp",
+          "images/mentalityofmenx-15-psychology-pioneers/p10.webp",
+          "images/mentalityofmenx-15-psychology-pioneers/p11.webp",
+          "images/mentalityofmenx-15-psychology-pioneers/p12.webp",
+          "images/mentalityofmenx-15-psychology-pioneers/p13.webp",
+          "images/mentalityofmenx-15-psychology-pioneers/p14.webp",
+          "images/mentalityofmenx-15-psychology-pioneers/p15.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/mentalityofmenx-15-psychology-pioneers/cover.webp",
+        "pages": [
+          "images-en/mentalityofmenx-15-psychology-pioneers/p01.webp",
+          "images-en/mentalityofmenx-15-psychology-pioneers/p02.webp",
+          "images-en/mentalityofmenx-15-psychology-pioneers/p03.webp",
+          "images-en/mentalityofmenx-15-psychology-pioneers/p04.webp",
+          "images-en/mentalityofmenx-15-psychology-pioneers/p05.webp",
+          "images-en/mentalityofmenx-15-psychology-pioneers/p06.webp",
+          "images-en/mentalityofmenx-15-psychology-pioneers/p07.webp",
+          "images-en/mentalityofmenx-15-psychology-pioneers/p08.webp",
+          "images-en/mentalityofmenx-15-psychology-pioneers/p09.webp",
+          "images-en/mentalityofmenx-15-psychology-pioneers/p10.webp",
+          "images-en/mentalityofmenx-15-psychology-pioneers/p11.webp",
+          "images-en/mentalityofmenx-15-psychology-pioneers/p12.webp",
+          "images-en/mentalityofmenx-15-psychology-pioneers/p13.webp",
+          "images-en/mentalityofmenx-15-psychology-pioneers/p14.webp",
+          "images-en/mentalityofmenx-15-psychology-pioneers/p15.webp"
+        ]
+      },
+      "author": {
+        "name": "mentalityof.men",
+        "handle": "@MentalityOfMenX",
+        "url": "https://x.com/MentalityOfMenX"
+      },
+      "topic": "心理与成长",
+      "topic_en": "Psychology & Growth",
+      "tags": [
+        "心理学",
+        "思维与决策",
+        "自我认知"
+      ],
+      "source_metrics": {
+        "views": 4356,
+        "reposts": 49,
+        "bookmarks": 182,
+        "likes": 180,
+        "replies": 2,
+        "quotes": 1,
+        "source_created_at": "2026-12-20T16:36:48.000Z"
+      }
+    },
+    {
+      "slug": "taqui-redis-beyond-cache",
+      "title_zh": "Redis 缓存之外的 4 种用法",
+      "title_en": "4 Things Redis Can Do Besides Caching",
+      "category": "后端与系统设计",
+      "category_en": "Backend & System Design",
+      "summary_zh": "4 页讲 Redis 除缓存之外的 4 种用法：原子任务领取（RPOPLPUSH 在一步之内把任务从 pending 移到 active）、实时排行榜（Sorted Sets / ZSET）、分布式协调（基于租约的原子锁、Redlock、Lua 脚本）和基于 Bitmap 的分析（SETBIT、BITCOUNT、BITOP 做活跃与留存统计）。每页配流程图、一个示例和一张命令对照表，并总结核心思路与适用场景。",
+      "summary_en": "Four pages on 4 things Redis can do besides caching: atomic job claiming (RPOPLPUSH moves a job from pending to active in one step), real-time leaderboards (Sorted Sets / ZSET), distributed coordination (atomic lease locks, Redlock, Lua scripts) and bitmap-based analytics (SETBIT, BITCOUNT, BITOP for activity and retention stats). Each page has a flow diagram, an example and a command table, plus the core idea and use cases.",
+      "topics": [
+        "01 原子任务领取",
+        "02 实时排行榜",
+        "03 分布式协调",
+        "04 基于 Bitmap 的分析"
+      ],
+      "topics_en": [
+        "01 Atomic Job Claiming",
+        "02 Real-Time Leaderboards",
+        "03 Distributed Coordination",
+        "04 Bitmap-Based Analytics"
+      ],
+      "pages": 4,
+      "original_url": "https://x.com/md_taqui_imam/status/2134689117305029032",
+      "original_date": "2026-12-21T00:35:20+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/taqui-redis-beyond-cache/cover.webp",
+        "pages": [
+          "images/taqui-redis-beyond-cache/p01.webp",
+          "images/taqui-redis-beyond-cache/p02.webp",
+          "images/taqui-redis-beyond-cache/p03.webp",
+          "images/taqui-redis-beyond-cache/p04.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/taqui-redis-beyond-cache/cover.webp",
+        "pages": [
+          "images-en/taqui-redis-beyond-cache/p01.webp",
+          "images-en/taqui-redis-beyond-cache/p02.webp",
+          "images-en/taqui-redis-beyond-cache/p03.webp",
+          "images-en/taqui-redis-beyond-cache/p04.webp"
+        ]
+      },
+      "author": {
+        "name": "Taqui",
+        "handle": "@md_taqui_imam",
+        "url": "https://x.com/md_taqui_imam"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "后端与系统设计",
+        "Redis"
+      ],
+      "source_metrics": {
+        "views": 2035,
+        "reposts": 12,
+        "bookmarks": 67,
+        "likes": 80,
+        "replies": 1,
+        "quotes": 0,
+        "source_created_at": "2026-12-20T16:35:20.000Z"
+      }
+    },
+    {
+      "slug": "k1rallik-musk-five-step-ai-startups",
+      "title_zh": "用马斯克五步法拆解 8 个 AI 创业想法",
+      "title_en": "8 AI Startup Ideas Through Elon Musk's Five Steps",
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "8 页把马斯克的五步法（提问、删除、简化、加速、自动化）分别套到 8 个可以用单个客户验证的 AI 创业想法上：AI 客服成本审计、语音留言转工作简介、EV 充电重复报销核对、供应商文件检查、酒店低谷电排程、故障报告与故障日志对齐、销售说法证据核查、按不重复付费账户排序功能需求。每页含流程图、示例数据、灵感来源、首个报价、五步拆解、先测试再构建、构建工具、可直接试用的提示词和追问，页脚附 GitHub 仓库链接。",
+      "summary_en": "Eight pages apply Elon Musk's five-step algorithm (question, delete, simplify, accelerate, automate) to 8 AI startup ideas that can be tested with a single customer: AI support cost audit, voicemail to job brief, EV charging duplicate-claim check, supplier paperwork check, hotel off-peak laundry scheduling, guest reports aligned with outage logs, sales claim evidence check, and feature requests ranked by unique paying accounts. Each page has a flow, sample data, inspiration, first offer, the five steps, test before building, how to build it, a prompt to try and a follow-up, with a GitHub repo link in the footer.",
+      "topics": [
+        "01 AI 客服的真实成本",
+        "02 一通漏接的电话，一份新工作",
+        "03 同一张收据，出现了两次",
+        "04 少一份文件，卡车就可能延误",
+        "05 同样的洗衣量，电费更低",
+        "06 十分钟的通话，四分钟的故障",
+        "07 那个 40% 的说法，你能证明吗？",
+        "08 一个吵闹的客户，还是九个买家？"
+      ],
+      "topics_en": [
+        "01 The real cost of AI support",
+        "02 A missed call, a new job",
+        "03 The same receipt, twice",
+        "04 One missing file can delay a truck",
+        "05 Same laundry, smaller bill",
+        "06 A ten-minute call, a four-minute outage",
+        "07 Can you prove that 40% claim?",
+        "08 One loud customer or nine buyers?"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/k1rallik/status/2134682625977598236",
+      "original_date": "2026-12-21T00:09:33+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/k1rallik-musk-five-step-ai-startups/cover.webp",
+        "pages": [
+          "images/k1rallik-musk-five-step-ai-startups/p01.webp",
+          "images/k1rallik-musk-five-step-ai-startups/p02.webp",
+          "images/k1rallik-musk-five-step-ai-startups/p03.webp",
+          "images/k1rallik-musk-five-step-ai-startups/p04.webp",
+          "images/k1rallik-musk-five-step-ai-startups/p05.webp",
+          "images/k1rallik-musk-five-step-ai-startups/p06.webp",
+          "images/k1rallik-musk-five-step-ai-startups/p07.webp",
+          "images/k1rallik-musk-five-step-ai-startups/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/k1rallik-musk-five-step-ai-startups/cover.webp",
+        "pages": [
+          "images-en/k1rallik-musk-five-step-ai-startups/p01.webp",
+          "images-en/k1rallik-musk-five-step-ai-startups/p02.webp",
+          "images-en/k1rallik-musk-five-step-ai-startups/p03.webp",
+          "images-en/k1rallik-musk-five-step-ai-startups/p04.webp",
+          "images-en/k1rallik-musk-five-step-ai-startups/p05.webp",
+          "images-en/k1rallik-musk-five-step-ai-startups/p06.webp",
+          "images-en/k1rallik-musk-five-step-ai-startups/p07.webp",
+          "images-en/k1rallik-musk-five-step-ai-startups/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "BuBBliK",
+        "handle": "@k1rallik",
+        "url": "https://x.com/k1rallik"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程",
+        "创业"
+      ],
+      "source_metrics": {
+        "views": 2054,
+        "reposts": 10,
+        "bookmarks": 39,
+        "likes": 53,
+        "replies": 8,
+        "quotes": 1,
+        "source_created_at": "2026-12-20T16:09:33.000Z"
+      }
+    },
+    {
+      "slug": "alex-prompter-sun-tzu-claude",
+      "title_zh": "如何用《孙子兵法》让 Claude 发挥更大作用",
+      "title_en": "How to Use Sun Tzu to Get More Out of Claude",
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "11 页把《孙子兵法》里的九句话变成九条可以贴进 Claude 的提示词：了解任务，也了解 Claude；开工前先赢下计划；把工作拆成小单元；下达它不会误读的指令；想清楚怎样才算赢；别再困在一场没完没了的对话里；先让失败变得不可能；攻向答案的薄弱处；知道何时不该出手。每页配原文引文、一段讲解、一张示意图或对照表，以及一条「今晚就试」的提示词；最后一页汇总九条规则、说明哪些地方不必照搬，并给出整套方法的一条提示词。",
+      "summary_en": "Eleven pages turning nine lines from The Art of War into nine prompts to paste into Claude: know the task and know Claude; win the plan before the work starts; split the work into small units; give orders it cannot misread; decide what winning looks like; stop fighting one endless chat; make defeat impossible first; strike where the answer is weak; know when not to fight. Each page has the quote, an explanation, a diagram or comparison table, and a 'Try it tonight' prompt; the last page recaps the nine rules, says where not to ignore him, and gives the whole method in one prompt.",
+      "topics": [
+        "01 了解任务，也了解 Claude",
+        "02 开工前先赢下计划",
+        "03 把工作拆成小单元",
+        "04 下达它不会误读的指令",
+        "05 想清楚怎样才算赢",
+        "06 别再困在一场没完没了的对话里",
+        "07 先让失败变得不可能",
+        "08 攻向答案的薄弱处",
+        "09 知道何时不该出手"
+      ],
+      "topics_en": [
+        "01 Know the task and know Claude",
+        "02 Win the plan before the work starts",
+        "03 Split the work into small units",
+        "04 Give orders it cannot misread",
+        "05 Decide what winning looks like",
+        "06 Stop fighting one endless chat",
+        "07 Make defeat impossible first",
+        "08 Strike where the answer is weak",
+        "09 Know when not to fight"
+      ],
+      "pages": 11,
+      "original_url": "https://x.com/alex_prompter/status/2134680325611757700",
+      "original_date": "2026-12-21T00:00:24+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/alex-prompter-sun-tzu-claude/cover.webp",
+        "pages": [
+          "images/alex-prompter-sun-tzu-claude/p01.webp",
+          "images/alex-prompter-sun-tzu-claude/p02.webp",
+          "images/alex-prompter-sun-tzu-claude/p03.webp",
+          "images/alex-prompter-sun-tzu-claude/p04.webp",
+          "images/alex-prompter-sun-tzu-claude/p05.webp",
+          "images/alex-prompter-sun-tzu-claude/p06.webp",
+          "images/alex-prompter-sun-tzu-claude/p07.webp",
+          "images/alex-prompter-sun-tzu-claude/p08.webp",
+          "images/alex-prompter-sun-tzu-claude/p09.webp",
+          "images/alex-prompter-sun-tzu-claude/p10.webp",
+          "images/alex-prompter-sun-tzu-claude/p11.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/alex-prompter-sun-tzu-claude/cover.webp",
+        "pages": [
+          "images-en/alex-prompter-sun-tzu-claude/p01.webp",
+          "images-en/alex-prompter-sun-tzu-claude/p02.webp",
+          "images-en/alex-prompter-sun-tzu-claude/p03.webp",
+          "images-en/alex-prompter-sun-tzu-claude/p04.webp",
+          "images-en/alex-prompter-sun-tzu-claude/p05.webp",
+          "images-en/alex-prompter-sun-tzu-claude/p06.webp",
+          "images-en/alex-prompter-sun-tzu-claude/p07.webp",
+          "images-en/alex-prompter-sun-tzu-claude/p08.webp",
+          "images-en/alex-prompter-sun-tzu-claude/p09.webp",
+          "images-en/alex-prompter-sun-tzu-claude/p10.webp",
+          "images-en/alex-prompter-sun-tzu-claude/p11.webp"
+        ]
+      },
+      "author": {
+        "name": "Alex Prompter",
+        "handle": "@alex_prompter",
+        "url": "https://x.com/alex_prompter"
+      },
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程",
+        "Claude",
+        "提示词"
+      ],
+      "source_metrics": {
+        "views": 8381,
+        "reposts": 13,
+        "bookmarks": 134,
+        "likes": 94,
+        "replies": 2,
+        "quotes": 0,
+        "source_created_at": "2026-12-20T16:00:24.000Z"
+      }
+    },
+    {
+      "slug": "mentalityofmenx-negotiate-without-leverage",
+      "title_zh": "没有任何筹码时如何谈判",
+      "title_en": "How to Negotiate When You Have No Leverage",
+      "category": "心理与自我",
+      "category_en": "Psychology & Self",
+      "summary_zh": "12 页讲手里没有筹码时如何谈判，共 38 个小节。从上司让你周六加班、你不敢开口说不起，讲到房租、薪资、客户报价、对方沉默、截止日期和“这是我们能给的最好条件”等场景，用马克杯实验、eBay 谈判、薪资谈判调查、加油站练习和《洛奇》片酬争执等研究与案例做例子，配条形图、区间图、表格和分支图，多数小节末尾附一条实地法则，最后一页列出 15 条研究来源。",
+      "summary_en": "Twelve pages on how to negotiate when you have no leverage, in 38 sections. It starts with a boss asking you to work on Saturday and you not daring to say no, then covers rent, salary, client quotes, silence, deadlines and \"this is the best we can do\", using research and cases such as the mug experiment, eBay negotiations, a salary negotiation survey, the gas station exercise and the Rocky fee dispute. Bar charts, range diagrams, tables and branch diagrams accompany the text, most sections end with a field rule, and the last page lists 15 research sources.",
+      "topics": [
+        "01 第一个说不的人",
+        "02 当你无法走开时",
+        "03 谁把马克杯卖得更贵？",
+        "04 谁设定了你的目标？",
+        "05 把两个决定分开",
+        "06 失去你的代价",
+        "07 现在换位思考",
+        "08 找到重叠区间",
+        "09 让不确定性发挥作用",
+        "10 你脑子里的第一个数字",
+        "11 还价之前先重置",
+        "12 低价出价的代价",
+        "13 你承受得起失去它吗？",
+        "14 “要是他们收回报价怎么办？”",
+        "15 先问问规则",
+        "16 是什么让人们开口要求？",
+        "17 给他们一个说好的理由",
+        "18 那笔本不该成的交易",
+        "19 是什么改变了胜算？",
+        "20 一个更好的问题",
+        "21 尊重对方的回答",
+        "22 折扣换来了什么？",
+        "23 说出随价格一起变动的东西",
+        "24 他们会选哪个？",
+        "25 那 50 美元的沉默",
+        "26 开始补救之前先问",
+        "27 沉默到底起了什么作用",
+        "28 当对方地位高于你",
+        "29 围绕《洛奇》的争执",
+        "30 让一个更小的“好”成为可能",
+        "31 试验什么时候结束？",
+        "32 “这份报价今天截止。”",
+        "33 “其他人都同意了。”",
+        "34 “这是我们能给的最好条件。”",
+        "35 当什么都动不了时",
+        "36 通话前的一分钟",
+        "37 把交换写成一句话",
+        "38 回到周六",
+        "研究与来源"
+      ],
+      "topics_en": [
+        "01 The First Person to Say No",
+        "02 When You Can't Walk Away",
+        "03 Who Sold the Mug for More?",
+        "04 Who Set Your Target?",
+        "05 Separate the Two Decisions",
+        "06 The Cost of Losing You",
+        "07 Think from Their Side Now",
+        "08 Find the Overlap",
+        "09 Make Uncertainty Work for You",
+        "10 The First Number in Your Head",
+        "11 Reset Before You Counter",
+        "12 The Cost of a Low Offer",
+        "13 Can You Afford to Lose It?",
+        "14 What If They Withdraw the Offer?",
+        "15 Ask About the Rules First",
+        "16 What Gets People to Ask?",
+        "17 Give Them a Good Reason",
+        "18 The Deal That Shouldn't Have Happened",
+        "19 What Changed the Odds?",
+        "20 A Better Question",
+        "21 Respect Their Answer",
+        "22 What Did the Discount Buy?",
+        "23 Name What Changes with the Price",
+        "24 Which One Will They Choose?",
+        "25 The $50 Silence",
+        "26 Ask Before You Start Fixing",
+        "27 What the Silence Actually Did",
+        "28 When the Other Side Outranks You",
+        "29 The Fight Over Rocky",
+        "30 Make a Smaller Yes Possible",
+        "31 When Does the Test End?",
+        "32 \"This Offer Expires Today.\"",
+        "33 \"Everyone Else Has Agreed.\"",
+        "34 \"This Is the Best We Can Do.\"",
+        "35 When Nothing Can Move",
+        "36 One Minute Before the Call",
+        "37 Put the Trade in One Sentence",
+        "38 Back to Saturday",
+        "Research and sources"
+      ],
+      "pages": 12,
+      "original_url": "https://x.com/MentalityOfMenX/status/2134619137993490551",
+      "original_date": "2026-12-20T19:57:16+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/mentalityofmenx-negotiate-without-leverage/cover.webp",
+        "pages": [
+          "images/mentalityofmenx-negotiate-without-leverage/p01.webp",
+          "images/mentalityofmenx-negotiate-without-leverage/p02.webp",
+          "images/mentalityofmenx-negotiate-without-leverage/p03.webp",
+          "images/mentalityofmenx-negotiate-without-leverage/p04.webp",
+          "images/mentalityofmenx-negotiate-without-leverage/p05.webp",
+          "images/mentalityofmenx-negotiate-without-leverage/p06.webp",
+          "images/mentalityofmenx-negotiate-without-leverage/p07.webp",
+          "images/mentalityofmenx-negotiate-without-leverage/p08.webp",
+          "images/mentalityofmenx-negotiate-without-leverage/p09.webp",
+          "images/mentalityofmenx-negotiate-without-leverage/p10.webp",
+          "images/mentalityofmenx-negotiate-without-leverage/p11.webp",
+          "images/mentalityofmenx-negotiate-without-leverage/p12.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/mentalityofmenx-negotiate-without-leverage/cover.webp",
+        "pages": [
+          "images-en/mentalityofmenx-negotiate-without-leverage/p01.webp",
+          "images-en/mentalityofmenx-negotiate-without-leverage/p02.webp",
+          "images-en/mentalityofmenx-negotiate-without-leverage/p03.webp",
+          "images-en/mentalityofmenx-negotiate-without-leverage/p04.webp",
+          "images-en/mentalityofmenx-negotiate-without-leverage/p05.webp",
+          "images-en/mentalityofmenx-negotiate-without-leverage/p06.webp",
+          "images-en/mentalityofmenx-negotiate-without-leverage/p07.webp",
+          "images-en/mentalityofmenx-negotiate-without-leverage/p08.webp",
+          "images-en/mentalityofmenx-negotiate-without-leverage/p09.webp",
+          "images-en/mentalityofmenx-negotiate-without-leverage/p10.webp",
+          "images-en/mentalityofmenx-negotiate-without-leverage/p11.webp",
+          "images-en/mentalityofmenx-negotiate-without-leverage/p12.webp"
+        ]
+      },
+      "author": {
+        "name": "mentalityof.men",
+        "handle": "@MentalityOfMenX",
+        "url": "https://x.com/MentalityOfMenX"
+      },
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "心理与自我",
+        "谈判"
+      ],
+      "source_metrics": {
+        "views": 33405,
+        "reposts": 223,
+        "bookmarks": 1127,
+        "likes": 1167,
+        "replies": 4,
+        "quotes": 3,
+        "source_created_at": "2026-12-20T11:57:16.000Z"
+      }
+    },
+    {
       "slug": "booknote-100-philosophy-lessons",
       "title_zh": "经典哲学书里的 100 条启示",
       "title_en": "100 Lessons from the Best Philosophy Books",
