@@ -9,6 +9,90 @@
   },
   "series": [
     {
+      "slug": "vineer-event-driven-architecture",
+      "title_zh": "《软件架构基础》里的事件驱动架构笔记",
+      "title_en": "Event-Driven Architecture Notes from Fundamentals of Software Architecture",
+      "category": "后端与系统设计",
+      "category_en": "Backend & System Design",
+      "summary_zh": "9 页图卡，基于 Mark Richards 与 Neal Ford 的《Fundamentals of Software Architecture》，拆解事件驱动架构的 8 个核心概念：把耗时检查放进队列让用户不必干等、区分命令与事件、对比无总管的 broker 接力模式和有协调器的 mediator 模式、用异常处理器隔离坏消息、堵住消息丢失的三个漏洞、用双队列与 correlation ID 实现异步拿回复，以及什么时候直接发请求比用事件更合适。",
+      "summary_en": "A 9-page visual breakdown of event-driven architecture based on Fundamentals of Software Architecture by Mark Richards and Neal Ford: offloading slow checks to queues so users don't wait, commands vs. events, broker vs. mediator topologies, isolating bad messages with an error handler, preventing message loss at three gaps, request-reply over two queues with a correlation ID, and when direct requests beat events.",
+      "topics": [
+        "封面：《Fundamentals of Software Architecture: An Engineering Approach》",
+        "1. 别让用户干等。",
+        "2. 只说发生了什么，别指挥别人干什么。",
+        "3. 没人总管时，就像一场接力赛。",
+        "4. 或者，安排一个服务当总管。",
+        "5. 别让一条坏消息把整条队列堵死。",
+        "6. 一条消息可能在三个地方弄丢。",
+        "7. 有时候，你确实需要立刻拿到回复。",
+        "8. 什么时候不该用事件驱动。"
+      ],
+      "topics_en": [
+        "Cover: Fundamentals of Software Architecture: An Engineering Approach",
+        "1. Stop making people wait.",
+        "2. Say what happened, not what to do.",
+        "3. With no one in charge, it's a relay race.",
+        "4. Or put one service in charge.",
+        "5. Don't let one bad message block the line.",
+        "6. A message can get lost in three places.",
+        "7. Sometimes you do need an answer.",
+        "8. When not to use it."
+      ],
+      "pages": 9,
+      "original_url": "https://x.com/vineerpasam/status/2134666535755280657",
+      "original_date": "2026-12-20T23:05:36+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/vineer-event-driven-architecture/cover.webp",
+        "pages": [
+          "images/vineer-event-driven-architecture/p01.webp",
+          "images/vineer-event-driven-architecture/p02.webp",
+          "images/vineer-event-driven-architecture/p03.webp",
+          "images/vineer-event-driven-architecture/p04.webp",
+          "images/vineer-event-driven-architecture/p05.webp",
+          "images/vineer-event-driven-architecture/p06.webp",
+          "images/vineer-event-driven-architecture/p07.webp",
+          "images/vineer-event-driven-architecture/p08.webp",
+          "images/vineer-event-driven-architecture/p09.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/vineer-event-driven-architecture/cover.webp",
+        "pages": [
+          "images-en/vineer-event-driven-architecture/p01.webp",
+          "images-en/vineer-event-driven-architecture/p02.webp",
+          "images-en/vineer-event-driven-architecture/p03.webp",
+          "images-en/vineer-event-driven-architecture/p04.webp",
+          "images-en/vineer-event-driven-architecture/p05.webp",
+          "images-en/vineer-event-driven-architecture/p06.webp",
+          "images-en/vineer-event-driven-architecture/p07.webp",
+          "images-en/vineer-event-driven-architecture/p08.webp",
+          "images-en/vineer-event-driven-architecture/p09.webp"
+        ]
+      },
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "topic": "网络与系统",
+      "topic_en": "Networks & Systems",
+      "tags": [
+        "网络与系统",
+        "后端与系统设计"
+      ],
+      "source_metrics": {
+        "views": 33069,
+        "reposts": 49,
+        "bookmarks": 856,
+        "likes": 856,
+        "replies": 11,
+        "quotes": 3,
+        "source_created_at": "2026-12-20T15:05:36.000Z"
+      }
+    },
+    {
       "slug": "shubh19-ai-engineer-2027",
       "title_zh": "如何在 2027 年成为 AI 工程师",
       "title_en": "How to Become an AI Engineer in 2027",
