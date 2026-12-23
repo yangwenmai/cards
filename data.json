@@ -9,6 +9,98 @@
   },
   "series": [
     {
+      "slug": "jasonl-capital-50-lessons-10-legendary-investors",
+      "title_zh": "10 位传奇投资人的 50 条投资课",
+      "title_en": "50 lessons from 10 legendary investors",
+      "category": "投资与商业",
+      "category_en": "Investing & Business",
+      "topic": "投资思维与流派",
+      "topic_en": "Investing & Mental Models",
+      "tags": [
+        "投资",
+        "价值投资",
+        "指数投资",
+        "宏观与周期",
+        "思维模型"
+      ],
+      "summary_zh": "10 页复古报刊风长图，系统拆解沃伦·巴菲特、查理·芒格、本杰明·格雷厄姆、彼得·林奇、约翰·博格、霍华德·马克斯、瑞·达利欧、斯坦利·德鲁肯米勒、迈克尔·伯里与比尔·阿克曼 10 位传奇投资人的核心理念、历史战绩、可复制性与 50 条实战法则（每条配简明示意图），涵盖价值投资、成长股、指数基金、周期管理、宏观流动性、逆向做空与集中持股。",
+      "summary_en": "A 10-page editorial guide distilling 50 core lessons from 10 legendary investors—Warren Buffett, Charlie Munger, Benjamin Graham, Peter Lynch, Jack Bogle, Howard Marks, Ray Dalio, Stanley Druckenmiller, Michael Burry, and Bill Ackman—complete with key track records, replicability ratings, and 50 visual mini-diagrams spanning value, growth, indexing, cycles, macro, contrarian, and concentrated investing.",
+      "topics": [
+        "第 1 页：沃伦·巴菲特（价值投资 · 01–05）",
+        "第 2 页：查理·芒格（思维模型 · 06–10）",
+        "第 3 页：本杰明·格雷厄姆（价值投资 · 11–15）",
+        "第 4 页：彼得·林奇（成长投资 · 16–20）",
+        "第 5 页：约翰·博格（指数投资 · 21–25）",
+        "第 6 页：霍华德·马克斯（风险与周期 · 26–30）",
+        "第 7 页：瑞·达利欧（宏观投资 · 31–35）",
+        "第 8 页：斯坦利·德鲁肯米勒（宏观投资 · 36–40）",
+        "第 9 页：迈克尔·伯里（逆向投资 · 41–45）",
+        "第 10 页：比尔·阿克曼（集中持股 · 46–50）"
+      ],
+      "topics_en": [
+        "Page 1: Warren Buffett (Value · 01–05)",
+        "Page 2: Charlie Munger (Mental Models · 06–10)",
+        "Page 3: Benjamin Graham (Value · 11–15)",
+        "Page 4: Peter Lynch (Growth · 16–20)",
+        "Page 5: Jack Bogle (Indexing · 21–25)",
+        "Page 6: Howard Marks (Risk & Cycles · 26–30)",
+        "Page 7: Ray Dalio (Macro · 31–35)",
+        "Page 8: Stanley Druckenmiller (Macro · 36–40)",
+        "Page 9: Michael Burry (Contrarian · 41–45)",
+        "Page 10: Bill Ackman (Concentrated · 46–50)"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/JasonL_Capital/status/2135365406139535733",
+      "original_date": "2026-12-22T21:22:40+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2135570985029914815",
+      "mai_published_at": "2026-12-23",
+      "images": {
+        "cover": "images/jasonl-capital-50-lessons-10-legendary-investors/cover.webp",
+        "pages": [
+          "images/jasonl-capital-50-lessons-10-legendary-investors/p01.webp",
+          "images/jasonl-capital-50-lessons-10-legendary-investors/p02.webp",
+          "images/jasonl-capital-50-lessons-10-legendary-investors/p03.webp",
+          "images/jasonl-capital-50-lessons-10-legendary-investors/p04.webp",
+          "images/jasonl-capital-50-lessons-10-legendary-investors/p05.webp",
+          "images/jasonl-capital-50-lessons-10-legendary-investors/p06.webp",
+          "images/jasonl-capital-50-lessons-10-legendary-investors/p07.webp",
+          "images/jasonl-capital-50-lessons-10-legendary-investors/p08.webp",
+          "images/jasonl-capital-50-lessons-10-legendary-investors/p09.webp",
+          "images/jasonl-capital-50-lessons-10-legendary-investors/p10.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/jasonl-capital-50-lessons-10-legendary-investors/cover.webp",
+        "pages": [
+          "images-en/jasonl-capital-50-lessons-10-legendary-investors/p01.webp",
+          "images-en/jasonl-capital-50-lessons-10-legendary-investors/p02.webp",
+          "images-en/jasonl-capital-50-lessons-10-legendary-investors/p03.webp",
+          "images-en/jasonl-capital-50-lessons-10-legendary-investors/p04.webp",
+          "images-en/jasonl-capital-50-lessons-10-legendary-investors/p05.webp",
+          "images-en/jasonl-capital-50-lessons-10-legendary-investors/p06.webp",
+          "images-en/jasonl-capital-50-lessons-10-legendary-investors/p07.webp",
+          "images-en/jasonl-capital-50-lessons-10-legendary-investors/p08.webp",
+          "images-en/jasonl-capital-50-lessons-10-legendary-investors/p09.webp",
+          "images-en/jasonl-capital-50-lessons-10-legendary-investors/p10.webp"
+        ]
+      },
+      "author": {
+        "name": "Jason Luongo",
+        "handle": "@JasonL_Capital",
+        "url": "https://x.com/JasonL_Capital"
+      },
+      "source_metrics": {
+        "views": 98188,
+        "reposts": 509,
+        "bookmarks": 2011,
+        "likes": 1921,
+        "replies": 25,
+        "quotes": 28,
+        "source_created_at": "2026-12-22T13:22:40.000Z",
+        "checked_at": "2026-12-23T09:57:00+08:00"
+      }
+    },
+    {
       "slug": "milliemarconnni-atomic-habits-with-ai",
       "title_zh": "如何用 Atomic Habits 搭配 AI 养成好习惯",
       "title_en": "How to use Atomic Habits with AI to build habits that actually stick",
