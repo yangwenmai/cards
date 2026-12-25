@@ -9,6 +9,82 @@
   },
   "series": [
     {
+      "slug": "huxlab-claude-code-2026",
+      "title_zh": "Boris Cherny 如何使用 Claude Code",
+      "title_en": "How Boris Cherny Uses Claude Code",
+      "category": "AI 与 Agent",
+      "category_en": "AI & Agents",
+      "topic": "Claude Code 工作流",
+      "topic_en": "Claude Code Workflow",
+      "tags": [
+        "Claude Code",
+        "AI 编程",
+        "Agent 工作流",
+        "工程实践",
+        "MCP"
+      ],
+      "summary_zh": "6 页杂志风中文图卡，系统整理 Claude Code 创造者 Boris Cherny 2026 年最新的 12 条实战工作流：从桌面端 Projects 与云端长任务、Auto Mode 权限分层、verify 端到端测试 skill，到定时维护、结果导向提示词、MCP 工具接入、团队原则文档、PR 自动审查与量化性能目标、可视化代码走查和放大任务粒度。",
+      "summary_en": "A 6-page editorial guide distilling Claude Code creator Boris Cherny's 2026 workflow into 12 practical sections: Projects and cloud runs, Auto Mode and permission rules, end-to-end verify skills, scheduled upkeep, outcome-driven prompts, MCP tool integrations, team principles docs, PR review to merge, measurable speed targets, visual walkthroughs, and larger task scoping.",
+      "topics": [
+        "第 1 页：从 Project 开始 · 把长任务搬到云端（01–02）",
+        "第 2 页：让 Auto Mode 先把关 · 给 Claude 一套真实测试（03–04）",
+        "第 3 页：把日常维护排进定时任务 · 描述结果，而不是写死步骤（05–06）",
+        "第 4 页：接上你平时在用的工具 · 把团队原则写下来（07–08）",
+        "第 5 页：让 PR 一路走到合并 · 给提速定一个量化目标（09–10）",
+        "第 6 页：让它做一份可视化走查 · 把任务放大一档再交出去（11–12）"
+      ],
+      "topics_en": [
+        "Page 1: Start With a Project · Move Long Runs to the Cloud (01–02)",
+        "Page 2: Let Auto Mode Take a Look · Give Claude a Real Test (03–04)",
+        "Page 3: Put Upkeep on a Schedule · Describe the Outcome (05–06)",
+        "Page 4: Connect the Tools You Use · Write Down Your Principles (07–08)",
+        "Page 5: Follow a PR Through to Merge · Give Speed a Target (09–10)",
+        "Page 6: Ask for a Visual Walkthrough · Ask for the Bigger Version (11–12)"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/huxlab/status/2136006668387553352",
+      "original_date": "2026-12-24T15:50:49+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2136269254131318833",
+      "mai_published_at": "2026-12-25",
+      "images": {
+        "cover": "images/huxlab-claude-code-2026/cover.webp",
+        "pages": [
+          "images/huxlab-claude-code-2026/p01.webp",
+          "images/huxlab-claude-code-2026/p02.webp",
+          "images/huxlab-claude-code-2026/p03.webp",
+          "images/huxlab-claude-code-2026/p04.webp",
+          "images/huxlab-claude-code-2026/p05.webp",
+          "images/huxlab-claude-code-2026/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/huxlab-claude-code-2026/cover.webp",
+        "pages": [
+          "images-en/huxlab-claude-code-2026/p01.webp",
+          "images-en/huxlab-claude-code-2026/p02.webp",
+          "images-en/huxlab-claude-code-2026/p03.webp",
+          "images-en/huxlab-claude-code-2026/p04.webp",
+          "images-en/huxlab-claude-code-2026/p05.webp",
+          "images-en/huxlab-claude-code-2026/p06.webp"
+        ]
+      },
+      "author": {
+        "name": "Hux",
+        "handle": "@huxlab",
+        "url": "https://x.com/huxlab"
+      },
+      "source_metrics": {
+        "views": 15706,
+        "reposts": 15,
+        "bookmarks": 170,
+        "likes": 81,
+        "replies": 3,
+        "quotes": 0,
+        "source_created_at": "2026-12-24T07:50:49.000Z",
+        "checked_at": "2026-12-25T09:10:00+08:00"
+      }
+    },
+    {
       "slug": "jasonl-capital-50-lessons-10-legendary-investors",
       "title_zh": "10 位传奇投资人的 50 条投资课",
       "title_en": "50 lessons from 10 legendary investors",
