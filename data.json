@@ -9,6 +9,748 @@
   },
   "series": [
     {
+      "slug": "paulklayvc-80-lessons-ai-researchers",
+      "title_zh": "顶尖 AI 研究者的 80 条经验",
+      "title_en": "80 lessons from the best AI researchers",
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI",
+        "Agent",
+        "提示词",
+        "AI 研究",
+        "评估",
+        "成本优化"
+      ],
+      "summary_zh": "18 页图卡，每页介绍一位 AI 研究者，共整理 80 条经验，涉及提示词与写作、研究与数据、设计与产品、编程与学习、团队协作，以及成本与自动化。",
+      "summary_en": "An 18-page collection of 80 lessons from 18 AI researchers, covering prompting and writing, research and data, design and product, coding and learning, team operations, and cost and automation.",
+      "topics": [
+        "第 1 页：Amanda Askell · 提示词与写作",
+        "第 2 页：Andrej Karpathy · 提示词与写作",
+        "第 3 页：Ethan Mollick · 提示词与写作",
+        "第 4 页：Percy Liang · 研究与数据",
+        "第 5 页：Griffin Adams · 研究与数据",
+        "第 6 页：Chenglong Wang · 研究与数据",
+        "第 7 页：Prithvi Rajasekaran · 设计与产品",
+        "第 8 页：Lvmin Zhang · 设计与产品",
+        "第 9 页：Fabrizio Dell’Acqua · 设计与产品",
+        "第 10 页：Sebastian Raschka · 编程与学习",
+        "第 11 页：Judy Hanwen Shen · 编程与学习",
+        "第 12 页：Nicholas Carlini · 编程与学习",
+        "第 13 页：Danielle Li · 团队协作",
+        "第 14 页：Andrew Ng · 团队协作",
+        "第 15 页：Barry Zhang · 团队协作",
+        "第 16 页：Lingjiao Chen · 成本与自动化",
+        "第 17 页：Yichao “Peak” Ji · 成本与自动化",
+        "第 18 页：Omar Khattab · 成本与自动化"
+      ],
+      "topics_en": [
+        "Page 1: Amanda Askell · Prompting & Writing",
+        "Page 2: Andrej Karpathy · Prompting & Writing",
+        "Page 3: Ethan Mollick · Prompting & Writing",
+        "Page 4: Percy Liang · Research & Data",
+        "Page 5: Griffin Adams · Research & Data",
+        "Page 6: Chenglong Wang · Research & Data",
+        "Page 7: Prithvi Rajasekaran · Design & Product",
+        "Page 8: Lvmin Zhang · Design & Product",
+        "Page 9: Fabrizio Dell’Acqua · Design & Product",
+        "Page 10: Sebastian Raschka · Coding & Learning",
+        "Page 11: Judy Hanwen Shen · Coding & Learning",
+        "Page 12: Nicholas Carlini · Coding & Learning",
+        "Page 13: Danielle Li · Team Operations",
+        "Page 14: Andrew Ng · Team Operations",
+        "Page 15: Barry Zhang · Team Operations",
+        "Page 16: Lingjiao Chen · Cost & Automation",
+        "Page 17: Yichao “Peak” Ji · Cost & Automation",
+        "Page 18: Omar Khattab · Cost & Automation"
+      ],
+      "pages": 18,
+      "original_url": "https://x.com/PaulKlayVC/status/2136072509283828148",
+      "original_date": "2026-12-24T20:12:27+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/paulklayvc-80-lessons-ai-researchers/cover.webp",
+        "pages": [
+          "images/paulklayvc-80-lessons-ai-researchers/p01.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p02.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p03.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p04.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p05.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p06.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p07.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p08.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p09.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p10.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p11.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p12.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p13.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p14.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p15.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p16.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p17.webp",
+          "images/paulklayvc-80-lessons-ai-researchers/p18.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/paulklayvc-80-lessons-ai-researchers/cover.webp",
+        "pages": [
+          "images-en/paulklayvc-80-lessons-ai-researchers/p01.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p02.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p03.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p04.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p05.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p06.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p07.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p08.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p09.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p10.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p11.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p12.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p13.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p14.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p15.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p16.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p17.webp",
+          "images-en/paulklayvc-80-lessons-ai-researchers/p18.webp"
+        ]
+      },
+      "author": {
+        "name": "Paul Klay",
+        "handle": "@PaulKlayVC",
+        "url": "https://x.com/PaulKlayVC"
+      },
+      "source_metrics": {
+        "views": 19019,
+        "reposts": 62,
+        "bookmarks": 478,
+        "likes": 351,
+        "replies": 16,
+        "quotes": 1,
+        "source_created_at": "2026-12-24T12:12:27.000Z",
+        "checked_at": "2026-12-28T08:35:00+08:00"
+      }
+    },
+    {
+      "slug": "rayfromzero-buffett-candy-pricing",
+      "title_zh": "巴菲特如何把糖果卖出高价",
+      "title_en": "How Warren Buffett made people pay more for candy",
+      "category": "投资与商业",
+      "category_en": "Investing & Business",
+      "topic": "投资思维与流派",
+      "topic_en": "Investing & Mental Models",
+      "tags": [
+        "投资与商业",
+        "巴菲特",
+        "See’s Candies",
+        "品牌",
+        "定价"
+      ],
+      "summary_zh": "8 页图卡，从巴菲特 1972 年写给 See’s Candies 负责人的信出发，讲陈列环境、品牌故事、限量供应和涨价时机如何影响定价，并以视频剪辑为例说明如何用到自己的工作上。最后一页附自查问题和 AI 提示词。",
+      "summary_en": "Eight pages based on Buffett’s 1972 letter to the boss of See’s Candies, covering retail surroundings, brand stories, limited availability, and the timing of price increases, with a video-editing example. The last page includes a checklist and an AI prompt.",
+      "topics": [
+        "第 1 页：沃伦·巴菲特如何让人们花更多钱买糖果",
+        "第 2 页：他去店里看了看",
+        "第 3 页：人们先看货架",
+        "第 4 页：99% 在于怎么讲",
+        "第 5 页：让它不容易买到",
+        "第 6 页：12 月 26 日涨价",
+        "第 7 页：用到你自己的工作上",
+        "第 8 页：检查你自己的货架"
+      ],
+      "topics_en": [
+        "Page 1: How Warren Buffett made people pay more for candy",
+        "Page 2: He went to look",
+        "Page 3: People judge the shelf first",
+        "Page 4: 99% is in the telling",
+        "Page 5: Make it hard to get",
+        "Page 6: Raise it on December 26",
+        "Page 7: Do it with your own work",
+        "Page 8: Check your own shelf"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/RayFromZero/status/2136927339393191978",
+      "original_date": "2026-12-27T04:49:14+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/rayfromzero-buffett-candy-pricing/cover.webp",
+        "pages": [
+          "images/rayfromzero-buffett-candy-pricing/p01.webp",
+          "images/rayfromzero-buffett-candy-pricing/p02.webp",
+          "images/rayfromzero-buffett-candy-pricing/p03.webp",
+          "images/rayfromzero-buffett-candy-pricing/p04.webp",
+          "images/rayfromzero-buffett-candy-pricing/p05.webp",
+          "images/rayfromzero-buffett-candy-pricing/p06.webp",
+          "images/rayfromzero-buffett-candy-pricing/p07.webp",
+          "images/rayfromzero-buffett-candy-pricing/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/rayfromzero-buffett-candy-pricing/cover.webp",
+        "pages": [
+          "images-en/rayfromzero-buffett-candy-pricing/p01.webp",
+          "images-en/rayfromzero-buffett-candy-pricing/p02.webp",
+          "images-en/rayfromzero-buffett-candy-pricing/p03.webp",
+          "images-en/rayfromzero-buffett-candy-pricing/p04.webp",
+          "images-en/rayfromzero-buffett-candy-pricing/p05.webp",
+          "images-en/rayfromzero-buffett-candy-pricing/p06.webp",
+          "images-en/rayfromzero-buffett-candy-pricing/p07.webp",
+          "images-en/rayfromzero-buffett-candy-pricing/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "Ray",
+        "handle": "@RayFromZero",
+        "url": "https://x.com/RayFromZero"
+      },
+      "source_metrics": {
+        "views": 4339,
+        "reposts": 13,
+        "bookmarks": 63,
+        "likes": 62,
+        "replies": 3,
+        "quotes": 1,
+        "source_created_at": "2026-12-26T20:49:14.000Z",
+        "checked_at": "2026-12-28T08:38:52+08:00"
+      }
+    },
+    {
+      "slug": "charureadss-10-economics-books-2027",
+      "title_zh": "2027 年按顺序阅读的 10 本经济学书",
+      "title_en": "The 10 Best Economy Books to Read in 2027",
+      "category": "投资与商业",
+      "category_en": "Investing & Business",
+      "topic": "经济学",
+      "topic_en": "Economics",
+      "tags": [
+        "经济学",
+        "书单",
+        "阅读",
+        "2027"
+      ],
+      "summary_zh": "7 页经济学阅读指南，按市场、货币与危机、增长与国家、经济与个人四个阶段排列 10 本书，介绍每本书的核心观点、适合的读者、读后行动和局限，并附全年阅读计划。",
+      "summary_en": "A seven-page economics reading guide that orders ten books across four stages: markets, money and crises, growth and nations, and the economy and you. Each book includes its key ideas, intended readers, an action to take, and its limitations, followed by a year-long reading plan.",
+      "topics": [
+        "第 1 页：选书标准与阅读顺序",
+        "第 2 页：《卧底经济学》与《魔鬼经济学》",
+        "第 3 页：《一课经济学》与《大空头》",
+        "第 4 页：《债：第一个 5000 年》与《国富论》",
+        "第 5 页：《国家为什么会失败》与《21 世纪资本论》",
+        "第 6 页：《好的经济学》与《甜甜圈经济学》",
+        "第 7 页：全书要点汇总与 2027 年阅读计划"
+      ],
+      "topics_en": [
+        "Page 1: How the books were picked and reading order",
+        "Page 2: The Undercover Economist and Freakonomics",
+        "Page 3: Economics in One Lesson and The Big Short",
+        "Page 4: Debt: The First 5,000 Years and The Wealth of Nations",
+        "Page 5: Why Nations Fail and Capital in the Twenty-First Century",
+        "Page 6: Good Economics for Hard Times and Doughnut Economics",
+        "Page 7: Summary and 2027 reading plan"
+      ],
+      "pages": 7,
+      "original_url": "https://x.com/charureadss/status/2135468182643380365",
+      "original_date": "2026-12-23T04:11:04+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/charureadss-10-economics-books-2027/cover.webp",
+        "pages": [
+          "images/charureadss-10-economics-books-2027/p01.webp",
+          "images/charureadss-10-economics-books-2027/p02.webp",
+          "images/charureadss-10-economics-books-2027/p03.webp",
+          "images/charureadss-10-economics-books-2027/p04.webp",
+          "images/charureadss-10-economics-books-2027/p05.webp",
+          "images/charureadss-10-economics-books-2027/p06.webp",
+          "images/charureadss-10-economics-books-2027/p07.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/charureadss-10-economics-books-2027/cover.webp",
+        "pages": [
+          "images-en/charureadss-10-economics-books-2027/p01.webp",
+          "images-en/charureadss-10-economics-books-2027/p02.webp",
+          "images-en/charureadss-10-economics-books-2027/p03.webp",
+          "images-en/charureadss-10-economics-books-2027/p04.webp",
+          "images-en/charureadss-10-economics-books-2027/p05.webp",
+          "images-en/charureadss-10-economics-books-2027/p06.webp",
+          "images-en/charureadss-10-economics-books-2027/p07.webp"
+        ]
+      },
+      "author": {
+        "name": "charu",
+        "handle": "@charureadss",
+        "url": "https://x.com/charureadss"
+      },
+      "source_metrics": {
+        "views": 21843,
+        "reposts": 140,
+        "bookmarks": 573,
+        "likes": 696,
+        "replies": 0,
+        "quotes": 5,
+        "source_created_at": "2026-12-22T20:11:04.000Z",
+        "checked_at": "2026-12-28T08:39:05+08:00"
+      }
+    },
+    {
+      "slug": "charureadss-why-never-finish-books",
+      "title_zh": "为什么总是读不完书",
+      "title_en": "Why You Never Finish Books",
+      "category": "其他",
+      "category_en": "Other",
+      "topic": "阅读与写作",
+      "topic_en": "Reading & Writing",
+      "tags": [
+        "阅读",
+        "阅读习惯",
+        "注意力",
+        "学习方法"
+      ],
+      "summary_zh": "8 页图卡介绍读不完书的 10 个原因及对应解法，并附上 7 天阅读计划、开始下一本书前的检查清单和参考来源。",
+      "summary_en": "An eight-page guide to ten reasons people leave books unfinished and how to address them, with a seven-day reading plan, a checklist for starting the next book, and sources.",
+      "topics": [
+        "第 1 页：为什么你总是读不完一本书",
+        "第 2 页：选择太多，难度太高",
+        "第 3 页：空闲时间不会自己出现",
+        "第 4 页：你读书，读给了错的人看",
+        "第 5 页：难读的章节并不意味着结束",
+        "第 6 页：读得慢不等于停滞不前",
+        "第 7 页：7 天读完一本书的方案",
+        "第 8 页：坚持读完书的检查清单"
+      ],
+      "topics_en": [
+        "Page 1: Why You Never Finish Books",
+        "Page 2: Too much choice, too steep a climb",
+        "Page 3: Free time never arrives on its own",
+        "Page 4: Reading for the wrong reader",
+        "Page 5: The hard chapter is not the end",
+        "Page 6: Slow is not the same as stuck",
+        "Page 7: The 7-day finish protocol",
+        "Page 8: A finisher’s checklist"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/charureadss/status/2136375755982676071",
+      "original_date": "2026-12-25T16:17:26+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/charureadss-why-never-finish-books/cover.webp",
+        "pages": [
+          "images/charureadss-why-never-finish-books/p01.webp",
+          "images/charureadss-why-never-finish-books/p02.webp",
+          "images/charureadss-why-never-finish-books/p03.webp",
+          "images/charureadss-why-never-finish-books/p04.webp",
+          "images/charureadss-why-never-finish-books/p05.webp",
+          "images/charureadss-why-never-finish-books/p06.webp",
+          "images/charureadss-why-never-finish-books/p07.webp",
+          "images/charureadss-why-never-finish-books/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/charureadss-why-never-finish-books/cover.webp",
+        "pages": [
+          "images-en/charureadss-why-never-finish-books/p01.webp",
+          "images-en/charureadss-why-never-finish-books/p02.webp",
+          "images-en/charureadss-why-never-finish-books/p03.webp",
+          "images-en/charureadss-why-never-finish-books/p04.webp",
+          "images-en/charureadss-why-never-finish-books/p05.webp",
+          "images-en/charureadss-why-never-finish-books/p06.webp",
+          "images-en/charureadss-why-never-finish-books/p07.webp",
+          "images-en/charureadss-why-never-finish-books/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "charu",
+        "handle": "@charureadss",
+        "url": "https://x.com/charureadss"
+      },
+      "source_metrics": {
+        "views": 1150,
+        "reposts": 2,
+        "bookmarks": 19,
+        "likes": 21,
+        "replies": 0,
+        "quotes": 0,
+        "source_created_at": "2026-12-25T08:17:26.000Z",
+        "checked_at": "2026-12-28T08:42:00+08:00"
+      }
+    },
+    {
+      "slug": "charureadss-attention-in-8-pages",
+      "title_zh": "8 页解释注意力",
+      "title_en": "Attention Explained in 8 Pages",
+      "category": "个人成长",
+      "category_en": "Personal Growth",
+      "topic": "习惯与效率",
+      "topic_en": "Habits & Productivity",
+      "tags": [
+        "注意力",
+        "专注",
+        "深度工作",
+        "习惯与效率"
+      ],
+      "summary_zh": "用 8 页和十六个观点解释注意力如何选择信息、为何会被夺走，以及切换任务的代价，并介绍如何通过环境设计、深度工作、休息和日常练习保护注意力。",
+      "summary_en": "Eight pages and sixteen ideas explain how attention selects information, why it gets captured, and what switching costs, followed by ways to protect attention through environment design, deep work, rest, and daily practice.",
+      "topics": [
+        "第 1 页：注意力是什么",
+        "第 2 页：选择性注意与聚光灯的局限",
+        "第 3 页：持续性注意与分配性注意",
+        "第 4 页：注意力残留、显著性与工作记忆",
+        "第 5 页：工作记忆、走神与心流",
+        "第 6 页：环境设计、手机与通知",
+        "第 7 页：深度工作、注意力训练与休息",
+        "第 8 页：休息与一套实用的操作步骤"
+      ],
+      "topics_en": [
+        "Page 1: What attention is",
+        "Page 2: Selective attention and the limits of the spotlight",
+        "Page 3: Sustained and divided attention",
+        "Page 4: Attention residue, salience, and working memory",
+        "Page 5: Working memory, mind-wandering, and flow",
+        "Page 6: Designing the environment, phones, and notifications",
+        "Page 7: Deep work, training attention, and rest",
+        "Page 8: Rest and a practical protocol"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/charureadss/status/2135850433482732016",
+      "original_date": "2026-12-24T05:30:00+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/charureadss-attention-in-8-pages/cover.webp",
+        "pages": [
+          "images/charureadss-attention-in-8-pages/p01.webp",
+          "images/charureadss-attention-in-8-pages/p02.webp",
+          "images/charureadss-attention-in-8-pages/p03.webp",
+          "images/charureadss-attention-in-8-pages/p04.webp",
+          "images/charureadss-attention-in-8-pages/p05.webp",
+          "images/charureadss-attention-in-8-pages/p06.webp",
+          "images/charureadss-attention-in-8-pages/p07.webp",
+          "images/charureadss-attention-in-8-pages/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/charureadss-attention-in-8-pages/cover.webp",
+        "pages": [
+          "images-en/charureadss-attention-in-8-pages/p01.webp",
+          "images-en/charureadss-attention-in-8-pages/p02.webp",
+          "images-en/charureadss-attention-in-8-pages/p03.webp",
+          "images-en/charureadss-attention-in-8-pages/p04.webp",
+          "images-en/charureadss-attention-in-8-pages/p05.webp",
+          "images-en/charureadss-attention-in-8-pages/p06.webp",
+          "images-en/charureadss-attention-in-8-pages/p07.webp",
+          "images-en/charureadss-attention-in-8-pages/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "charu",
+        "handle": "@charureadss",
+        "url": "https://x.com/charureadss"
+      },
+      "source_metrics": {
+        "views": 3123,
+        "reposts": 30,
+        "bookmarks": 122,
+        "likes": 189,
+        "replies": 0,
+        "quotes": 0,
+        "source_created_at": "2026-12-23T21:30:00.000Z",
+        "checked_at": "2026-12-28T08:45:00+08:00"
+      }
+    },
+    {
+      "slug": "rayfromzero-musk-learn-anything",
+      "title_zh": "马斯克如何学习任何东西",
+      "title_en": "How Elon Musk learns anything",
+      "category": "其他",
+      "category_en": "Other",
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "马斯克",
+        "学习方法",
+        "知识树"
+      ],
+      "summary_zh": "9 页图卡，用树的比喻讲解马斯克的学习方法：先掌握核心概念，再拆分主题，最后学习细节，并介绍寻找学习动机、广泛阅读、向专家请教和获取反馈的做法。附 AI 提示词和 7 天练习计划。",
+      "summary_en": "Nine pages on Elon Musk’s approach to learning, using the metaphor of a tree: learn the core ideas first, split the subject into parts, and save details for last. Covers motivation, wide reading, learning from experts, and getting feedback, with AI prompts and a seven-day plan.",
+      "topics": [
+        "第 1 页：马斯克如何学习任何东西",
+        "第 2 页：树干",
+        "第 3 页：树枝",
+        "第 4 页：树叶",
+        "第 5 页：树根",
+        "第 6 页：土壤",
+        "第 7 页：太阳",
+        "第 8 页：修剪",
+        "第 9 页：你的前 7 天"
+      ],
+      "topics_en": [
+        "Page 1: How Elon Musk learns anything",
+        "Page 2: The Trunk",
+        "Page 3: The Branches",
+        "Page 4: The Leaves",
+        "Page 5: The Roots",
+        "Page 6: The Soil",
+        "Page 7: The Sun",
+        "Page 8: The Pruning",
+        "Page 9: Your First 7 Days"
+      ],
+      "pages": 9,
+      "original_url": "https://x.com/RayFromZero/status/2136140511828222194",
+      "original_date": "2026-12-25T00:42:40+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2137354324300685498",
+      "mai_published_at": "2026-12-28",
+      "images": {
+        "cover": "images/rayfromzero-musk-learn-anything/cover.webp",
+        "pages": [
+          "images/rayfromzero-musk-learn-anything/p01.webp",
+          "images/rayfromzero-musk-learn-anything/p02.webp",
+          "images/rayfromzero-musk-learn-anything/p03.webp",
+          "images/rayfromzero-musk-learn-anything/p04.webp",
+          "images/rayfromzero-musk-learn-anything/p05.webp",
+          "images/rayfromzero-musk-learn-anything/p06.webp",
+          "images/rayfromzero-musk-learn-anything/p07.webp",
+          "images/rayfromzero-musk-learn-anything/p08.webp",
+          "images/rayfromzero-musk-learn-anything/p09.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/rayfromzero-musk-learn-anything/cover.webp",
+        "pages": [
+          "images-en/rayfromzero-musk-learn-anything/p01.webp",
+          "images-en/rayfromzero-musk-learn-anything/p02.webp",
+          "images-en/rayfromzero-musk-learn-anything/p03.webp",
+          "images-en/rayfromzero-musk-learn-anything/p04.webp",
+          "images-en/rayfromzero-musk-learn-anything/p05.webp",
+          "images-en/rayfromzero-musk-learn-anything/p06.webp",
+          "images-en/rayfromzero-musk-learn-anything/p07.webp",
+          "images-en/rayfromzero-musk-learn-anything/p08.webp",
+          "images-en/rayfromzero-musk-learn-anything/p09.webp"
+        ]
+      },
+      "author": {
+        "name": "Ray",
+        "handle": "@RayFromZero",
+        "url": "https://x.com/RayFromZero"
+      },
+      "source_metrics": {
+        "views": 201812,
+        "reposts": 605,
+        "bookmarks": 5500,
+        "likes": 3713,
+        "replies": 50,
+        "quotes": 17,
+        "source_created_at": "2026-12-24T16:42:40.000Z",
+        "checked_at": "2026-12-28T08:48:51+08:00"
+      }
+    },
+    {
+      "slug": "alex-prompter-ai-film-director",
+      "title_zh": "如何成为 AI 电影导演",
+      "title_en": "How to Become an AI Film Director",
+      "category": "AI 与 Agent",
+      "category_en": "AI & Agents",
+      "topic": "AI 视频创作",
+      "topic_en": "AI Video Creation",
+      "tags": [
+        "AI 电影",
+        "AI 视频",
+        "分镜",
+        "提示词",
+        "视频剪辑",
+        "Google Flow"
+      ],
+      "summary_zh": "12 页图卡以一家虚构面包店的 30 秒广告为例，讲解如何在笔记本电脑上用 AI 制作影片，涵盖故事构思、分镜、角色设计、镜头提示词、运镜、选片、声音和剪辑，并附上前 30 天的练习计划。",
+      "summary_en": "A twelve-page guide to making films with AI on a laptop, using a 30-second ad for a made-up bakery. It covers story, storyboards, character design, shot prompts, camera movement, selecting takes, sound, and editing, and ends with a plan for the first 30 days.",
+      "topics": [
+        "第 1 页：如何成为 AI 电影导演",
+        "第 2 页：AI 电影导演做什么",
+        "第 3 页：从一句话开始",
+        "第 4 页：把它拆成六个画格",
+        "第 5 页：选择镜头离主体有多近",
+        "第 6 页：角色只需设计一次",
+        "第 7 页：为一个镜头写提示词",
+        "第 8 页：每次运镜都要有理由",
+        "第 9 页：多次生成，选出最好的一条",
+        "第 10 页：为影片配上声音",
+        "第 11 页：把片段剪接起来",
+        "第 12 页：你的前 30 天"
+      ],
+      "topics_en": [
+        "Page 1: How to Become an AI Film Director",
+        "Page 2: What an AI film director does",
+        "Page 3: Start with one sentence",
+        "Page 4: Turn it into six boxes",
+        "Page 5: Choose how close we are",
+        "Page 6: Design your character once",
+        "Page 7: Write the prompt for a shot",
+        "Page 8: Move the camera for a reason",
+        "Page 9: Make takes and pick the best",
+        "Page 10: Give it sound",
+        "Page 11: Cut it together",
+        "Page 12: Your first 30 days"
+      ],
+      "pages": 12,
+      "original_url": "https://x.com/alex_prompter/status/2136854654004936947",
+      "original_date": "2026-12-27T00:00:25+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/alex-prompter-ai-film-director/cover.webp",
+        "pages": [
+          "images/alex-prompter-ai-film-director/p01.webp",
+          "images/alex-prompter-ai-film-director/p02.webp",
+          "images/alex-prompter-ai-film-director/p03.webp",
+          "images/alex-prompter-ai-film-director/p04.webp",
+          "images/alex-prompter-ai-film-director/p05.webp",
+          "images/alex-prompter-ai-film-director/p06.webp",
+          "images/alex-prompter-ai-film-director/p07.webp",
+          "images/alex-prompter-ai-film-director/p08.webp",
+          "images/alex-prompter-ai-film-director/p09.webp",
+          "images/alex-prompter-ai-film-director/p10.webp",
+          "images/alex-prompter-ai-film-director/p11.webp",
+          "images/alex-prompter-ai-film-director/p12.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/alex-prompter-ai-film-director/cover.webp",
+        "pages": [
+          "images-en/alex-prompter-ai-film-director/p01.webp",
+          "images-en/alex-prompter-ai-film-director/p02.webp",
+          "images-en/alex-prompter-ai-film-director/p03.webp",
+          "images-en/alex-prompter-ai-film-director/p04.webp",
+          "images-en/alex-prompter-ai-film-director/p05.webp",
+          "images-en/alex-prompter-ai-film-director/p06.webp",
+          "images-en/alex-prompter-ai-film-director/p07.webp",
+          "images-en/alex-prompter-ai-film-director/p08.webp",
+          "images-en/alex-prompter-ai-film-director/p09.webp",
+          "images-en/alex-prompter-ai-film-director/p10.webp",
+          "images-en/alex-prompter-ai-film-director/p11.webp",
+          "images-en/alex-prompter-ai-film-director/p12.webp"
+        ]
+      },
+      "author": {
+        "name": "Alex Prompter",
+        "handle": "@alex_prompter",
+        "url": "https://x.com/alex_prompter"
+      },
+      "source_metrics": {
+        "views": 77576,
+        "reposts": 171,
+        "bookmarks": 2488,
+        "likes": 1317,
+        "replies": 31,
+        "quotes": 12,
+        "source_created_at": "2026-12-26T16:00:25.000Z",
+        "checked_at": "2026-12-28T09:02:21+08:00"
+      }
+    },
+    {
+      "slug": "paulklayvc-top-vcs-fundraising",
+      "title_zh": "顶级 VC 谈融资",
+      "title_en": "how to raise money from top-tier VCs, according to the investors themselves",
+      "category": "其他",
+      "category_en": "Other",
+      "topic": "投资思维与流派",
+      "topic_en": "Investing & Mental Models",
+      "tags": [
+        "创业",
+        "融资",
+        "VC",
+        "创始人",
+        "投资与商业"
+      ],
+      "summary_zh": "12 页中文图卡，整理 General Catalyst、Y Combinator、a16z、Sequoia、Founders Fund 等 12 家投资机构的融资建议，涵盖融资时机与规模、路演材料、寻找领投方、尽职调查、投资条款和调查投资人口碑。",
+      "summary_en": "Twelve pages of fundraising advice from 12 investment firms, including General Catalyst, Y Combinator, a16z, Sequoia and Founders Fund, covering timing and round size, pitch materials, finding a lead, due diligence, term sheets and investor references.",
+      "topics": [
+        "General Catalyst — 何时融资",
+        "Y Combinator — 融资规模",
+        "First Round — 路演演示文稿",
+        "a16z — SaaS 指标",
+        "Pear — 市场规模",
+        "hustle fund — 要发送哪些材料",
+        "Lightspeed — 引荐投资人",
+        "Sequoia — 首次会面",
+        "NextView — 尽职调查",
+        "NFX — 寻找领投方",
+        "Founders Fund — 投资条款清单",
+        "CRV — 调查投资人的口碑"
+      ],
+      "topics_en": [
+        "General Catalyst — When to raise",
+        "Y Combinator — Round size",
+        "First Round — Pitch deck",
+        "a16z — SaaS metrics",
+        "Pear — Market size",
+        "hustle fund — What to send",
+        "Lightspeed — Investor intros",
+        "Sequoia — First meeting",
+        "NextView — Due diligence",
+        "NFX — Finding a lead",
+        "Founders Fund — Term sheets",
+        "CRV — Investor references"
+      ],
+      "pages": 12,
+      "original_url": "https://x.com/PaulKlayVC/status/2136794219121357109",
+      "original_date": "2026-12-26T20:00:16+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/paulklayvc-top-vcs-fundraising/cover.webp",
+        "pages": [
+          "images/paulklayvc-top-vcs-fundraising/p01.webp",
+          "images/paulklayvc-top-vcs-fundraising/p02.webp",
+          "images/paulklayvc-top-vcs-fundraising/p03.webp",
+          "images/paulklayvc-top-vcs-fundraising/p04.webp",
+          "images/paulklayvc-top-vcs-fundraising/p05.webp",
+          "images/paulklayvc-top-vcs-fundraising/p06.webp",
+          "images/paulklayvc-top-vcs-fundraising/p07.webp",
+          "images/paulklayvc-top-vcs-fundraising/p08.webp",
+          "images/paulklayvc-top-vcs-fundraising/p09.webp",
+          "images/paulklayvc-top-vcs-fundraising/p10.webp",
+          "images/paulklayvc-top-vcs-fundraising/p11.webp",
+          "images/paulklayvc-top-vcs-fundraising/p12.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/paulklayvc-top-vcs-fundraising/cover.webp",
+        "pages": [
+          "images-en/paulklayvc-top-vcs-fundraising/p01.webp",
+          "images-en/paulklayvc-top-vcs-fundraising/p02.webp",
+          "images-en/paulklayvc-top-vcs-fundraising/p03.webp",
+          "images-en/paulklayvc-top-vcs-fundraising/p04.webp",
+          "images-en/paulklayvc-top-vcs-fundraising/p05.webp",
+          "images-en/paulklayvc-top-vcs-fundraising/p06.webp",
+          "images-en/paulklayvc-top-vcs-fundraising/p07.webp",
+          "images-en/paulklayvc-top-vcs-fundraising/p08.webp",
+          "images-en/paulklayvc-top-vcs-fundraising/p09.webp",
+          "images-en/paulklayvc-top-vcs-fundraising/p10.webp",
+          "images-en/paulklayvc-top-vcs-fundraising/p11.webp",
+          "images-en/paulklayvc-top-vcs-fundraising/p12.webp"
+        ]
+      },
+      "author": {
+        "name": "Paul Klay",
+        "handle": "@PaulKlayVC",
+        "url": "https://x.com/PaulKlayVC"
+      },
+      "source_metrics": {
+        "views": 48035,
+        "reposts": 61,
+        "bookmarks": 1033,
+        "likes": 600,
+        "replies": 14,
+        "quotes": 7,
+        "source_created_at": "2026-12-26T12:00:16.000Z",
+        "checked_at": "2026-12-28T08:51:00+08:00"
+      }
+    },
+    {
       "slug": "alex-prompter-20-ai-agents-2027",
       "title_zh": "2027 年前值得搭建的 20 个 AI Agent",
       "title_en": "20 AI Agents to Build Before 2027",
