@@ -9,6 +9,720 @@
   },
   "series": [
     {
+      "slug": "alex-prompter-20-ai-agents-2027",
+      "title_zh": "2027 年前值得搭建的 20 个 AI Agent",
+      "title_en": "20 AI Agents to Build Before 2027",
+      "category": "AI 与 Agent",
+      "category_en": "AI & Agents",
+      "topic": "AI Agent 实战",
+      "topic_en": "Practical AI Agents",
+      "tags": [
+        "AI Agent",
+        "提示词",
+        "自动化",
+        "工作效率",
+        "业务流程"
+      ],
+      "summary_zh": "20 页中文图卡，每页介绍一个值得在 2027 年前搭建的 AI Agent，涵盖日常工作、业务增长、思考与学习、内容与应用创作，以及财务、合同和质量控制。每个 Agent 都配有流程图、具体示例、完整提示词、运行时间、连接的数据和需要事先确认的操作。",
+      "summary_en": "A 20-page guide to AI agents to build before 2027, covering daily work, business growth, thinking and learning, content and app creation, finance, contracts, and quality control. Each agent includes a workflow, an example, a full prompt, its schedule, connections, and actions that require approval.",
+      "topics": [
+        "第 1 页：幕僚长",
+        "第 2 页：会议策略师",
+        "第 3 页：承诺追踪员",
+        "第 4 页：流程撰写员",
+        "第 5 页：竞品观察员",
+        "第 6 页：客户倾听者",
+        "第 7 页：潜在客户研究员",
+        "第 8 页：交易教练",
+        "第 9 页：研究分析师",
+        "第 10 页：红队",
+        "第 11 页：决策日志",
+        "第 12 页：私人导师",
+        "第 13 页：内容工作室",
+        "第 14 页：应用构建师",
+        "第 15 页：Agent 教练",
+        "第 16 页：数据分析师",
+        "第 17 页：财务主管",
+        "第 18 页：合同审阅员",
+        "第 19 页：职业发展 Agent",
+        "第 20 页：质量检查员"
+      ],
+      "topics_en": [
+        "Page 1: The Chief of Staff",
+        "Page 2: The Meeting Strategist",
+        "Page 3: The Promise Keeper",
+        "Page 4: The Process Writer",
+        "Page 5: The Competitor Watcher",
+        "Page 6: The Customer Listener",
+        "Page 7: The Lead Researcher",
+        "Page 8: The Deal Coach",
+        "Page 9: The Research Analyst",
+        "Page 10: The Red Team",
+        "Page 11: The Decision Journal",
+        "Page 12: The Private Tutor",
+        "Page 13: The Content Studio",
+        "Page 14: The App Builder",
+        "Page 15: The Agent Coach",
+        "Page 16: The Data Analyst",
+        "Page 17: The Finance Chief",
+        "Page 18: The Contract Reader",
+        "Page 19: The Career Agent",
+        "Page 20: The Quality Controller"
+      ],
+      "pages": 20,
+      "original_url": "https://x.com/alex_prompter/status/2137137752160559386",
+      "original_date": "2026-12-27T18:45:20+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/alex-prompter-20-ai-agents-2027/cover.webp",
+        "pages": [
+          "images/alex-prompter-20-ai-agents-2027/p01.webp",
+          "images/alex-prompter-20-ai-agents-2027/p02.webp",
+          "images/alex-prompter-20-ai-agents-2027/p03.webp",
+          "images/alex-prompter-20-ai-agents-2027/p04.webp",
+          "images/alex-prompter-20-ai-agents-2027/p05.webp",
+          "images/alex-prompter-20-ai-agents-2027/p06.webp",
+          "images/alex-prompter-20-ai-agents-2027/p07.webp",
+          "images/alex-prompter-20-ai-agents-2027/p08.webp",
+          "images/alex-prompter-20-ai-agents-2027/p09.webp",
+          "images/alex-prompter-20-ai-agents-2027/p10.webp",
+          "images/alex-prompter-20-ai-agents-2027/p11.webp",
+          "images/alex-prompter-20-ai-agents-2027/p12.webp",
+          "images/alex-prompter-20-ai-agents-2027/p13.webp",
+          "images/alex-prompter-20-ai-agents-2027/p14.webp",
+          "images/alex-prompter-20-ai-agents-2027/p15.webp",
+          "images/alex-prompter-20-ai-agents-2027/p16.webp",
+          "images/alex-prompter-20-ai-agents-2027/p17.webp",
+          "images/alex-prompter-20-ai-agents-2027/p18.webp",
+          "images/alex-prompter-20-ai-agents-2027/p19.webp",
+          "images/alex-prompter-20-ai-agents-2027/p20.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/alex-prompter-20-ai-agents-2027/cover.webp",
+        "pages": [
+          "images-en/alex-prompter-20-ai-agents-2027/p01.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p02.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p03.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p04.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p05.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p06.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p07.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p08.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p09.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p10.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p11.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p12.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p13.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p14.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p15.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p16.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p17.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p18.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p19.webp",
+          "images-en/alex-prompter-20-ai-agents-2027/p20.webp"
+        ]
+      },
+      "author": {
+        "name": "Alex Prompter",
+        "handle": "@alex_prompter",
+        "url": "https://x.com/alex_prompter"
+      },
+      "source_metrics": {
+        "views": 718742,
+        "reposts": 654,
+        "bookmarks": 13779,
+        "likes": 5860,
+        "replies": 104,
+        "quotes": 23,
+        "source_created_at": "2026-12-27T10:45:20.000Z",
+        "checked_at": "2026-12-28T08:31:00+08:00"
+      }
+    },
+    {
+      "slug": "booknote-munger-25-misjudgment",
+      "title_zh": "查理·芒格：人类误判的 25 个原因",
+      "title_en": "Charlie Munger's 25 Causes of Human Misjudgment",
+      "category": "心理与自我",
+      "category_en": "Psychology & Self",
+      "topic": "思维与决策",
+      "topic_en": "Thinking & Decisions",
+      "tags": [
+        "查理·芒格",
+        "心理倾向",
+        "思维与决策",
+        "穷查理宝典"
+      ],
+      "summary_zh": "8 页中文图卡逐一讲解查理·芒格总结的 25 种导致人类误判的心理倾向，从奖励和惩罚超级反应、好奇心、嫉妒、社会认同到 Lollapalooza 效应，并给出每种倾向的防范规则。",
+      "summary_en": "Eight cards explaining Charlie Munger's 25 psychological tendencies that cause human misjudgment, from reward and punishment superresponse, curiosity, envy and social proof to the Lollapalooza effect, with a rule for guarding against or using each one.",
+      "topics": [
+        "第 1 页：引言 · 奖励和惩罚超级反应倾向（01）",
+        "第 2 页：喜欢/热爱倾向 · 讨厌/憎恨倾向 · 避免怀疑倾向 · 避免不一致倾向（02–05）",
+        "第 3 页：好奇心倾向 · 康德式公平倾向 · 艳羡/嫉妒倾向 · 回馈倾向（06–09）",
+        "第 4 页：受简单联想影响的倾向 · 简单的、避免痛苦的心理否认 · 自视过高的倾向（10–12）",
+        "第 5 页：过度乐观倾向 · 被剥夺超级反应倾向 · 社会认同倾向（13–15）",
+        "第 6 页：对比错误反应倾向 · 压力影响倾向 · 易得性—错误衡量倾向（16–18）",
+        "第 7 页：不用就忘倾向 · 药物错误影响倾向 · 衰老—错误影响倾向 · 权威—错误影响倾向（19–22）",
+        "第 8 页：废话倾向 · 重视理由倾向 · Lollapalooza 倾向（23–25）"
+      ],
+      "topics_en": [
+        "Page 1: Introduction · Reward and Punishment Superresponse (01)",
+        "Page 2: Liking/Loving · Disliking/Hating · Doubt-Avoidance · Inconsistency-Avoidance (02–05)",
+        "Page 3: Curiosity · Kantian Fairness · Envy/Jealousy · Reciprocation (06–09)",
+        "Page 4: Influence-from-Mere-Association · Simple, Pain-Avoiding Psychological Denial · Excessive Self-Regard (10–12)",
+        "Page 5: Overoptimism · Deprival-Superreaction · Social-Proof (13–15)",
+        "Page 6: Contrast-Misreaction · Stress-Influence · Availability-Misweighing (16–18)",
+        "Page 7: Use-It-or-Lose-It · Drug-Misinfluence · Senescence-Misinfluence · Authority-Misinfluence (19–22)",
+        "Page 8: Twaddle · Reason-Respecting · Lollapalooza (23–25)"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/BookNoteApp/status/2135729643013435525",
+      "original_date": "2026-12-23T21:30:01+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/booknote-munger-25-misjudgment/cover.webp",
+        "pages": [
+          "images/booknote-munger-25-misjudgment/p01.webp",
+          "images/booknote-munger-25-misjudgment/p02.webp",
+          "images/booknote-munger-25-misjudgment/p03.webp",
+          "images/booknote-munger-25-misjudgment/p04.webp",
+          "images/booknote-munger-25-misjudgment/p05.webp",
+          "images/booknote-munger-25-misjudgment/p06.webp",
+          "images/booknote-munger-25-misjudgment/p07.webp",
+          "images/booknote-munger-25-misjudgment/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/booknote-munger-25-misjudgment/cover.webp",
+        "pages": [
+          "images-en/booknote-munger-25-misjudgment/p01.webp",
+          "images-en/booknote-munger-25-misjudgment/p02.webp",
+          "images-en/booknote-munger-25-misjudgment/p03.webp",
+          "images-en/booknote-munger-25-misjudgment/p04.webp",
+          "images-en/booknote-munger-25-misjudgment/p05.webp",
+          "images-en/booknote-munger-25-misjudgment/p06.webp",
+          "images-en/booknote-munger-25-misjudgment/p07.webp",
+          "images-en/booknote-munger-25-misjudgment/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "BookNote",
+        "handle": "@BookNoteApp",
+        "url": "https://x.com/BookNoteApp"
+      },
+      "source_metrics": {
+        "views": 99330,
+        "reposts": 355,
+        "bookmarks": 2081,
+        "likes": 1589,
+        "replies": 18,
+        "quotes": 9,
+        "source_created_at": "2026-12-23T13:30:01.000Z",
+        "checked_at": "2026-12-28T08:36:46+08:00"
+      }
+    },
+    {
+      "slug": "charureadss-start-reading-classics",
+      "title_zh": "如何开始阅读文学经典",
+      "title_en": "How to Start Reading Literary Classics",
+      "category": "其他",
+      "category_en": "Other",
+      "topic": "阅读与写作",
+      "topic_en": "Reading & Writing",
+      "tags": [
+        "阅读",
+        "文学",
+        "经典小说",
+        "书单"
+      ],
+      "summary_zh": "6 页文学经典阅读指南，分别为陀思妥耶夫斯基、弗吉尼亚·伍尔夫、简·奥斯汀、托尔斯泰、乔治·奥威尔和阿尔贝·加缪列出 8 本书，共 48 本，并用箭头标出每位作家作品的阅读顺序。",
+      "summary_en": "A six-page guide to literary classics, listing eight books each by Dostoevsky, Virginia Woolf, Jane Austen, Tolstoy, George Orwell, and Albert Camus. Arrows show the reading order for all 48 books.",
+      "topics": [
+        "第 1 页：费奥多尔·陀思妥耶夫斯基",
+        "第 2 页：弗吉尼亚·伍尔夫",
+        "第 3 页：简·奥斯汀",
+        "第 4 页：列夫·托尔斯泰",
+        "第 5 页：乔治·奥威尔",
+        "第 6 页：阿尔贝·加缪"
+      ],
+      "topics_en": [
+        "Page 1: Fyodor Dostoevsky",
+        "Page 2: Virginia Woolf",
+        "Page 3: Jane Austen",
+        "Page 4: Leo Tolstoy",
+        "Page 5: George Orwell",
+        "Page 6: Albert Camus"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/charureadss/status/2136243020437590392",
+      "original_date": "2026-12-25T07:30:00+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/charureadss-start-reading-classics/cover.webp",
+        "pages": [
+          "images/charureadss-start-reading-classics/p01.webp",
+          "images/charureadss-start-reading-classics/p02.webp",
+          "images/charureadss-start-reading-classics/p03.webp",
+          "images/charureadss-start-reading-classics/p04.webp",
+          "images/charureadss-start-reading-classics/p05.webp",
+          "images/charureadss-start-reading-classics/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/charureadss-start-reading-classics/cover.webp",
+        "pages": [
+          "images-en/charureadss-start-reading-classics/p01.webp",
+          "images-en/charureadss-start-reading-classics/p02.webp",
+          "images-en/charureadss-start-reading-classics/p03.webp",
+          "images-en/charureadss-start-reading-classics/p04.webp",
+          "images-en/charureadss-start-reading-classics/p05.webp",
+          "images-en/charureadss-start-reading-classics/p06.webp"
+        ]
+      },
+      "author": {
+        "name": "charu",
+        "handle": "@charureadss",
+        "url": "https://x.com/charureadss"
+      },
+      "source_metrics": {
+        "views": 219146,
+        "reposts": 621,
+        "bookmarks": 4556,
+        "likes": 4907,
+        "replies": 14,
+        "quotes": 75,
+        "source_created_at": "2026-12-24T23:30:00.000Z",
+        "checked_at": "2026-12-28T08:32:58+08:00"
+      }
+    },
+    {
+      "slug": "paulklayvc-founder-exit-payout",
+      "title_zh": "创业公司卖了多少钱，创始人实际拿到多少钱",
+      "title_en": "how much startups sold for vs. how much their founders actually made",
+      "category": "其他",
+      "category_en": "Other",
+      "topic": "投资思维与流派",
+      "topic_en": "Investing & Mental Models",
+      "tags": [
+        "创业",
+        "创始人",
+        "并购",
+        "股权",
+        "投资与商业"
+      ],
+      "summary_zh": "10 页中文图卡，逐页对照 FanDuel、YouTube、WhatsApp、Lucasfilm、Fitbit、Mojang、Tableau、Plenty of Fish、New Relic 和 Mailchimp 的出售价格与创始人所得，并列出收购方、付款方式及创始人数量。",
+      "summary_en": "Ten pages comparing the sale prices of FanDuel, YouTube, WhatsApp, Lucasfilm, Fitbit, Mojang, Tableau, Plenty of Fish, New Relic and Mailchimp with their founders' proceeds, including the buyer, form of payment and number of founders.",
+      "topics": [
+        "FanDuel — 出售给 Paddy Power Betfair，交易金额 $465.5M，创始人所得 $0",
+        "YouTube — 出售给 Google，交易金额 $1.65B，创始人所得 ≈$700M",
+        "WhatsApp — 出售给 Facebook，交易金额 $18.38B，创始人所得 ≈$12B",
+        "Lucasfilm — 出售给 Disney，交易金额 $4.06B，创始人所得 $4.06B",
+        "Fitbit — 出售给 Google，交易金额 $2.1B，创始人所得 $206.8M",
+        "Mojang — 出售给 Microsoft，交易金额 $2.5B，创始人所得 $2.5B",
+        "Tableau — 出售给 Salesforce，交易金额 $14.85B，创始人所得 $1.72B",
+        "Plenty of Fish — 出售给 Match Group，交易金额 $574.1M，创始人所得 $574.1M",
+        "New Relic — 出售给 Francisco Partners & TPG，交易金额 $6.5B，创始人所得 $412M",
+        "Mailchimp — 出售给 Intuit，交易金额 $12B，创始人所得 $12B"
+      ],
+      "topics_en": [
+        "FanDuel — Acquired by Paddy Power Betfair, deal value $465.5M, founder proceeds $0",
+        "YouTube — Acquired by Google, deal value $1.65B, founder proceeds ≈$700M",
+        "WhatsApp — Acquired by Facebook, deal value $18.38B, founder proceeds ≈$12B",
+        "Lucasfilm — Acquired by Disney, deal value $4.06B, founder proceeds $4.06B",
+        "Fitbit — Acquired by Google, deal value $2.1B, founder proceeds $206.8M",
+        "Mojang — Acquired by Microsoft, deal value $2.5B, founder proceeds $2.5B",
+        "Tableau — Acquired by Salesforce, deal value $14.85B, founder proceeds $1.72B",
+        "Plenty of Fish — Acquired by Match Group, deal value $574.1M, founder proceeds $574.1M",
+        "New Relic — Acquired by Francisco Partners & TPG, deal value $6.5B, founder proceeds $412M",
+        "Mailchimp — Acquired by Intuit, deal value $12B, founder proceeds $12B"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/PaulKlayVC/status/2137282300341874864",
+      "original_date": "2026-12-28T04:19:43+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/paulklayvc-founder-exit-payout/cover.webp",
+        "pages": [
+          "images/paulklayvc-founder-exit-payout/p01.webp",
+          "images/paulklayvc-founder-exit-payout/p02.webp",
+          "images/paulklayvc-founder-exit-payout/p03.webp",
+          "images/paulklayvc-founder-exit-payout/p04.webp",
+          "images/paulklayvc-founder-exit-payout/p05.webp",
+          "images/paulklayvc-founder-exit-payout/p06.webp",
+          "images/paulklayvc-founder-exit-payout/p07.webp",
+          "images/paulklayvc-founder-exit-payout/p08.webp",
+          "images/paulklayvc-founder-exit-payout/p09.webp",
+          "images/paulklayvc-founder-exit-payout/p10.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/paulklayvc-founder-exit-payout/cover.webp",
+        "pages": [
+          "images-en/paulklayvc-founder-exit-payout/p01.webp",
+          "images-en/paulklayvc-founder-exit-payout/p02.webp",
+          "images-en/paulklayvc-founder-exit-payout/p03.webp",
+          "images-en/paulklayvc-founder-exit-payout/p04.webp",
+          "images-en/paulklayvc-founder-exit-payout/p05.webp",
+          "images-en/paulklayvc-founder-exit-payout/p06.webp",
+          "images-en/paulklayvc-founder-exit-payout/p07.webp",
+          "images-en/paulklayvc-founder-exit-payout/p08.webp",
+          "images-en/paulklayvc-founder-exit-payout/p09.webp",
+          "images-en/paulklayvc-founder-exit-payout/p10.webp"
+        ]
+      },
+      "author": {
+        "name": "Paul Klay",
+        "handle": "@PaulKlayVC",
+        "url": "https://x.com/PaulKlayVC"
+      },
+      "source_metrics": {
+        "views": 444710,
+        "reposts": 50,
+        "bookmarks": 657,
+        "likes": 1268,
+        "replies": 17,
+        "quotes": 9,
+        "source_created_at": "2026-12-27T20:19:43.000Z",
+        "checked_at": "2026-12-28T08:35:00+08:00"
+      }
+    },
+    {
+      "slug": "vineer-lauren-tan-trust-ai-agents",
+      "title_zh": "Lauren Tan 如何学会信任 AI Agent",
+      "title_en": "How Lauren Tan learned to trust AI Agents",
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程",
+        "Lauren Tan",
+        "AI 编程",
+        "测试与验证"
+      ],
+      "summary_zh": "5 页图卡，介绍 Lauren Tan 如何逐步学会信任 AI Agent：让 Agent 自己打开应用测试、为每个功能提供应用地图、把纠正意见变成能让构建失败的检查、按功能拆分代码，以及随着检查机制完善逐步放手。每页附有可直接交给 Agent 的提示词或说明。",
+      "summary_en": "A 5-page guide to how Lauren Tan gradually learned to trust AI agents: letting agents open and test the app, mapping each feature, turning corrections into checks that fail the build, splitting code into feature folders, and letting go as checks improve. Each page includes a prompt or notes for an agent.",
+      "topics": [
+        "第 1 页：让 Agent 打开你的应用",
+        "第 2 页：给它一张你的应用地图",
+        "第 3 页：把纠正意见变成检查规则",
+        "第 4 页：让最省事的做法就是正确的做法",
+        "第 5 页：一步一步地放手"
+      ],
+      "topics_en": [
+        "Page 1: Let the agent open your app",
+        "Page 2: Give it a map of your app",
+        "Page 3: Turn corrections into checks",
+        "Page 4: Make the easy way the right way",
+        "Page 5: Let go one step at a time"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/vineerpasam/status/2137118256871948438",
+      "original_date": "2026-12-27T17:27:52+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/vineer-lauren-tan-trust-ai-agents/cover.webp",
+        "pages": [
+          "images/vineer-lauren-tan-trust-ai-agents/p01.webp",
+          "images/vineer-lauren-tan-trust-ai-agents/p02.webp",
+          "images/vineer-lauren-tan-trust-ai-agents/p03.webp",
+          "images/vineer-lauren-tan-trust-ai-agents/p04.webp",
+          "images/vineer-lauren-tan-trust-ai-agents/p05.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/vineer-lauren-tan-trust-ai-agents/cover.webp",
+        "pages": [
+          "images-en/vineer-lauren-tan-trust-ai-agents/p01.webp",
+          "images-en/vineer-lauren-tan-trust-ai-agents/p02.webp",
+          "images-en/vineer-lauren-tan-trust-ai-agents/p03.webp",
+          "images-en/vineer-lauren-tan-trust-ai-agents/p04.webp",
+          "images-en/vineer-lauren-tan-trust-ai-agents/p05.webp"
+        ]
+      },
+      "author": {
+        "name": "Vineer Pasam",
+        "handle": "@vineerpasam",
+        "url": "https://x.com/vineerpasam"
+      },
+      "source_metrics": {
+        "views": 891,
+        "reposts": 1,
+        "bookmarks": 20,
+        "likes": 21,
+        "replies": 5,
+        "quotes": 0,
+        "source_created_at": "2026-12-27T09:27:52.000Z",
+        "checked_at": "2026-12-28T08:31:05+08:00"
+      }
+    },
+    {
+      "slug": "booknote-compound-interest-retire-early",
+      "title_zh": "如何利用复利提前退休",
+      "title_en": "How to Use Compounding to Retire Early",
+      "category": "投资与商业",
+      "category_en": "Investing & Business",
+      "topic": "提前退休与复利",
+      "topic_en": "Early Retirement & Compounding",
+      "tags": [
+        "复利",
+        "提前退休",
+        "储蓄率",
+        "退休规划",
+        "个人理财"
+      ],
+      "summary_zh": "8 页中文图卡，以 15 个小节讲解如何利用复利提前退休：储蓄率、收益顺序风险、复合回报率、费用、税收、4% 法则、提取率、养老金过渡资金、房贷、兼职收入，以及退休后头十年的资金安排。",
+      "summary_en": "An 8-page guide in 15 sections on using compounding to retire early, covering saving rates, sequence risk, compound returns, fees, taxes, the 4% rule, withdrawal rates, bridging to a pension, mortgages, part-time income, and the first ten years after stopping work.",
+      "topics": [
+        "第 1 页：收入高低不影响计算结果 · 交叉之年，就是资金翻倍之时（01–02）",
+        "第 2 页：交叉之年（续）· 临近终点时的下跌会让你多工作几年（02–03）",
+        "第 3 页：平均回报率不等于你实际获得的回报 · 费用与税收（04–06）",
+        "第 4 页：税收（续）· 4% 法则实际检验了什么 · 提取率（06–08）",
+        "第 5 页：提取率（续）· 两笔资金 · 有终止日期的债务（08–10）",
+        "第 6 页：债务（续）· 一笔小收入能替代一大笔资金 · 永久性开销（10–12）",
+        "第 7 页：永久性开销（续）· 让投资保持原样 · 再工作一年（12–14）",
+        "第 8 页：再工作一年（续）· 停止工作后的头十年（14–15）"
+      ],
+      "topics_en": [
+        "Page 1: Income Drops Out of the Equation · The Crossover Year Is the Doubling Time (01–02)",
+        "Page 2: The Crossover Year (continued) · A Fall Near the Finish Costs Years (02–03)",
+        "Page 3: The Average Return Is Not What You Get · Fees and Tax (04–06)",
+        "Page 4: Tax (continued) · What the 4% Rule Actually Tested · The Withdrawal Rate (06–08)",
+        "Page 5: The Withdrawal Rate (continued) · Two Pots · Debts With an End Date (08–10)",
+        "Page 6: Debts (continued) · A Small Income Replaces a Large Pot · A Permanent Cost (10–12)",
+        "Page 7: A Permanent Cost (continued) · Leave It Alone · One More Year (12–14)",
+        "Page 8: One More Year (continued) · The First Ten Years After You Stop (14–15)"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/BookNoteApp/status/2137179191279808861",
+      "original_date": "2026-12-27T21:30:00+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/booknote-compound-interest-retire-early/cover.webp",
+        "pages": [
+          "images/booknote-compound-interest-retire-early/p01.webp",
+          "images/booknote-compound-interest-retire-early/p02.webp",
+          "images/booknote-compound-interest-retire-early/p03.webp",
+          "images/booknote-compound-interest-retire-early/p04.webp",
+          "images/booknote-compound-interest-retire-early/p05.webp",
+          "images/booknote-compound-interest-retire-early/p06.webp",
+          "images/booknote-compound-interest-retire-early/p07.webp",
+          "images/booknote-compound-interest-retire-early/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/booknote-compound-interest-retire-early/cover.webp",
+        "pages": [
+          "images-en/booknote-compound-interest-retire-early/p01.webp",
+          "images-en/booknote-compound-interest-retire-early/p02.webp",
+          "images-en/booknote-compound-interest-retire-early/p03.webp",
+          "images-en/booknote-compound-interest-retire-early/p04.webp",
+          "images-en/booknote-compound-interest-retire-early/p05.webp",
+          "images-en/booknote-compound-interest-retire-early/p06.webp",
+          "images-en/booknote-compound-interest-retire-early/p07.webp",
+          "images-en/booknote-compound-interest-retire-early/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "BookNote",
+        "handle": "@BookNoteApp",
+        "url": "https://x.com/BookNoteApp"
+      },
+      "source_metrics": {
+        "views": 50588,
+        "reposts": 160,
+        "bookmarks": 924,
+        "likes": 756,
+        "replies": 7,
+        "quotes": 1,
+        "source_created_at": "2026-12-27T13:30:00.000Z",
+        "checked_at": "2026-12-28T08:37:57+08:00"
+      }
+    },
+    {
+      "slug": "sumitjha-ai-agent-memory",
+      "title_zh": "AI Agent 如何记忆，以及应该忘记什么",
+      "title_en": "How AI Agents Remember and What They Should Forget",
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI Agent",
+        "Agent 记忆",
+        "上下文窗口",
+        "长期记忆",
+        "情景记忆",
+        "语义记忆"
+      ],
+      "summary_zh": "8 页图卡讲解 AI Agent 的短期记忆、长期记忆、情景记忆和语义记忆，介绍记忆的写入、检索、更新与遗忘机制，并附上 8 步设计检查清单。",
+      "summary_en": "An eight-page guide to short-term, long-term, episodic, and semantic memory in AI agents, covering how memories are written, retrieved, updated, and forgotten, with an eight-step design checklist.",
+      "topics": [
+        "第 1 页：Agent 记忆",
+        "第 2 页：短期记忆",
+        "第 3 页：长期记忆",
+        "第 4 页：情景记忆与语义记忆",
+        "第 5 页：写入、检索、更新",
+        "第 6 页：应该忘记什么",
+        "第 7 页：记忆检查清单",
+        "第 8 页：选择性记忆"
+      ],
+      "topics_en": [
+        "Page 1: Agent Memory",
+        "Page 2: Short-Term Memory",
+        "Page 3: Long-Term Memory",
+        "Page 4: Episodic vs Semantic",
+        "Page 5: Write, Retrieve, Update",
+        "Page 6: What to Forget",
+        "Page 7: Memory Checklist",
+        "Page 8: Selective Memory"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/_sumitjha_/status/2137063174667116925",
+      "original_date": "2026-12-27T13:49:00+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/sumitjha-ai-agent-memory/cover.webp",
+        "pages": [
+          "images/sumitjha-ai-agent-memory/p01.webp",
+          "images/sumitjha-ai-agent-memory/p02.webp",
+          "images/sumitjha-ai-agent-memory/p03.webp",
+          "images/sumitjha-ai-agent-memory/p04.webp",
+          "images/sumitjha-ai-agent-memory/p05.webp",
+          "images/sumitjha-ai-agent-memory/p06.webp",
+          "images/sumitjha-ai-agent-memory/p07.webp",
+          "images/sumitjha-ai-agent-memory/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/sumitjha-ai-agent-memory/cover.webp",
+        "pages": [
+          "images-en/sumitjha-ai-agent-memory/p01.webp",
+          "images-en/sumitjha-ai-agent-memory/p02.webp",
+          "images-en/sumitjha-ai-agent-memory/p03.webp",
+          "images-en/sumitjha-ai-agent-memory/p04.webp",
+          "images-en/sumitjha-ai-agent-memory/p05.webp",
+          "images-en/sumitjha-ai-agent-memory/p06.webp",
+          "images-en/sumitjha-ai-agent-memory/p07.webp",
+          "images-en/sumitjha-ai-agent-memory/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "Sumit Jha",
+        "handle": "@_sumitjha_",
+        "url": "https://x.com/_sumitjha_"
+      },
+      "source_metrics": {
+        "views": 2162,
+        "reposts": 20,
+        "bookmarks": 69,
+        "likes": 95,
+        "replies": 3,
+        "quotes": 0,
+        "source_created_at": "2026-12-27T05:49:00.000Z",
+        "checked_at": "2026-12-28T08:40:40+08:00"
+      }
+    },
+    {
+      "slug": "charureadss-10-writers-see-world",
+      "title_zh": "10 位作家看待世界的 10 种方式",
+      "title_en": "10 Writers, 10 Ways of Seeing the World",
+      "category": "其他",
+      "category_en": "Other",
+      "topic": "阅读与写作",
+      "topic_en": "Reading & Writing",
+      "tags": [
+        "阅读",
+        "文学",
+        "作家",
+        "经典文学"
+      ],
+      "summary_zh": "10 页文学图卡，每页介绍一位作家看待世界的方式，包括陀思妥耶夫斯基、卡夫卡、奥斯汀、加缪、奥威尔、伍尔夫、托尔斯泰、莎士比亚、狄更斯和艾米莉·勃朗特。每位作家列出 6 个核心观念和一本入门作品。",
+      "summary_en": "A ten-page literary guide to how ten writers see the world: Dostoevsky, Kafka, Austen, Camus, Orwell, Woolf, Tolstoy, Shakespeare, Dickens, and Emily Brontë. Each writer has six core ideas and a recommended book to start with.",
+      "topics": [
+        "第 1 页：费奥多尔·陀思妥耶夫斯基 · 苦难",
+        "第 2 页：弗朗茨·卡夫卡 · 异化",
+        "第 3 页：简·奥斯汀 · 礼俗",
+        "第 4 页：阿尔贝·加缪 · 荒诞",
+        "第 5 页：乔治·奥威尔 · 真相",
+        "第 6 页：弗吉尼亚·伍尔夫 · 意识",
+        "第 7 页：列夫·托尔斯泰 · 良知",
+        "第 8 页：威廉·莎士比亚 · 人性",
+        "第 9 页：查尔斯·狄更斯 · 同情",
+        "第 10 页：艾米莉·勃朗特 · 野性"
+      ],
+      "topics_en": [
+        "Page 1: Fyodor Dostoevsky · Suffering",
+        "Page 2: Franz Kafka · Alienation",
+        "Page 3: Jane Austen · Manners",
+        "Page 4: Albert Camus · The Absurd",
+        "Page 5: George Orwell · Truth",
+        "Page 6: Virginia Woolf · Consciousness",
+        "Page 7: Leo Tolstoy · Conscience",
+        "Page 8: William Shakespeare · Human Nature",
+        "Page 9: Charles Dickens · Compassion",
+        "Page 10: Emily Brontë · Wildness"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/charureadss/status/2136388007699918874",
+      "original_date": "2026-12-25T17:06:07+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/charureadss-10-writers-see-world/cover.webp",
+        "pages": [
+          "images/charureadss-10-writers-see-world/p01.webp",
+          "images/charureadss-10-writers-see-world/p02.webp",
+          "images/charureadss-10-writers-see-world/p03.webp",
+          "images/charureadss-10-writers-see-world/p04.webp",
+          "images/charureadss-10-writers-see-world/p05.webp",
+          "images/charureadss-10-writers-see-world/p06.webp",
+          "images/charureadss-10-writers-see-world/p07.webp",
+          "images/charureadss-10-writers-see-world/p08.webp",
+          "images/charureadss-10-writers-see-world/p09.webp",
+          "images/charureadss-10-writers-see-world/p10.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/charureadss-10-writers-see-world/cover.webp",
+        "pages": [
+          "images-en/charureadss-10-writers-see-world/p01.webp",
+          "images-en/charureadss-10-writers-see-world/p02.webp",
+          "images-en/charureadss-10-writers-see-world/p03.webp",
+          "images-en/charureadss-10-writers-see-world/p04.webp",
+          "images-en/charureadss-10-writers-see-world/p05.webp",
+          "images-en/charureadss-10-writers-see-world/p06.webp",
+          "images-en/charureadss-10-writers-see-world/p07.webp",
+          "images-en/charureadss-10-writers-see-world/p08.webp",
+          "images-en/charureadss-10-writers-see-world/p09.webp",
+          "images-en/charureadss-10-writers-see-world/p10.webp"
+        ]
+      },
+      "author": {
+        "name": "charu",
+        "handle": "@charureadss",
+        "url": "https://x.com/charureadss"
+      },
+      "source_metrics": {
+        "views": 44519,
+        "reposts": 554,
+        "bookmarks": 1167,
+        "likes": 2228,
+        "replies": 7,
+        "quotes": 12,
+        "source_created_at": "2026-12-25T09:06:07.000Z",
+        "checked_at": "2026-12-28T08:43:48+08:00"
+      }
+    },
+    {
       "slug": "huxlab-claude-code-2026",
       "title_zh": "Boris Cherny 如何使用 Claude Code",
       "title_en": "How Boris Cherny Uses Claude Code",
@@ -8936,5 +9650,5 @@
     "思维与决策": "Thinking & Decisions",
     "成长与表达": "Growth & Expression"
   },
-  "metrics_updated_at": "2026-12-22"
+  "metrics_updated_at": "2026-12-28"
 }
