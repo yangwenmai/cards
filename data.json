@@ -9,6 +9,98 @@
   },
   "series": [
     {
+      "slug": "divyamt001-addictive-learning",
+      "title_zh": "上瘾式学习的神经认知架构：10 个核心框架",
+      "title_en": "The Neuro-Cognitive Architecture of Addictive Learning: 10 Core Frameworks",
+      "category": "其他",
+      "category_en": "Other",
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "学习方法",
+        "神经认知",
+        "多巴胺",
+        "心流"
+      ],
+      "summary_zh": "10 页学术专刊风图卡，拆解让学习像上瘾一样自驱运转的 10 个核心框架：好奇心锚定、即时微反馈、70/30 合意困难、主动提取、费曼综合法、即时项目应用、交替练习与可变奖励、环境降摩擦，以及常识笔记与认知同行网络。",
+      "summary_en": "Ten academic monograph-style cards detailing 10 core frameworks for self-sustaining, addictive learning: curiosity anchoring, micro-feedback loops, the 70/30 desirable difficulty sweet spot, active retrieval, Feynman synthesis, just-in-time application, interleaving & variable rewards, environmental priming, commonplace notebooks, and epistemic fellowship.",
+      "topics": [
+        "第 1 页：上瘾式学习的神经认知架构与总览",
+        "第 2 页：好奇心锚定：问题中心 vs. 领域静态认知模型",
+        "第 3 页：即时微反馈：反馈延迟与多巴胺强化回路",
+        "第 4 页：70/30 难度黄金区间：合意困难与心流状态校准",
+        "第 5 页：主动提取胜过被动阅读：突触巩固与测试效应",
+        "第 6 页：费曼综合法：通过极致概念压缩检测认知漏洞",
+        "第 7 页：即时应用：项目驱动的认知激活 vs. 理论囤积",
+        "第 8 页：交替练习与可变奖励：认知交叉训练与多巴胺新颖性",
+        "第 9 页：环境启动：空间工效学与认知摩擦优化",
+        "第 10 页：系统性复利：常识笔记引擎与认知同行网络"
+      ],
+      "topics_en": [
+        "Page 1: The Neuro-Cognitive Architecture of Addictive Learning",
+        "Page 2: Curiosity Anchoring: Problem-Centric vs. Domain-Static Models",
+        "Page 3: Immediate Micro-Feedback: Feedback Latency & Dopamine Loops",
+        "Page 4: The 70/30 Difficulty Sweet Spot: Desirable Difficulty & Flow",
+        "Page 5: Active Retrieval Over Passive Reading: Synaptic Consolidation",
+        "Page 6: The Feynman Synthesis: Error Detection via Conceptual Compression",
+        "Page 7: Just-in-Time Application: Project-Driven Activation vs. Buffering",
+        "Page 8: Interleaving & Variable Rewards: Cross-Training & Novelty",
+        "Page 9: Environmental Priming: Spatial Ergonomics & Friction Optimization",
+        "Page 10: Systemic Compounding: Commonplace Engine & Epistemic Fellowship"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/DivyamT001/status/2137550744865914892",
+      "original_date": "2026-12-28",
+      "mai_url": "https://x.com/MaiYangAI/status/2137738569774977316",
+      "mai_published_at": "2026-12-29",
+      "images": {
+        "cover": "images/divyamt001-addictive-learning/cover.webp",
+        "pages": [
+          "images/divyamt001-addictive-learning/p01.webp",
+          "images/divyamt001-addictive-learning/p02.webp",
+          "images/divyamt001-addictive-learning/p03.webp",
+          "images/divyamt001-addictive-learning/p04.webp",
+          "images/divyamt001-addictive-learning/p05.webp",
+          "images/divyamt001-addictive-learning/p06.webp",
+          "images/divyamt001-addictive-learning/p07.webp",
+          "images/divyamt001-addictive-learning/p08.webp",
+          "images/divyamt001-addictive-learning/p09.webp",
+          "images/divyamt001-addictive-learning/p10.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/divyamt001-addictive-learning/cover.webp",
+        "pages": [
+          "images-en/divyamt001-addictive-learning/p01.webp",
+          "images-en/divyamt001-addictive-learning/p02.webp",
+          "images-en/divyamt001-addictive-learning/p03.webp",
+          "images-en/divyamt001-addictive-learning/p04.webp",
+          "images-en/divyamt001-addictive-learning/p05.webp",
+          "images-en/divyamt001-addictive-learning/p06.webp",
+          "images-en/divyamt001-addictive-learning/p07.webp",
+          "images-en/divyamt001-addictive-learning/p08.webp",
+          "images-en/divyamt001-addictive-learning/p09.webp",
+          "images-en/divyamt001-addictive-learning/p10.webp"
+        ]
+      },
+      "author": {
+        "name": "Divyam",
+        "handle": "@DivyamT001",
+        "url": "https://x.com/DivyamT001"
+      },
+      "source_metrics": {
+        "views": 4054,
+        "reposts": 52,
+        "bookmarks": 193,
+        "likes": 236,
+        "replies": 0,
+        "quotes": 0,
+        "source_created_at": "2026-12-28T14:06:26.000Z",
+        "checked_at": "2026-12-29T07:50:00+08:00"
+      }
+    },
+    {
       "slug": "paulklayvc-80-lessons-ai-researchers",
       "title_zh": "顶尖 AI 研究者的 80 条经验",
       "title_en": "80 lessons from the best AI researchers",
@@ -10392,5 +10484,5 @@
     "思维与决策": "Thinking & Decisions",
     "成长与表达": "Growth & Expression"
   },
-  "metrics_updated_at": "2026-12-28"
+  "metrics_updated_at": "2026-12-29"
 }
