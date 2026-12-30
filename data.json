@@ -9,6 +9,71 @@
   },
   "series": [
     {
+      "slug": "poteto-ai-engineering-manager",
+      "title_zh": "我们招了一位工程经理",
+      "title_en": "We hired an engineering manager!",
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI 与 Agent",
+        "AI 工程",
+        "Lauren Tan",
+        "Agent 工作流",
+        "AI 编程",
+        "工程效率"
+      ],
+      "summary_zh": "Lauren Tan（@poteto）的 3 页深色图卡。组织架构页里，她在顶层审批设计与决策，下面分研究员和工程经理两路，六个角色各自按需派生临时 Agent 集群；研发速度页显示 7 天合入 main 的提交共 5,386 次，其中 3 次回滚；性能页显示检查耗时从 22 分 18 秒降到 2 分 38 秒。",
+      "summary_en": "Three dark-themed cards from Lauren Tan (@poteto). The org chart puts her at the top approving design and decisions, with a Researcher and an Engineering Manager below and six roles that each spawn ephemeral agent swarms on demand; the velocity chart shows 5,386 commits landed on main in 7 days, with 3 reverts; the performance chart shows checks dropping from 22:18 to 2:38.",
+      "topics": [
+        "第 1 页：组织架构，Lauren、研究员与工程经理，六个角色与临时 Agent 集群",
+        "第 2 页：研发速度，7 天合入 main 的 5,386 次提交与 3 次回滚",
+        "第 3 页：性能提速，检查从 22:18 降到 2:38"
+      ],
+      "topics_en": [
+        "Page 1: Org Chart, with Lauren, the Researcher and the Engineering Manager, six roles and ephemeral agent swarms",
+        "Page 2: Velocity, 5,386 commits landed on main in 7 days, with 3 reverts",
+        "Page 3: Performance, checks from 22:18 down to 2:38"
+      ],
+      "pages": 3,
+      "original_url": "https://x.com/poteto/status/2138126085673914706",
+      "original_date": "2026-12-30",
+      "mai_url": "https://x.com/MaiYangAI/status/2138232319659942112",
+      "mai_published_at": "2026-12-30",
+      "images": {
+        "cover": "images/poteto-ai-engineering-manager/cover.webp",
+        "pages": [
+          "images/poteto-ai-engineering-manager/p01.webp",
+          "images/poteto-ai-engineering-manager/p02.webp",
+          "images/poteto-ai-engineering-manager/p03.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/poteto-ai-engineering-manager/cover.webp",
+        "pages": [
+          "images-en/poteto-ai-engineering-manager/p01.webp",
+          "images-en/poteto-ai-engineering-manager/p02.webp",
+          "images-en/poteto-ai-engineering-manager/p03.webp"
+        ]
+      },
+      "author": {
+        "name": "Lauren Tan",
+        "handle": "@poteto",
+        "url": "https://x.com/poteto"
+      },
+      "source_metrics": {
+        "views": 272533,
+        "reposts": 169,
+        "bookmarks": 3299,
+        "likes": 4692,
+        "replies": 243,
+        "quotes": 75,
+        "source_created_at": "2026-12-30T04:12:37.000Z",
+        "checked_at": "2026-12-30T19:05:00+08:00"
+      }
+    },
+    {
       "slug": "divyamt001-addictive-learning",
       "title_zh": "上瘾式学习的神经认知架构：10 个核心框架",
       "title_en": "The Neuro-Cognitive Architecture of Addictive Learning: 10 Core Frameworks",
@@ -10484,5 +10549,5 @@
     "思维与决策": "Thinking & Decisions",
     "成长与表达": "Growth & Expression"
   },
-  "metrics_updated_at": "2026-12-29"
+  "metrics_updated_at": "2026-12-30"
 }
