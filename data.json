@@ -9,6 +9,484 @@
   },
   "series": [
     {
+      "slug": "paulklayvc-2027-microsoft-ai-ceo",
+      "title_zh": "微软 AI CEO 的 15 项 2027 预测与赚钱机会",
+      "title_en": "How to make money in 2027, based on 15 predictions from the CEO of Microsoft AI",
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "topic": "AI 与 Agent",
+      "topic_en": "AI & Agents",
+      "tags": [
+        "AI",
+        "2027预测",
+        "Microsoft AI",
+        "Mustafa Suleyman",
+        "创业与投资",
+        "Agent"
+      ],
+      "summary_zh": "15 页图卡，基于微软 AI CEO Mustafa Suleyman 的 15 项 2027 年 AI 预测，逐页拆解算力、AI 自我改进、开源模型、KYC 准入、生物医药、医疗诊断、人形机器人、网络安全、监管暂停、Agent 运营公司、失控管控、AI 权利、美中 AI 热线、案头任务替代与 Token 征税，并按学生、创业点子、创始人、投资人四个视角给出具体应对动作。",
+      "summary_en": "15-page card deck translating Microsoft AI CEO Mustafa Suleyman's 15 predictions for 2027 into what gets cheap, what stays scarce, and actionable plays for students, builders, founders, and investors across compute, self-improving AI, open models, KYC access, biotech, healthcare, humanoids, security, regulation, agent-run companies, containment, AI rights, US-China hotline, desk tasks, and token taxes.",
+      "topics": [
+        "第 1 页：三家实验室凭 100 倍算力拉开差距",
+        "第 2 页：AI 开始自我改进",
+        "第 3 页：开源模型开始掉队",
+        "第 4 页：最强模型进入 KYC 审核",
+        "第 5 页：药物设计跑赢实验室",
+        "第 6 页：AI 诊断超越顶尖医生",
+        "第 7 页：10 万台以上人形机器人出货",
+        "第 8 页：网络攻击波及关键基础设施",
+        "第 9 页：各国政府同意暂停 AI",
+        "第 10 页：Agent 开始运营公司",
+        "第 11 页：AI 出现失控事件",
+        "第 12 页：AI 权利演变成一场社会运动",
+        "第 13 页：美中 AI 热线首次响起",
+        "第 14 页：AI 接管大多数案头任务",
+        "第 15 页：Token 将被征税"
+      ],
+      "topics_en": [
+        "Page 1: Three labs pull away on 100x compute",
+        "Page 2: AI starts improving AI",
+        "Page 3: Open models fall behind",
+        "Page 4: The best models go behind KYC",
+        "Page 5: Drug design outruns the lab",
+        "Page 6: AI out-diagnoses the best doctors",
+        "Page 7: 100,000+ humanoid robots ship",
+        "Page 8: A cyber attack hits critical infrastructure",
+        "Page 9: Governments agree to pause AI",
+        "Page 10: Agents start running companies",
+        "Page 11: An AI gets out of control",
+        "Page 12: AI rights becomes a movement",
+        "Page 13: The US-China AI hotline rings",
+        "Page 14: AI takes over most desk tasks",
+        "Page 15: Tokens get taxed"
+      ],
+      "pages": 15,
+      "original_url": "https://x.com/PaulKlayVC/status/2138060913999843750",
+      "original_date": "2026-12-30T07:53:39+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/paulklayvc-2027-microsoft-ai-ceo/cover.webp",
+        "pages": [
+          "images/paulklayvc-2027-microsoft-ai-ceo/p01.webp",
+          "images/paulklayvc-2027-microsoft-ai-ceo/p02.webp",
+          "images/paulklayvc-2027-microsoft-ai-ceo/p03.webp",
+          "images/paulklayvc-2027-microsoft-ai-ceo/p04.webp",
+          "images/paulklayvc-2027-microsoft-ai-ceo/p05.webp",
+          "images/paulklayvc-2027-microsoft-ai-ceo/p06.webp",
+          "images/paulklayvc-2027-microsoft-ai-ceo/p07.webp",
+          "images/paulklayvc-2027-microsoft-ai-ceo/p08.webp",
+          "images/paulklayvc-2027-microsoft-ai-ceo/p09.webp",
+          "images/paulklayvc-2027-microsoft-ai-ceo/p10.webp",
+          "images/paulklayvc-2027-microsoft-ai-ceo/p11.webp",
+          "images/paulklayvc-2027-microsoft-ai-ceo/p12.webp",
+          "images/paulklayvc-2027-microsoft-ai-ceo/p13.webp",
+          "images/paulklayvc-2027-microsoft-ai-ceo/p14.webp",
+          "images/paulklayvc-2027-microsoft-ai-ceo/p15.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/paulklayvc-2027-microsoft-ai-ceo/cover.webp",
+        "pages": [
+          "images-en/paulklayvc-2027-microsoft-ai-ceo/p01.webp",
+          "images-en/paulklayvc-2027-microsoft-ai-ceo/p02.webp",
+          "images-en/paulklayvc-2027-microsoft-ai-ceo/p03.webp",
+          "images-en/paulklayvc-2027-microsoft-ai-ceo/p04.webp",
+          "images-en/paulklayvc-2027-microsoft-ai-ceo/p05.webp",
+          "images-en/paulklayvc-2027-microsoft-ai-ceo/p06.webp",
+          "images-en/paulklayvc-2027-microsoft-ai-ceo/p07.webp",
+          "images-en/paulklayvc-2027-microsoft-ai-ceo/p08.webp",
+          "images-en/paulklayvc-2027-microsoft-ai-ceo/p09.webp",
+          "images-en/paulklayvc-2027-microsoft-ai-ceo/p10.webp",
+          "images-en/paulklayvc-2027-microsoft-ai-ceo/p11.webp",
+          "images-en/paulklayvc-2027-microsoft-ai-ceo/p12.webp",
+          "images-en/paulklayvc-2027-microsoft-ai-ceo/p13.webp",
+          "images-en/paulklayvc-2027-microsoft-ai-ceo/p14.webp",
+          "images-en/paulklayvc-2027-microsoft-ai-ceo/p15.webp"
+        ]
+      },
+      "author": {
+        "name": "Paul Klay",
+        "handle": "@PaulKlayVC",
+        "url": "https://x.com/PaulKlayVC"
+      },
+      "source_metrics": {
+        "views": 190949,
+        "reposts": 69,
+        "bookmarks": 840,
+        "likes": 369,
+        "replies": 10,
+        "quotes": 8,
+        "source_created_at": "2026-12-29T23:53:39.000Z",
+        "checked_at": "2026-12-31T10:25:10+08:00"
+      }
+    },
+    {
+      "slug": "rayfromzero-jobs-one-square",
+      "title_zh": "史蒂夫·乔布斯如何决定放弃什么",
+      "title_en": "How Steve Jobs decided what to quit",
+      "category": "心理与自我",
+      "category_en": "Mind & Self",
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "心理与自我",
+        "乔布斯",
+        "Apple",
+        "专注",
+        "取舍"
+      ],
+      "summary_zh": "8 页图卡，从 1997 年乔布斯回到 Apple 时的三十多种产品讲起，说明他如何用“给谁用”和“在哪里用”两个问题画出四个格子，每个格子只留一台电脑。后半部分把这个方法用到个人待办上：选出两个问题、每格留一件、决定其余事项怎么结束，最后一页附空白四格和一段可交给 AI 的提示词。",
+      "summary_en": "Eight pages starting from the dozens of products Apple sold when Steve Jobs returned in 1997, showing how two questions, who it is for and where it will be used, made four boxes with one computer each. The second half applies the method to a personal to-do list: pick two questions, keep one item per box, and decide how the rest ends. The last page has a blank grid and a prompt for AI.",
+      "topics": [
+        "第 1 页：史蒂夫·乔布斯如何决定放弃什么",
+        "第 2 页：东西太多了",
+        "第 3 页：问两个问题",
+        "第 4 页：一年后",
+        "第 5 页：选出你的两个问题",
+        "第 6 页：填满格子",
+        "第 7 页：放弃其余的",
+        "第 8 页：画出你的格子"
+      ],
+      "topics_en": [
+        "Page 1: How Steve Jobs decided what to quit",
+        "Page 2: Too many things",
+        "Page 3: Ask two questions",
+        "Page 4: One year later",
+        "Page 5: Pick your two",
+        "Page 6: Fill the boxes",
+        "Page 7: Quit the rest",
+        "Page 8: Draw yours"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/RayFromZero/status/2137615654635159735",
+      "original_date": "2026-12-29T02:24:21+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/rayfromzero-jobs-one-square/cover.webp",
+        "pages": [
+          "images/rayfromzero-jobs-one-square/p01.webp",
+          "images/rayfromzero-jobs-one-square/p02.webp",
+          "images/rayfromzero-jobs-one-square/p03.webp",
+          "images/rayfromzero-jobs-one-square/p04.webp",
+          "images/rayfromzero-jobs-one-square/p05.webp",
+          "images/rayfromzero-jobs-one-square/p06.webp",
+          "images/rayfromzero-jobs-one-square/p07.webp",
+          "images/rayfromzero-jobs-one-square/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/rayfromzero-jobs-one-square/cover.webp",
+        "pages": [
+          "images-en/rayfromzero-jobs-one-square/p01.webp",
+          "images-en/rayfromzero-jobs-one-square/p02.webp",
+          "images-en/rayfromzero-jobs-one-square/p03.webp",
+          "images-en/rayfromzero-jobs-one-square/p04.webp",
+          "images-en/rayfromzero-jobs-one-square/p05.webp",
+          "images-en/rayfromzero-jobs-one-square/p06.webp",
+          "images-en/rayfromzero-jobs-one-square/p07.webp",
+          "images-en/rayfromzero-jobs-one-square/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "Ray",
+        "handle": "@RayFromZero",
+        "url": "https://x.com/RayFromZero"
+      },
+      "source_metrics": {
+        "views": 26114,
+        "reposts": 42,
+        "bookmarks": 332,
+        "likes": 316,
+        "replies": 2,
+        "quotes": 2,
+        "source_created_at": "2026-12-28T18:24:21.000Z",
+        "checked_at": "2026-12-31T10:27:57+08:00"
+      }
+    },
+    {
+      "slug": "booknoteapp-reading-roadmaps",
+      "title_zh": "十大领域经典阅读路线图",
+      "title_en": "10 Classic Reading Roadmaps (Beginner to Expert)",
+      "category": "阅读与写作",
+      "category_en": "Reading & Writing",
+      "topic": "阅读路线图",
+      "topic_en": "Reading Roadmaps",
+      "tags": [
+        "阅读",
+        "书单",
+        "哲学",
+        "历史",
+        "心理学",
+        "投资",
+        "数学",
+        "经济学",
+        "文学",
+        "艺术史"
+      ],
+      "summary_zh": "10 页长图路线图，覆盖哲学、古典、科幻、历史、心理学、俄国文学、投资、数学、艺术史与经济学十大领域。每页从 4 本入门书起步，按兴趣分出 2–4 条进阶分支，最后汇入 6 本精通阶段原典。",
+      "summary_en": "A 10-page set of reading roadmaps covering philosophy, classics, sci-fi, history, psychology, Russian literature, investing, math, art history, and economics—each progressing from 4 starter books through interest-based branches to 6 expert works.",
+      "topics": [
+        "第 1 页：如何读哲学（斯多葛学派 / 伦理学 / 存在主义 / 政治哲学）",
+        "第 2 页：如何读古典著作（古希腊 / 古罗马）",
+        "第 3 页：如何读科幻小说（太空歌剧 / 反乌托邦 / 硬科幻 / 哲学科幻）",
+        "第 4 页：如何读历史（古代史 / 近代史 / 亚洲史 / 战争与帝国）",
+        "第 5 页：如何读心理学（行为与决策 / 精神分析 / 社会心理学 / 脑与心智）",
+        "第 6 页：如何读俄国文学（陀思妥耶夫斯基 / 托尔斯泰 / 短篇小说 / 苏联时期）",
+        "第 7 页：如何读投资（指数基金 / 价值投资 / 交易）",
+        "第 8 页：如何读数学（概率与统计 / 数学史 / 逻辑与证明 / 数学之美）",
+        "第 9 页：如何读艺术史（古代与文艺复兴 / 现代艺术 / 建筑与设计）",
+        "第 10 页：如何读经济学（自由市场 / 凯恩斯与政策 / 发展与不平等）"
+      ],
+      "topics_en": [
+        "Page 1: How to Read Philosophy (Stoicism / Ethics / Existentialism / Political)",
+        "Page 2: How to Read the Classics (Greece / Rome)",
+        "Page 3: How to Read Sci-Fi (Space Opera / Dystopian / Hard Sci-Fi / Philosophical)",
+        "Page 4: How to Read History (Ancient / Modern / Asian / War & Empire)",
+        "Page 5: How to Read Psychology (Behavioral / Psychoanalysis / Social / Brain & Mind)",
+        "Page 6: How to Read Russian Literature (Dostoevsky / Tolstoy / Short Stories / Soviet)",
+        "Page 7: How to Read Investing (Index / Value / Trading)",
+        "Page 8: How to Read Math (Probability / History / Logic & Proof / Beauty)",
+        "Page 9: How to Read Art History (Ancient & Renaissance / Modern / Architecture & Design)",
+        "Page 10: How to Read Economics (Free Markets / Keynesian & Policy / Development & Inequality)"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/BookNoteApp/status/2137605750629499140",
+      "original_date": "2026-12-29T01:45:00+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/booknoteapp-reading-roadmaps/cover.webp",
+        "pages": [
+          "images/booknoteapp-reading-roadmaps/p01.webp",
+          "images/booknoteapp-reading-roadmaps/p02.webp",
+          "images/booknoteapp-reading-roadmaps/p03.webp",
+          "images/booknoteapp-reading-roadmaps/p04.webp",
+          "images/booknoteapp-reading-roadmaps/p05.webp",
+          "images/booknoteapp-reading-roadmaps/p06.webp",
+          "images/booknoteapp-reading-roadmaps/p07.webp",
+          "images/booknoteapp-reading-roadmaps/p08.webp",
+          "images/booknoteapp-reading-roadmaps/p09.webp",
+          "images/booknoteapp-reading-roadmaps/p10.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/booknoteapp-reading-roadmaps/cover.webp",
+        "pages": [
+          "images-en/booknoteapp-reading-roadmaps/p01.webp",
+          "images-en/booknoteapp-reading-roadmaps/p02.webp",
+          "images-en/booknoteapp-reading-roadmaps/p03.webp",
+          "images-en/booknoteapp-reading-roadmaps/p04.webp",
+          "images-en/booknoteapp-reading-roadmaps/p05.webp",
+          "images-en/booknoteapp-reading-roadmaps/p06.webp",
+          "images-en/booknoteapp-reading-roadmaps/p07.webp",
+          "images-en/booknoteapp-reading-roadmaps/p08.webp",
+          "images-en/booknoteapp-reading-roadmaps/p09.webp",
+          "images-en/booknoteapp-reading-roadmaps/p10.webp"
+        ]
+      },
+      "author": {
+        "name": "BookNote",
+        "handle": "@BookNoteApp",
+        "url": "https://x.com/BookNoteApp"
+      },
+      "source_metrics": {
+        "views": 1222150,
+        "reposts": 2511,
+        "bookmarks": 32393,
+        "likes": 17797,
+        "replies": 147,
+        "quotes": 160,
+        "source_created_at": "2026-12-28T17:45:00.000Z",
+        "checked_at": "2026-12-31T10:30:00+08:00"
+      }
+    },
+    {
+      "slug": "charureadss-read-literary-masters",
+      "title_zh": "十位文学大师阅读路线图：从入门到精通",
+      "title_en": "How to Read the Great Writers: From Beginner to Expert",
+      "category": "阅读与写作",
+      "category_en": "Reading & Writing",
+      "topic": "经典文学",
+      "topic_en": "Classic Literature",
+      "tags": [
+        "经典文学",
+        "书单",
+        "阅读路线",
+        "文学大师"
+      ],
+      "summary_zh": "十张从入门到精通的经典作家阅读路线图，涵盖陀思妥耶夫斯基、卡夫卡、简·奥斯汀、托尔斯泰、弗吉尼亚·伍尔夫、莎士比亚、狄更斯、艾米莉·勃朗特、奥威尔与加缪，每位作家列出 4 本入门必读、4 条主题分支和 6 本进阶书目。",
+      "summary_en": "Ten beginner-to-expert reading roadmaps covering Dostoevsky, Kafka, Jane Austen, Tolstoy, Virginia Woolf, Shakespeare, Dickens, Emily Brontë, Orwell, and Camus, each mapping 4 starter works, 4 thematic branches, and 6 expert-level reads.",
+      "topics": [
+        "第 1 页：如何读陀思妥耶夫斯基（白夜、罪与罚、卡拉马佐夫兄弟等 22 部）",
+        "第 2 页：如何读卡夫卡（变形记、审判、城堡与日记书信等 22 部）",
+        "第 3 页：如何读简·奥斯汀（傲慢与偏见、爱玛、未竟之作与传记等 22 部）",
+        "第 4 页：如何读托尔斯泰（童年、安娜·卡列尼娜、战争与和平等 22 部）",
+        "第 5 页：如何读弗吉尼亚·伍尔夫（达洛维夫人、到灯塔去、海浪与随笔等 22 部）",
+        "第 6 页：如何读莎士比亚（仲夏夜之梦、哈姆雷特、四大悲剧与历史剧等 22 部）",
+        "第 7 页：如何读狄更斯（圣诞颂歌、远大前程、荒凉山庄与双城记等 22 部）",
+        "第 8 页：如何读艾米莉·勃朗特（呼啸山庄、诗集、勃朗特三姐妹与哥特传统等 22 部）",
+        "第 9 页：如何读奥威尔（动物农场、一九八四、政治随笔与反乌托邦等 22 部）",
+        "第 10 页：如何读加缪（局外人、鼠疫、西西弗神话与手记传记等 22 部）"
+      ],
+      "topics_en": [
+        "Page 1: How to read Dostoevsky (22 works from White Nights to A Writer's Diary)",
+        "Page 2: How to read Kafka (22 works from The Metamorphosis to The Zürau Aphorisms)",
+        "Page 3: How to read Jane Austen (22 works from Northanger Abbey to biographies)",
+        "Page 4: How to read Tolstoy (22 works from Childhood to War and Peace)",
+        "Page 5: How to read Virginia Woolf (22 works from Mrs Dalloway to Granite and Rainbow)",
+        "Page 6: How to read Shakespeare (22 works from A Midsummer Night's Dream to Cymbeline)",
+        "Page 7: How to read Dickens (22 works from A Christmas Carol to The Uncommercial Traveller)",
+        "Page 8: How to read Emily Brontë (22 works from Wuthering Heights to Gondal's Queen)",
+        "Page 9: How to read Orwell (22 works from Animal Farm to Orwell's Roses)",
+        "Page 10: How to read Camus (22 works from The Stranger to Albert Camus: A Life)"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/charureadss/status/2137621483501572173",
+      "original_date": "2026-12-29T02:47:31+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/charureadss-read-literary-masters/cover.webp",
+        "pages": [
+          "images/charureadss-read-literary-masters/p01.webp",
+          "images/charureadss-read-literary-masters/p02.webp",
+          "images/charureadss-read-literary-masters/p03.webp",
+          "images/charureadss-read-literary-masters/p04.webp",
+          "images/charureadss-read-literary-masters/p05.webp",
+          "images/charureadss-read-literary-masters/p06.webp",
+          "images/charureadss-read-literary-masters/p07.webp",
+          "images/charureadss-read-literary-masters/p08.webp",
+          "images/charureadss-read-literary-masters/p09.webp",
+          "images/charureadss-read-literary-masters/p10.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/charureadss-read-literary-masters/cover.webp",
+        "pages": [
+          "images-en/charureadss-read-literary-masters/p01.webp",
+          "images-en/charureadss-read-literary-masters/p02.webp",
+          "images-en/charureadss-read-literary-masters/p03.webp",
+          "images-en/charureadss-read-literary-masters/p04.webp",
+          "images-en/charureadss-read-literary-masters/p05.webp",
+          "images-en/charureadss-read-literary-masters/p06.webp",
+          "images-en/charureadss-read-literary-masters/p07.webp",
+          "images-en/charureadss-read-literary-masters/p08.webp",
+          "images-en/charureadss-read-literary-masters/p09.webp",
+          "images-en/charureadss-read-literary-masters/p10.webp"
+        ]
+      },
+      "author": {
+        "name": "charu",
+        "handle": "@charureadss",
+        "url": "https://x.com/charureadss"
+      },
+      "source_metrics": {
+        "views": 121518,
+        "reposts": 415,
+        "bookmarks": 3722,
+        "likes": 3171,
+        "replies": 10,
+        "quotes": 23,
+        "source_created_at": "2026-12-28T18:47:31.000Z",
+        "checked_at": "2026-12-31T10:25:00+08:00"
+      }
+    },
+    {
+      "slug": "divyamt001-focus-is-a-skill",
+      "title_zh": "专注力是一门没人教过你的技能：8 条实证研究结论",
+      "title_en": "Focus Is a Skill Nobody Taught You: 8 Ideas from Real Studies",
+      "category": "其他",
+      "category_en": "Other",
+      "topic": "成长与表达",
+      "topic_en": "Growth & Expression",
+      "tags": [
+        "成长与表达",
+        "专注力",
+        "认知科学",
+        "心流",
+        "睡眠"
+      ],
+      "summary_zh": "10 页瑞士极简风图卡，基于真实心理学与认知科学研究拆解 8 条专注力法则：注意力残留、47% 走神常态、静音手机争议、如果-那么触发计划、未闭环任务干扰、挑战与能力的心流匹配、10 分钟短休的精力与产出边界，以及 6 小时睡眠债的隐性透支。",
+      "summary_en": "Ten Swiss-minimalist cards distilling 8 evidence-based focus principles from real studies: attention residue, 47% mind-wandering, the silent phone debate, if-then implementation intentions, unfinished open loops, challenge-skill flow matching, micro-breaks vs. output, and hidden cognitive decline from 6-hour sleep.",
+      "topics": [
+        "第 1 页：专注力是一门没人教过你的技能（封面总览）",
+        "第 2 页：注意力残留：你的大脑还停在上一个任务里",
+        "第 3 页：走神常态：你有 47% 的时间都在走神",
+        "第 4 页：争议研究：静音的手机放一旁会消耗脑力吗",
+        "第 5 页：执行意图：别硬逼自己专注，设一个触发条件",
+        "第 6 页：未闭环事项：没做完的事会在脑子里吵个不停",
+        "第 7 页：心流匹配：觉得无聊或压力太大？调整任务难度",
+        "第 8 页：短休边界：短休能补充精力，却不一定提高产出",
+        "第 9 页：隐性睡眠债：睡满 6 小时感觉还行，其实早就透支了",
+        "第 10 页：8 条专注力法则速查清单"
+      ],
+      "topics_en": [
+        "Page 1: Focus Is a Skill Nobody Taught You (Cover)",
+        "Page 2: Attention Residue: Your Brain Is Still on the Last Task",
+        "Page 3: Mind Wandering: Your Mind Is Elsewhere 47% of the Time",
+        "Page 4: Still Debated: Can a Silent Phone Drain You?",
+        "Page 5: Implementation Intentions: Don't Try to Focus, Set a Trigger",
+        "Page 6: Open Loops: Unfinished Tasks Won't Shut Up",
+        "Page 7: Flow Matching: Bored or Stressed? Change the Task",
+        "Page 8: Micro-Breaks: Breaks Refill Energy, Not Output",
+        "Page 9: Hidden Sleep Debt: Six Hours of Sleep Feels Fine. It Isn't.",
+        "Page 10: Save This One: 8-Rule Focus Checklist"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/DivyamT001/status/2137781996424487008",
+      "original_date": "2026-12-29",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/divyamt001-focus-is-a-skill/cover.webp",
+        "pages": [
+          "images/divyamt001-focus-is-a-skill/p01.webp",
+          "images/divyamt001-focus-is-a-skill/p02.webp",
+          "images/divyamt001-focus-is-a-skill/p03.webp",
+          "images/divyamt001-focus-is-a-skill/p04.webp",
+          "images/divyamt001-focus-is-a-skill/p05.webp",
+          "images/divyamt001-focus-is-a-skill/p06.webp",
+          "images/divyamt001-focus-is-a-skill/p07.webp",
+          "images/divyamt001-focus-is-a-skill/p08.webp",
+          "images/divyamt001-focus-is-a-skill/p09.webp",
+          "images/divyamt001-focus-is-a-skill/p10.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/divyamt001-focus-is-a-skill/cover.webp",
+        "pages": [
+          "images-en/divyamt001-focus-is-a-skill/p01.webp",
+          "images-en/divyamt001-focus-is-a-skill/p02.webp",
+          "images-en/divyamt001-focus-is-a-skill/p03.webp",
+          "images-en/divyamt001-focus-is-a-skill/p04.webp",
+          "images-en/divyamt001-focus-is-a-skill/p05.webp",
+          "images-en/divyamt001-focus-is-a-skill/p06.webp",
+          "images-en/divyamt001-focus-is-a-skill/p07.webp",
+          "images-en/divyamt001-focus-is-a-skill/p08.webp",
+          "images-en/divyamt001-focus-is-a-skill/p09.webp",
+          "images-en/divyamt001-focus-is-a-skill/p10.webp"
+        ]
+      },
+      "author": {
+        "name": "Divyam",
+        "handle": "@DivyamT001",
+        "url": "https://x.com/DivyamT001"
+      },
+      "source_metrics": {
+        "views": 12027,
+        "reposts": 107,
+        "bookmarks": 355,
+        "likes": 600,
+        "replies": 6,
+        "quotes": 2,
+        "source_created_at": "2026-12-29T05:25:20.000Z",
+        "checked_at": "2026-12-31T10:20:00+08:00"
+      }
+    },
+    {
       "slug": "poteto-ai-engineering-manager",
       "title_zh": "我们招了一位工程经理",
       "title_en": "We hired an engineering manager!",
@@ -10549,5 +11027,5 @@
     "思维与决策": "Thinking & Decisions",
     "成长与表达": "Growth & Expression"
   },
-  "metrics_updated_at": "2026-12-30"
+  "metrics_updated_at": "2026-12-31"
 }
