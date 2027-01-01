@@ -9,6 +9,99 @@
   },
   "series": [
     {
+      "slug": "paulklayvc-new-year-reflection",
+      "title_zh": "10 套经典年度复盘框架",
+      "title_en": "10 of the best New Year's reflection frameworks",
+      "category": "效率与习惯",
+      "category_en": "Productivity & Habits",
+      "topic": "复盘与成长",
+      "topic_en": "Reflection & Growth",
+      "tags": [
+        "年度复盘",
+        "个人成长",
+        "目标管理",
+        "YearCompass",
+        "生命之轮",
+        "效率方法"
+      ],
+      "summary_zh": "10 页图卡，汇总 10 套经典的年度复盘与规划框架，涵盖成就最好的一年、年度旅程曲线、YearCompass、Tim Ferriss 过去一年回顾、生命之轮、事后复盘（AAR）、Sahil Bloom 个人年度复盘、James Clear 知行合一报告、8,760 小时思维导图与年度反思指南，每套配 3 步做法、适用场景与参考耗时。",
+      "summary_en": "10-page card deck summarizing 10 classic year-end reflection frameworks—Your Best Year Yet!, The Journey Line, YearCompass, Tim Ferriss's Past Year Review, Wheel of Life, After-Action Review, Sahil Bloom's Personal Annual Review, James Clear's Integrity Report, 8,760 Hours, and Annual Reflection Guide—each with 3 actionable steps, best-for guidance, and estimated time.",
+      "topics": [
+        "第 1 页：成就你最好的一年！（Jinny Ditzler，3 小时）",
+        "第 2 页：年度旅程曲线（Bea Kim，30–45 分钟）",
+        "第 3 页：YearCompass 年度指南针（数小时）",
+        "第 4 页：过去一年回顾（Tim Ferriss，30–60 分钟）",
+        "第 5 页：生命之轮（Ali Abdaal，约 20 分钟）",
+        "第 6 页：事后复盘 AAR（Michael Hyatt，约 1 小时）",
+        "第 7 页：个人年度复盘（Sahil Bloom，2–4 小时）",
+        "第 8 页：知行合一报告（James Clear，约 1 小时）",
+        "第 9 页：8,760 小时（Alex Vermeer，数天）",
+        "第 10 页：年度反思指南（Steve Schlafman，约 8 小时）"
+      ],
+      "topics_en": [
+        "Page 1: Your Best Year Yet! (Jinny Ditzler, 3 hours)",
+        "Page 2: The Journey Line (Bea Kim, 30–45 min)",
+        "Page 3: YearCompass (A few hours)",
+        "Page 4: Past Year Review (Tim Ferriss, 30–60 min)",
+        "Page 5: Wheel of Life (Ali Abdaal, ~20 min)",
+        "Page 6: After-Action Review (Michael Hyatt, ~1 hour)",
+        "Page 7: Personal Annual Review (Sahil Bloom, 2–4 hours)",
+        "Page 8: Integrity Report (James Clear, ~1 hour)",
+        "Page 9: 8,760 Hours (Alex Vermeer, A few days)",
+        "Page 10: Annual Reflection Guide (Steve Schlafman, ~8 hours)"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/PaulKlayVC/status/2138633175265956040",
+      "original_date": "2026-12-31T21:47:37+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2138855638755127366",
+      "mai_published_at": "2027-01-01",
+      "images": {
+        "cover": "images/paulklayvc-new-year-reflection/cover.webp",
+        "pages": [
+          "images/paulklayvc-new-year-reflection/p01.webp",
+          "images/paulklayvc-new-year-reflection/p02.webp",
+          "images/paulklayvc-new-year-reflection/p03.webp",
+          "images/paulklayvc-new-year-reflection/p04.webp",
+          "images/paulklayvc-new-year-reflection/p05.webp",
+          "images/paulklayvc-new-year-reflection/p06.webp",
+          "images/paulklayvc-new-year-reflection/p07.webp",
+          "images/paulklayvc-new-year-reflection/p08.webp",
+          "images/paulklayvc-new-year-reflection/p09.webp",
+          "images/paulklayvc-new-year-reflection/p10.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/paulklayvc-new-year-reflection/cover.webp",
+        "pages": [
+          "images-en/paulklayvc-new-year-reflection/p01.webp",
+          "images-en/paulklayvc-new-year-reflection/p02.webp",
+          "images-en/paulklayvc-new-year-reflection/p03.webp",
+          "images-en/paulklayvc-new-year-reflection/p04.webp",
+          "images-en/paulklayvc-new-year-reflection/p05.webp",
+          "images-en/paulklayvc-new-year-reflection/p06.webp",
+          "images-en/paulklayvc-new-year-reflection/p07.webp",
+          "images-en/paulklayvc-new-year-reflection/p08.webp",
+          "images-en/paulklayvc-new-year-reflection/p09.webp",
+          "images-en/paulklayvc-new-year-reflection/p10.webp"
+        ]
+      },
+      "author": {
+        "name": "Paul Klay",
+        "handle": "@PaulKlayVC",
+        "url": "https://x.com/PaulKlayVC"
+      },
+      "source_metrics": {
+        "views": 1866,
+        "reposts": 12,
+        "bookmarks": 15,
+        "likes": 29,
+        "replies": 7,
+        "quotes": 0,
+        "source_created_at": "2026-12-31T13:47:37.000Z",
+        "checked_at": "2027-01-01T12:24:00+08:00"
+      }
+    },
+    {
       "slug": "paulklayvc-2027-microsoft-ai-ceo",
       "title_zh": "微软 AI CEO 的 15 项 2027 预测与赚钱机会",
       "title_en": "How to make money in 2027, based on 15 predictions from the CEO of Microsoft AI",
@@ -11027,5 +11120,5 @@
     "思维与决策": "Thinking & Decisions",
     "成长与表达": "Growth & Expression"
   },
-  "metrics_updated_at": "2026-12-31"
+  "metrics_updated_at": "2027-01-01"
 }
