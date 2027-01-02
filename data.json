@@ -9,6 +9,184 @@
   },
   "series": [
     {
+      "slug": "booknoteapp-probabilistic-thinking",
+      "title_zh": "如何用概率思维在人生中下更好的注",
+      "title_en": "How to Use Probabilistic Thinking to Make Better Bets in Life",
+      "category": "思维与决策",
+      "category_en": "Thinking & Decisions",
+      "topic": "概率思维",
+      "topic_en": "Probabilistic Thinking",
+      "tags": [
+        "概率思维",
+        "决策",
+        "贝叶斯",
+        "期望值",
+        "基准率",
+        "风险管理",
+        "思维模型"
+      ],
+      "summary_zh": "8 页图文指南，用 15 个小节、15 张示意图与 12 条行动原则，讲清如何把日常重大选择当作概率下注：区分好决策与好结果、用数字替代模糊词汇、先看基准率、随新事实更新判断、算期望值、先避开出局风险、多下小注、用区间规划与记录预测复盘，并附工作 Offer 与开面包店两个完整案例。",
+      "summary_en": "An 8-page illustrated guide covering 15 sections, 15 diagrams, and 12 practical rules on probabilistic thinking: separating decisions from outcomes, putting numbers on odds, starting with base rates, updating beliefs with new facts, calculating expected value, avoiding ruin first, making small bets, thinking in ranges, keeping score, and two worked cases (a startup job offer and a bakery).",
+      "topics": [
+        "第 1 页：引言、确定性 vs. 概率（40% 降雨概率）、好决策 vs. 好结果",
+        "第 2 页：结果导向 2×2 矩阵、给概率标上数字（Sherman Kent）、从基准率出发",
+        "第 3 页：餐厅三年倒闭率基准率、事实变了判断也要变（贝叶斯更新）、期望值",
+        "第 4 页：抛硬币期望值计算、先避免出局（Taleb 俄罗斯轮盘）、小概率事件会累积",
+        "第 5 页：三十年洪水累积概率、多下小注（助教试水转行）、用区间思考",
+        "第 6 页：装修预算三档区间、记录得分（Philip Tetlock 预测大赛）、什么时候别用它",
+        "第 7 页：决策量表、实战案例：工作 Offer、实战案例：开面包店",
+        "第 8 页：面包店小注试错、为什么听起来不舒服（60% 仪表盘）"
+      ],
+      "topics_en": [
+        "Page 1: Introduction, Certainty vs. Odds (40% Rain), Good Decisions vs. Good Outcomes",
+        "Page 2: Resulting 2x2 Matrix, Put a Number on It (Sherman Kent), Start With the Base Rate",
+        "Page 3: Restaurant Base Rate, Update When the Facts Change (Bayes), Expected Value",
+        "Page 4: Coin Toss Expected Value, Avoid Ruin First (Taleb), Rare Events Add Up",
+        "Page 5: 30-Year Flood Risk, Many Small Bets, Think in Ranges",
+        "Page 6: Renovation Cost Ranges, Keep Score (Philip Tetlock), When Not to Use It",
+        "Page 7: Decision Scale, Worked Case: The Job Offer, Worked Case: The Bakery",
+        "Page 8: Bakery Small Bet, Why It Feels Uncomfortable (60% Gauge)"
+      ],
+      "pages": 8,
+      "original_url": "https://x.com/BookNoteApp/status/2138628740901216309",
+      "original_date": "2026-12-31T21:30:00+08:00",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/booknoteapp-probabilistic-thinking/cover.webp",
+        "pages": [
+          "images/booknoteapp-probabilistic-thinking/p01.webp",
+          "images/booknoteapp-probabilistic-thinking/p02.webp",
+          "images/booknoteapp-probabilistic-thinking/p03.webp",
+          "images/booknoteapp-probabilistic-thinking/p04.webp",
+          "images/booknoteapp-probabilistic-thinking/p05.webp",
+          "images/booknoteapp-probabilistic-thinking/p06.webp",
+          "images/booknoteapp-probabilistic-thinking/p07.webp",
+          "images/booknoteapp-probabilistic-thinking/p08.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/booknoteapp-probabilistic-thinking/cover.webp",
+        "pages": [
+          "images-en/booknoteapp-probabilistic-thinking/p01.webp",
+          "images-en/booknoteapp-probabilistic-thinking/p02.webp",
+          "images-en/booknoteapp-probabilistic-thinking/p03.webp",
+          "images-en/booknoteapp-probabilistic-thinking/p04.webp",
+          "images-en/booknoteapp-probabilistic-thinking/p05.webp",
+          "images-en/booknoteapp-probabilistic-thinking/p06.webp",
+          "images-en/booknoteapp-probabilistic-thinking/p07.webp",
+          "images-en/booknoteapp-probabilistic-thinking/p08.webp"
+        ]
+      },
+      "author": {
+        "name": "BookNote",
+        "handle": "@BookNoteApp",
+        "url": "https://x.com/BookNoteApp"
+      },
+      "source_metrics": {
+        "views": 52035,
+        "reposts": 240,
+        "bookmarks": 1566,
+        "likes": 1312,
+        "replies": 12,
+        "quotes": 7,
+        "source_created_at": "2026-12-31T13:30:00.000Z",
+        "checked_at": "2027-01-02T12:58:00+08:00"
+      }
+    },
+    {
+      "slug": "divyamt001-low-level-systems",
+      "title_zh": "底层系统工程的 10 条核心原则",
+      "title_en": "10 Principles of Low-Level Systems Engineering",
+      "category": "系统与架构",
+      "category_en": "Systems & Architecture",
+      "topic": "工程与系统",
+      "topic_en": "Engineering & Systems",
+      "tags": [
+        "工程与系统",
+        "底层系统",
+        "性能优化",
+        "CPU",
+        "Linux"
+      ],
+      "summary_zh": "10 页极简黑白架构图卡，拆解现代硬件运行代码的底层原理与优化原则：CPU 乱序流水线与分支预测、缓存层级与 64B 伪共享、AoS/SoA 与结构体对齐、虚拟内存与 TLB、自定义内存分配器、硬件 Store Buffer 与无锁 SPSC 环形缓冲区、SIMD 与 Roofline 模型、io_uring 零拷贝，以及 Linux perf 硬件计数器速查表。",
+      "summary_en": "Ten minimalist monochrome architecture cards breaking down how modern hardware runs code: CPU out-of-order pipelines & branch prediction, cache hierarchy & 64-byte false sharing, data-oriented AoS/SoA & struct alignment, virtual memory & TLB, custom allocators, store buffers & lock-free SPSC rings, SIMD & Roofline model, io_uring zero-copy I/O, and a Linux perf PMU profiling cheat sheet.",
+      "topics": [
+        "第 1 页：底层系统工程总览（5 层硬件栈与 10 大主题）",
+        "第 2 页：CPU 流水线与分支（乱序执行、TAGE 分支预测、ROB）",
+        "第 3 页：缓存层级与伪共享（L1/L2/L3/DRAM/NVMe 延迟与 MESI）",
+        "第 4 页：面向数据的内存布局（AoS vs. SoA 与结构体对齐优化）",
+        "第 5 页：虚拟内存与 TLB（四级页表遍历与 2 MB 大页）",
+        "第 6 页：自定义内存分配器（Bump/Arena、Slab/对象池与通用堆）",
+        "第 7 页：无锁并发（硬件 Store Buffer、Acquire-Release 与 SPSC 环形队列）",
+        "第 8 页：SIMD 与 Roofline 模型（AVX2 8 倍吞吐与内存/计算受限边界）",
+        "第 9 页：零拷贝与异步 I/O（传统 read/write vs. io_uring 与 DMA）",
+        "第 10 页：硬件性能剖析与速查表（Top-Down 瓶颈树、Linux perf 与黄金法则）"
+      ],
+      "topics_en": [
+        "Page 1: Low-Level Systems Engineering Overview (5-Layer Stack)",
+        "Page 2: CPU Pipelines & Branches (Out-of-Order Execution, TAGE, ROB)",
+        "Page 3: Cache Hierarchy & False Sharing (Access Latency & MESI)",
+        "Page 4: Data-Oriented Memory Layout (AoS vs. SoA & Struct Padding)",
+        "Page 5: Virtual Memory & The TLB (4-Level Page Walk & 2 MB Huge Pages)",
+        "Page 6: Custom Memory Allocators (Bump/Arena, Slab/Pool, General Heap)",
+        "Page 7: Lock-Free Concurrency (Store Buffers & SPSC Ring Buffer)",
+        "Page 8: SIMD & The Roofline Model (AVX2 & Memory/Compute Bounds)",
+        "Page 9: Zero-Copy & Async I/O (read/write vs. io_uring & Direct DMA)",
+        "Page 10: Hardware Profiling & Cheat Sheet (Top-Down Tree & Linux perf)"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/DivyamT001/status/2138636358826725461",
+      "original_date": "2026-12-31",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/divyamt001-low-level-systems/cover.webp",
+        "pages": [
+          "images/divyamt001-low-level-systems/p01.webp",
+          "images/divyamt001-low-level-systems/p02.webp",
+          "images/divyamt001-low-level-systems/p03.webp",
+          "images/divyamt001-low-level-systems/p04.webp",
+          "images/divyamt001-low-level-systems/p05.webp",
+          "images/divyamt001-low-level-systems/p06.webp",
+          "images/divyamt001-low-level-systems/p07.webp",
+          "images/divyamt001-low-level-systems/p08.webp",
+          "images/divyamt001-low-level-systems/p09.webp",
+          "images/divyamt001-low-level-systems/p10.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/divyamt001-low-level-systems/cover.webp",
+        "pages": [
+          "images-en/divyamt001-low-level-systems/p01.webp",
+          "images-en/divyamt001-low-level-systems/p02.webp",
+          "images-en/divyamt001-low-level-systems/p03.webp",
+          "images-en/divyamt001-low-level-systems/p04.webp",
+          "images-en/divyamt001-low-level-systems/p05.webp",
+          "images-en/divyamt001-low-level-systems/p06.webp",
+          "images-en/divyamt001-low-level-systems/p07.webp",
+          "images-en/divyamt001-low-level-systems/p08.webp",
+          "images-en/divyamt001-low-level-systems/p09.webp",
+          "images-en/divyamt001-low-level-systems/p10.webp"
+        ]
+      },
+      "author": {
+        "name": "Divyam",
+        "handle": "@DivyamT001",
+        "url": "https://x.com/DivyamT001"
+      },
+      "source_metrics": {
+        "views": 26048,
+        "reposts": 91,
+        "bookmarks": 738,
+        "likes": 659,
+        "replies": 4,
+        "quotes": 1,
+        "source_created_at": "2026-12-31T14:00:16.000Z",
+        "checked_at": "2027-01-02T13:05:00+08:00"
+      }
+    },
+    {
       "slug": "paulklayvc-new-year-reflection",
       "title_zh": "10 套经典年度复盘框架",
       "title_en": "10 of the best New Year's reflection frameworks",
@@ -11120,5 +11298,5 @@
     "思维与决策": "Thinking & Decisions",
     "成长与表达": "Growth & Expression"
   },
-  "metrics_updated_at": "2027-01-01"
+  "metrics_updated_at": "2027-01-02"
 }
