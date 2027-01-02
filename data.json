@@ -9,6 +9,112 @@
   },
   "series": [
     {
+      "slug": "0xcodez-lauren-tan-software-factory",
+      "title_zh": "Lauren Tan 的 Grok 5 软件工厂：9 步架构与 20 个仓库",
+      "title_en": "Lauren Tan's Grok 5 Software Factory: 9 Steps & 20 Repos",
+      "category": "AI Agent 与工程实践",
+      "category_en": "AI Agents & Engineering",
+      "topic": "Software Factory",
+      "topic_en": "Software Factory",
+      "tags": [
+        "Grok 5",
+        "Software Factory",
+        "Agent",
+        "多 Agent",
+        "pstack",
+        "CI/CD",
+        "开源工具"
+      ],
+      "summary_zh": "13 页横向拼接的 Grok Bot 窗口信息图，拆解 Lauren Tan（@poteto）将主力模型与多 Agent 集群迁至 Grok 5 后的 Software Factory 架构：7 天启动 67,223 个 Agent、合入 5,386 个 commit 仅 3 次回滚，完整梳理从安装 pstack 60 个 skills、3 份决策文件、8 个 Bot 分工红线、原型筛选、机器强制校验、双开发双盲审、Lander 二分合入队列、检查提速到规则盲测迭代的 9 个步骤，并按步骤整理 20 个 GitHub 仓库。",
+      "summary_en": "A 13-page panoramic Grok Bot window infographic breaking down Lauren Tan's (@poteto) Software Factory on Grok 5: 67,223 agents started and 5,386 commits landed in 7 days with only 3 reverts. Covers all 9 steps—installing 60 pstack skills, 3 decision files, 8-bot org chart limits, prototype filtering, automated enforcement, blinded 2-builder/2-reviewer split, Lander bisect merge queue, check speedups, and blinded skill iteration—plus 20 GitHub repos by step.",
+      "topics": [
+        "第 1 页：Grok 5 Software Factory 窗口侧栏、8 个 Bot 与 3 个核心 Skills 总览",
+        "第 2 页：Engineering Manager 7 天数据（5,386 commit / 3 回滚 / 67,223 Agent）与双管理者组织架构",
+        "第 3 页：Lauren 转向 Grok 5 原话、可开工 issue 标准与双开发/双盲审/Lander/main 流水线",
+        "第 4 页：Step 1 安装 — pstack 60 个 skills 与 /poteto-mode 22 套剧本",
+        "第 5 页：Step 2 决策 — design-principles、project-goals、empirical-research 三份文件",
+        "第 6 页：Step 3 雇佣 — 6 个执行 Bot 的自主权与必须经你批准的红线",
+        "第 7 页：Step 4 筛选 — Backlog 核查空洞主张与 Research 双原型实测对比",
+        "第 8 页：Step 5 强制校验 — 形式化证明、埋入 Bug 测试、仿真重放、性能回归与三系统矩阵",
+        "第 9 页：Step 6 拆分盲审 — 2 名开发者隔离编写与 2 名异构模型评审者盲审",
+        "第 10 页：Step 7 合入 — Lander 唯一写入 main 与 3 项合测失败自动二分拆批",
+        "第 11 页：Step 8 提速 — 合并前检查从 22:18 压到 2:38，未改动代码复用缓存",
+        "第 12 页：Step 9 持续改进 — 每次只改 1 条规则、盲测对比、没提升就删掉",
+        "第 13 页：Repos — 按步骤整理的 20 个 GitHub 仓库与来源标注"
+      ],
+      "topics_en": [
+        "Page 1: Grok 5 Software Factory sidebar, 8 Bots & 3 core Skills overview",
+        "Page 2: Engineering Manager 7-day metrics (5,386 commits, 3 reverts, 67,223 agents) & org chart",
+        "Page 3: Lauren's Grok 5 quote, ready-to-build issue checklist & 2-builder/2-reviewer/Lander/main pipeline",
+        "Page 4: Step 1 Install — pstack 60 skills & /poteto-mode 22 playbooks",
+        "Page 5: Step 2 Decide — 3 core files (principles, goals, research) so nobody asks twice",
+        "Page 6: Step 3 Hire — autonomy vs. approval boundaries for 6 worker bots",
+        "Page 7: Step 4 Filter — Backlog claim checks & Research 2-prototype benchmark comparison",
+        "Page 8: Step 5 Enforce — proofs, mutation testing, deterministic simulation, speed tests & 3 OSes",
+        "Page 9: Step 6 Split — 2 isolated builders & 2 blinded cross-model reviewers",
+        "Page 10: Step 7 Land — Lander single writer to main & bisect batch splitting",
+        "Page 11: Step 8 Speed up — pre-merge checks cut from 22:18 to 2:38 via result reuse",
+        "Page 12: Step 9 Improve — one rule edit per skill, blind A/B test, delete if no clear win",
+        "Page 13: Repos — 20 GitHub repositories organized by step"
+      ],
+      "pages": 13,
+      "original_url": "https://x.com/0xCodez/status/2139081100504744388",
+      "original_date": "2027-01-02",
+      "mai_url": "",
+      "mai_published_at": "",
+      "images": {
+        "cover": "images/0xcodez-lauren-tan-software-factory/cover.webp",
+        "pages": [
+          "images/0xcodez-lauren-tan-software-factory/p01.webp",
+          "images/0xcodez-lauren-tan-software-factory/p02.webp",
+          "images/0xcodez-lauren-tan-software-factory/p03.webp",
+          "images/0xcodez-lauren-tan-software-factory/p04.webp",
+          "images/0xcodez-lauren-tan-software-factory/p05.webp",
+          "images/0xcodez-lauren-tan-software-factory/p06.webp",
+          "images/0xcodez-lauren-tan-software-factory/p07.webp",
+          "images/0xcodez-lauren-tan-software-factory/p08.webp",
+          "images/0xcodez-lauren-tan-software-factory/p09.webp",
+          "images/0xcodez-lauren-tan-software-factory/p10.webp",
+          "images/0xcodez-lauren-tan-software-factory/p11.webp",
+          "images/0xcodez-lauren-tan-software-factory/p12.webp",
+          "images/0xcodez-lauren-tan-software-factory/p13.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/0xcodez-lauren-tan-software-factory/cover.webp",
+        "pages": [
+          "images-en/0xcodez-lauren-tan-software-factory/p01.webp",
+          "images-en/0xcodez-lauren-tan-software-factory/p02.webp",
+          "images-en/0xcodez-lauren-tan-software-factory/p03.webp",
+          "images-en/0xcodez-lauren-tan-software-factory/p04.webp",
+          "images-en/0xcodez-lauren-tan-software-factory/p05.webp",
+          "images-en/0xcodez-lauren-tan-software-factory/p06.webp",
+          "images-en/0xcodez-lauren-tan-software-factory/p07.webp",
+          "images-en/0xcodez-lauren-tan-software-factory/p08.webp",
+          "images-en/0xcodez-lauren-tan-software-factory/p09.webp",
+          "images-en/0xcodez-lauren-tan-software-factory/p10.webp",
+          "images-en/0xcodez-lauren-tan-software-factory/p11.webp",
+          "images-en/0xcodez-lauren-tan-software-factory/p12.webp",
+          "images-en/0xcodez-lauren-tan-software-factory/p13.webp"
+        ]
+      },
+      "author": {
+        "name": "Codez",
+        "handle": "@0xCodez",
+        "url": "https://x.com/0xCodez"
+      },
+      "source_metrics": {
+        "views": 39840,
+        "reposts": 22,
+        "bookmarks": 526,
+        "likes": 328,
+        "replies": 31,
+        "quotes": 3,
+        "source_created_at": "2027-01-01T19:27:31.000Z",
+        "checked_at": "2027-01-03T00:40:00+08:00"
+      }
+    },
+    {
       "slug": "booknoteapp-probabilistic-thinking",
       "title_zh": "如何用概率思维在人生中下更好的注",
       "title_en": "How to Use Probabilistic Thinking to Make Better Bets in Life",
@@ -11298,5 +11404,5 @@
     "思维与决策": "Thinking & Decisions",
     "成长与表达": "Growth & Expression"
   },
-  "metrics_updated_at": "2027-01-02"
+  "metrics_updated_at": "2027-01-03"
 }
